@@ -51,9 +51,9 @@ export default async function Home() {
             </div>
           </div>
         </section>
-        <section className="bg-muted p-8">
+        <section className="bg-secondary p-8">
           <div className="container mx-auto">
-            <span className="mb-2 block text-center text-xs font-medium uppercase tracking-widest">
+            <span className="mb-2 block text-center text-xs font-medium uppercase tracking-widest text-primary">
               How it works
             </span>
             <h2 className="mb-10 text-center text-5xl font-bold">
@@ -137,7 +137,7 @@ export default async function Home() {
             </Accordion>
           </div>
         </section>
-        <section className="bg-muted p-8">
+        <section className="bg-secondary p-8">
           <div className="container mx-auto">
             <div className="flex flex-col items-center space-y-4">
               <div className="mb-2 space-y-2 text-center">

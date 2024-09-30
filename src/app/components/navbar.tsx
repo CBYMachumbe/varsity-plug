@@ -1,6 +1,6 @@
+import AuthButton from "./auth-button";
 import { ModeToggle } from "./mode-toggle";
-import { Button } from "@/app/components/ui/button";
-import { GraduationCap, User } from "lucide-react";
+import { GraduationCap } from "lucide-react";
 
 export const Navbar = () => {
   return (
@@ -11,10 +11,7 @@ export const Navbar = () => {
           Varsity Plug
         </div>
         <div className="flex items-center space-x-4">
-          <Button variant="outline" size="lg">
-            <User className="mr-2 h-4 w-4" />
-            Login
-          </Button>
+          <AuthButton />
           <div className="hidden md:flex">
             <ModeToggle />
           </div>

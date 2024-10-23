@@ -101,7 +101,7 @@ export default function UniversityPage() {
             </div>
           </div>
         </div>
-        <Card className="mb-6 dark:border">
+        <Card className="mb-6">
           <CardContent className="p-6">
             <p>{university.description}</p>
             <div className="mt-4">
@@ -120,7 +120,7 @@ export default function UniversityPage() {
             <TabsTrigger value="facilities">Facilities</TabsTrigger>
           </TabsList>
           <TabsContent value="courses">
-            <Card className="dark:border">
+            <Card className="">
               <CardHeader>
                 <CardTitle>Courses Offered</CardTitle>
               </CardHeader>

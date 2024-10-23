@@ -8,9 +8,18 @@ export const Footer = () => {
     <footer className="bottom-0 mt-auto w-full py-6">
       <div className="container mx-auto px-4 md:px-6">
         <div className="flex flex-col items-center justify-between space-y-4 md:flex-row md:space-y-0">
-          <div className="text-center md:text-left">
-            <p className="text-sm text-gray-600 dark:text-gray-400">
+          <div className="flex flex-col text-center md:text-left">
+            <p className="text-sm text-muted-foreground">
               © {new Date().getFullYear()} Varsity Plug. All rights reserved.
+            </p>
+            <p className="text-sm text-muted-foreground">
+              <Link className="hover:text-primary" href="/privacy-policy">
+                Privacy Policy
+              </Link>
+              &nbsp;|&nbsp;
+              <Link className="hover:text-primary" href="/terms-of-service">
+                Terms of Service
+              </Link>
             </p>
           </div>
           <div className="flex space-x-4">

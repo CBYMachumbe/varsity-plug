@@ -80,7 +80,10 @@ export default async function Home() {
                     "Discover universities that offer your chosen courses and match your APS score.",
                 },
               ].map((step, index) => (
-                <Card key={index} className="relative flex-col overflow-hidden">
+                <Card
+                  key={index}
+                  className="relative flex-col overflow-hidden border-hidden"
+                >
                   <div className="absolute left-4 top-4 flex size-16 items-center justify-center rounded-full bg-secondary font-bold text-primary">
                     {index + 1}
                   </div>

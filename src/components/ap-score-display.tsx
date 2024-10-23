@@ -33,7 +33,7 @@ export const APScoreDisplay = ({
           <p className="text-8xl font-bold text-primary">{score}</p>
           <p className="mt-2 text-sm text-muted-foreground">Your APS Score</p>
           <div className="absolute right-0 top-0">
-            <Sparkles className="mx-2 size-20 text-secondary" />
+            <Sparkles className="mx-2 size-12 text-secondary md:size-20" />
           </div>
         </div>
         <p className="text-md text-center">

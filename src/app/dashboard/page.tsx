@@ -21,6 +21,7 @@ import {
   GraduationCap,
   Sparkles,
 } from "lucide-react";
+import { SubjectsMapper } from "./components/subjects-mapper";
 
 // Mock data - replace with actual data fetching in a real application
 const studentData = {
@@ -70,11 +71,11 @@ export default function DashboardPage() {
   );
 
   return (
-    <div className="container mx-auto py-10">
+    <div className="container mx-auto px-2 py-10">
       <h1 className="mb-6 text-3xl font-bold">Welcome, {studentData.name}</h1>
 
       <div className="grid gap-6 md:grid-cols-2">
-        <Card className="relative flex flex-col justify-between dark:border">
+        <Card className="relative flex flex-col justify-between">
           <div className="absolute right-0 top-0">
             <Sparkles className="m-8 size-32 text-secondary" />
           </div>
@@ -96,10 +97,13 @@ export default function DashboardPage() {
           </CardContent>
         </Card>
 
-        <Card className="dark:border">
-          <CardHeader>
-            <CardTitle>Your Grades</CardTitle>
-            <CardDescription>Individual subject performance</CardDescription>
+        <Card className="">
+          <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
+            <div>
+              <CardTitle>Your Grades</CardTitle>
+              <CardDescription>Individual subject performance</CardDescription>
+            </div>
+            <SubjectsMapper />
           </CardHeader>
           <CardContent>
             <ul className="space-y-2">
@@ -123,11 +127,11 @@ export default function DashboardPage() {
 
       <Tabs defaultValue="varsities" className="mt-6">
         <TabsList>
-          <TabsTrigger value="varsities">Recommended Varsities</TabsTrigger>
-          <TabsTrigger value="courses">Recommended Courses</TabsTrigger>
+          <TabsTrigger value="varsities">Varsities</TabsTrigger>
+          <TabsTrigger value="courses">Courses</TabsTrigger>
         </TabsList>
         <TabsContent value="varsities">
-          <Card className="dark:border">
+          <Card className="">
             <CardHeader>
               <CardTitle>Varsities you qualify for</CardTitle>
               <CardDescription>Based on your APS score</CardDescription>
@@ -155,7 +159,7 @@ export default function DashboardPage() {
           </Card>
         </TabsContent>
         <TabsContent value="courses">
-          <Card className="dark:border">
+          <Card className="">
             <CardHeader>
               <CardTitle>Courses You Might Be Interested In</CardTitle>
               <CardDescription>
@@ -203,7 +207,7 @@ export default function DashboardPage() {
         </TabsContent>
       </Tabs>
 
-      <Card className="mt-6 dark:border">
+      <Card className="mt-6">
         <CardHeader>
           <CardTitle>Next Steps</CardTitle>
           <CardDescription>

@@ -1,0 +1,55 @@
+export const studentData = {
+  name: "John Doe",
+  apsScore: 32,
+  maxApsScore: 42,
+};
+
+export const subjectOptions = {
+  "Home Language": [
+    "English",
+    "Afrikaans",
+    "isiZulu",
+    "isiXhosa",
+    "Sepedi",
+    "Setswana",
+    "Sesotho",
+  ],
+  "First Additional Language": [
+    "English",
+    "Afrikaans",
+    "isiZulu",
+    "isiXhosa",
+    "Sepedi",
+    "Setswana",
+    "Sesotho",
+  ],
+  Mathematics: ["Mathematics", "Mathematical Literacy"],
+  "Life Orientation": ["Life Orientation"],
+  "Subject 1": [
+    "Physical Sciences",
+    "Life Sciences",
+    "Geography",
+    "History",
+    "Accounting",
+    "Economics",
+    "Business Studies",
+  ],
+  "Subject 2": [
+    "Physical Sciences",
+    "Life Sciences",
+    "Geography",
+    "History",
+    "Accounting",
+    "Economics",
+    "Business Studies",
+  ],
+  "Subject 3": [
+    "Physical Sciences",
+    "Life Sciences",
+    "Geography",
+    "History",
+    "Accounting",
+    "Economics",
+    "Business Studies",
+  ],
+};

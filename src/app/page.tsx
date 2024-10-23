@@ -51,7 +51,7 @@ export default async function Home() {
             </div>
           </div>
         </section>
-        <section className="bg-secondary p-8">
+        <section className="bg-secondary p-8 dark:bg-[#18161c]">
           <div className="container mx-auto">
             <span className="mb-2 block text-center text-xs font-medium uppercase tracking-widest text-primary">
               How it works
@@ -142,7 +142,7 @@ export default async function Home() {
             </Accordion>
           </div>
         </section>
-        <section className="bg-secondary p-8">
+        <section className="bg-secondary p-8 dark:bg-[#18161c]">
           <div className="container mx-auto">
             <div className="flex flex-col items-center space-y-4">
               <div className="mb-2 space-y-2 text-center">
@@ -176,7 +176,7 @@ export default async function Home() {
                       required
                     />
                   </div>
-                  <Button type="submit" className="w-full">
+                  <Button variant="outline" type="submit" className="w-full">
                     <Mail className="mr-2 h-4 w-4" /> Send Message
                   </Button>
                 </form>

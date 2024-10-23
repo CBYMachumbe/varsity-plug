@@ -71,7 +71,7 @@ export default function UniversityPage() {
   return (
     <div className="flex flex-col md:mx-10">
       <div className="relative h-[200px] w-full md:mt-2">
-        <div className="absolute inset-0 bg-opacity-50 bg-gradient-to-t from-secondary from-10% to-primary dark:from-black dark:to-primary md:rounded-md" />
+        <div className="absolute inset-0 bg-opacity-50 bg-gradient-to-t from-background from-10% to-primary dark:from-black dark:to-primary md:rounded-md" />
       </div>
       <div className="container mx-auto px-4 py-6 sm:px-6 lg:px-8">
         <div className="-mt-28 mb-6 flex flex-col md:flex-row md:items-end">

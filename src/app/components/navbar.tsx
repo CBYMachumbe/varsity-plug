@@ -1,3 +1,4 @@
+import Link from "next/link";
 import AuthButton from "./auth-button";
 import { ModeToggle } from "./mode-toggle";
 import { GraduationCap } from "lucide-react";
@@ -6,10 +7,13 @@ export const Navbar = () => {
   return (
     <nav className="border-b-2 py-4 shadow-md">
       <div className="container mx-auto flex items-center justify-between px-4 md:px-6">
-        <div className="flex items-center text-xl font-bold md:text-2xl">
+        <Link
+          href="/"
+          className="flex items-center text-xl font-bold md:text-2xl"
+        >
           <GraduationCap className="mr-2 size-6 md:size-8" />
           Varsity Plug
-        </div>
+        </Link>
         <div className="flex items-center space-x-4">
           <AuthButton />
           <div className="hidden md:flex">

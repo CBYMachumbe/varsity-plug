@@ -34,7 +34,7 @@ export default async function Home() {
               </p>
               <div className="flex flex-col space-y-4 sm:flex-row sm:items-center sm:justify-center sm:space-x-4 sm:space-y-0 lg:justify-start">
                 <APSCalculatorButton className="p-6" size="lg" />
-                <Link rel="noopener noreferrer" href="/universities">
+                <Link rel="noopener noreferrer" href="/varsities">
                   <Button variant="secondary" className="p-6" size="lg">
                     <School className="mr-2 size-5" />
                     Explore Universities
@@ -59,7 +59,7 @@ export default async function Home() {
             <h2 className="mb-10 text-center text-5xl font-bold">
               Your dream varsity awaits.
             </h2>
-            <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="grid grid-cols-1 gap-6 lg:grid-cols-3">
               {[
                 {
                   icon: Calculator,
@@ -86,7 +86,7 @@ export default async function Home() {
                   </div>
                   <CardContent className="px-8 pb-8 pt-24">
                     <div className="absolute right-0 top-0 p-2">
-                      <step.icon className="mb-4 size-32 text-secondary" />
+                      <step.icon className="mb-4 size-20 text-secondary md:size-32" />
                     </div>
                     <h3 className="mb-2 text-xl font-bold">{step.title}</h3>
                     <p>{step.description}</p>
@@ -130,7 +130,9 @@ export default async function Home() {
                 },
               ].map((faq, index) => (
                 <AccordionItem key={index} value={`item-${index}`}>
-                  <AccordionTrigger>{faq.question}</AccordionTrigger>
+                  <AccordionTrigger className="text-left">
+                    {faq.question}
+                  </AccordionTrigger>
                   <AccordionContent>{faq.answer}</AccordionContent>
                 </AccordionItem>
               ))}

@@ -28,9 +28,11 @@ export default function RootLayout({
           disableTransitionOnChange
         >
           <TRPCReactProvider>
-            <Navbar />
-            {children}
-            <Footer />
+            <div className="flex h-screen flex-col">
+              <Navbar />
+              {children}
+              <Footer />
+            </div>
           </TRPCReactProvider>
         </ThemeProvider>
       </body>

@@ -1,6 +1,6 @@
 "use client";
 
-import { Button } from "@/app/components/ui/button";
+import { Button } from "@/components/ui/button";
 import { GraduationCap, School } from "lucide-react";
 import Link from "next/link";
 import APSCalculatorButton from "./calculate-aps-button";

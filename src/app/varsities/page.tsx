@@ -2,14 +2,9 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { Input } from "@/app/components/ui/input";
-import { Button } from "@/app/components/ui/button";
-import {
-  Card,
-  CardContent,
-  CardHeader,
-  CardTitle,
-} from "@/app/components/ui/card";
+import { Input } from "@/components/ui/input";
+import { Button } from "@/components/ui/button";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { School, Search } from "lucide-react";
 
 // This would typically come from an API or database

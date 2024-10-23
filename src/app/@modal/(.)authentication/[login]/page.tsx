@@ -1,5 +1,5 @@
 import LoginForm from "@/app/authentication/login/login-form";
-import { Modal } from "@/app/components/modal";
+import { Modal } from "@/components/modal";
 
 const Login = () => {
   return (

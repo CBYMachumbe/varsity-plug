@@ -1,18 +1,18 @@
 import { HydrateClient } from "@/trpc/server";
 import { School, Calculator, Search, GraduationCap, Mail } from "lucide-react";
 import Link from "next/link";
-import APSCalculatorButton from "./components/calculate-aps-button";
-import { Card, CardContent } from "@/app/components/ui/card";
+import APSCalculatorButton from "../components/calculate-aps-button";
+import { Card, CardContent } from "@/components/ui/card";
 import {
   Accordion,
   AccordionContent,
   AccordionItem,
   AccordionTrigger,
-} from "@/app/components/ui/accordion";
-import { Label } from "@/app/components/ui/label";
-import { Input } from "@/app/components/ui/input";
-import { Button } from "@/app/components/ui/button";
-import { Textarea } from "@/app/components/ui/textarea";
+} from "@/components/ui/accordion";
+import { Label } from "@/components/ui/label";
+import { Input } from "@/components/ui/input";
+import { Button } from "@/components/ui/button";
+import { Textarea } from "@/components/ui/textarea";
 
 export default async function Home() {
   return (

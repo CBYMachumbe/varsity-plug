@@ -1,5 +1,5 @@
 import { getProviders } from "next-auth/react";
-import { Button } from "@/app/components/ui/button";
+import { Button } from "@/components/ui/button";
 import { DiscordLogoIcon } from "@radix-ui/react-icons";
 import type { SVGProps } from "react";
 

@@ -1,5 +1,5 @@
 import { getServerAuthSession } from "@/server/auth";
-import { Button } from "@/app/components/ui/button";
+import { Button } from "@/components/ui/button";
 import Link from "next/link";
 import { User } from "lucide-react";
 

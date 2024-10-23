@@ -21,8 +21,13 @@ import { Edit } from "lucide-react";
 import { subjectOptions } from "../data";
 import { Label } from "@/components/ui/label";
 
-export const SubjectsMapper = () => {
-  const [isModalOpen, setIsModalOpen] = useState(false);
+export const SubjectsMapper = ({
+  isModalOpen,
+  setIsModalOpen,
+}: {
+  isModalOpen: boolean;
+  setIsModalOpen: (open: boolean) => void;
+}) => {
   const [grades, setGrades] = useState({
     "Home Language": { subject: "English", grade: 75 },
     "First Additional Language": { subject: "Afrikaans", grade: 70 },
@@ -52,7 +57,7 @@ export const SubjectsMapper = () => {
       <DialogTrigger asChild>
         <Button variant="outline" size="sm">
           <Edit className="mr-2 h-4 w-4" />
-          Map Subjects
+          Edit Subjects
         </Button>
       </DialogTrigger>
       <DialogContent className="sm:max-w-[425px]">

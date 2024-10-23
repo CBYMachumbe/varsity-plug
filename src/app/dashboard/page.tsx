@@ -22,6 +22,7 @@ import {
   Sparkles,
 } from "lucide-react";
 import { SubjectsMapper } from "./components/subjects-mapper";
+import { SubjectsPlaceholder } from "./components/subjects-mapper-alert";
 
 // Mock data - replace with actual data fetching in a real application
 const studentData = {
@@ -29,8 +30,8 @@ const studentData = {
   apsScore: 32,
   maxApsScore: 42,
   grades: [
-    { subject: "English", grade: 78 },
-    { subject: "Mathematics", grade: 85 },
+    { subject: "English", grade: 62 },
+    { subject: "Mathematics", grade: 72 },
     { subject: "Physical Science", grade: 76 },
     { subject: "Life Sciences", grade: 82 },
     { subject: "Geography", grade: 79 },
@@ -63,6 +64,11 @@ const studentData = {
 
 export default function DashboardPage() {
   const [searchTerm, setSearchTerm] = useState("");
+  const [isMapperOpen, setIsMapperOpen] = useState(false);
+
+  const openMapper = () => {
+    setIsMapperOpen(true);
+  };
 
   const filteredCourses = studentData.recommendedCourses.filter(
     (course) =>
@@ -103,7 +109,10 @@ export default function DashboardPage() {
               <CardTitle>Your Grades</CardTitle>
               <CardDescription>Individual subject performance</CardDescription>
             </div>
-            <SubjectsMapper />
+            <SubjectsMapper
+              isModalOpen={isMapperOpen}
+              setIsModalOpen={setIsMapperOpen}
+            />
           </CardHeader>
           <CardContent>
             <ul className="space-y-2">
@@ -114,7 +123,8 @@ export default function DashboardPage() {
                 >
                   <span>{subject.subject}</span>
                   <Badge
-                    variant={subject.grade >= 80 ? "default" : "secondary"}
+                    className={subject.grade >= 80 ? "bg-primary/20" : ""}
+                    variant={subject.grade >= 80 ? "secondary" : "outline"}
                   >
                     {subject.grade}%
                   </Badge>
@@ -124,6 +134,8 @@ export default function DashboardPage() {
           </CardContent>
         </Card>
       </div>
+
+      <SubjectsPlaceholder mapped={false} openMapper={openMapper} />
 
       <Tabs defaultValue="varsities" className="mt-6">
         <TabsList>

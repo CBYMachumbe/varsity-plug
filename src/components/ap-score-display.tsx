@@ -45,7 +45,7 @@ export const APScoreDisplay = ({
           &nbsp;incredible varsities.
         </p>
         <div className="py-4 text-center">
-          <Link href="/api/auth/signin">
+          <Link href="/dashboard">
             <Button variant="default" size="lg">
               Log In now to discover your perfect fit
             </Button>

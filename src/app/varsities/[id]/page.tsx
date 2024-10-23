@@ -80,7 +80,6 @@ export default function UniversityPage() {
               <AvatarImage src={university.icon} />
               <AvatarFallback>UE</AvatarFallback>
             </Avatar>
-            {/* <div className="size-32 rounded-full border-4 border-muted-foreground bg-gradient-to-r from-orange-500 to-primary" /> */}
           </div>
           <div className="text- z-10 flex-grow">
             <h1 className="text-3xl font-bold md:text-4xl">

@@ -21,8 +21,8 @@ import {
   GraduationCap,
   Sparkles,
 } from "lucide-react";
-import { SubjectsMapper } from "./components/subjects-mapper";
-import { SubjectsPlaceholder } from "./components/subjects-mapper-alert";
+import { SubjectsMapper } from "./_components/subjects-mapper";
+import { SubjectsPlaceholder } from "./_components/subjects-mapper-alert";
 
 // Mock data - replace with actual data fetching in a real application
 const studentData = {

@@ -7,16 +7,14 @@ import {
 import { type Adapter } from "next-auth/adapters";
 import DiscordProvider from "next-auth/providers/discord";
 import GoogleProvider from "next-auth/providers/google";
-import CredentialsProvider from "next-auth/providers/credentials";
 import { env } from "@/env";
-import { db } from "@/server/db";
+import db from "@/server/db";
 import {
-  accounts,
+  account,
   sessions,
-  users,
+  user,
   verificationTokens,
 } from "@/server/db/schema";
-import { and, eq } from "drizzle-orm";
 
 declare module "next-auth" {
   interface Session extends DefaultSession {
@@ -44,8 +42,8 @@ export const authOptions: NextAuthOptions = {
     }),
   },
   adapter: DrizzleAdapter(db, {
-    usersTable: users,
-    accountsTable: accounts,
+    usersTable: user,
+    accountsTable: account,
     sessionsTable: sessions,
     verificationTokensTable: verificationTokens,
   }) as Adapter,
@@ -57,31 +55,6 @@ export const authOptions: NextAuthOptions = {
     GoogleProvider({
       clientId: env.GOOGLE_CLIENT_ID,
       clientSecret: env.GOOGLE_CLIENT_SECRET,
-    }),
-    CredentialsProvider({
-      name: "Login",
-      credentials: {
-        username: { label: "Username", type: "text", placeholder: "jsmith" },
-        password: { label: "Password", type: "password" },
-      },
-      async authorize(credentials, req) {
-        const email = credentials?.username;
-        const password = credentials?.password;
-
-        if (!email || !password) {
-          return null;
-        }
-
-        const user = await db.query.users.findFirst({
-          where: and(eq(users.email, email), eq(users.password, password)),
-        });
-
-        if (user) {
-          return user;
-        } else {
-          return null;
-        }
-      },
     }),
   ],
   pages: {

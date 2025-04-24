@@ -8,5 +8,6 @@ export default {
   dbCredentials: {
     url: env.DATABASE_URL,
   },
+  out: "./src/server/db/migrations",
   tablesFilter: ["varsity-plug_*"],
 } satisfies Config;

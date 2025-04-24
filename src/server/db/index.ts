@@ -12,7 +12,12 @@ const globalForDb = globalThis as unknown as {
   conn: Pool | undefined;
 };
 
-const conn = globalForDb.conn ?? createPool({ uri: env.DATABASE_URL });
-if (env.NODE_ENV !== "production") globalForDb.conn = conn;
+export const connection =
+  globalForDb.conn ?? createPool({ uri: env.DATABASE_URL });
+if (env.NODE_ENV !== "production") globalForDb.conn = connection;
 
-export const db = drizzle(conn, { schema, mode: "default" });
+const db = drizzle(connection, { schema, mode: "default", logger: true });
+
+export type db = typeof db;
+
+export default db;

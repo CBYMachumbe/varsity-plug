@@ -8,6 +8,12 @@ export const env = createEnv({
    */
   server: {
     DATABASE_URL: z.string().url(),
+    DB_SEEDING: z
+      .enum(["true", "false"])
+      .transform((value) => value === "true"),
+    DB_MIGRATING: z
+      .enum(["true", "false"])
+      .transform((value) => value === "true"),
     NODE_ENV: z
       .enum(["development", "test", "production"])
       .default("development"),
@@ -43,6 +49,8 @@ export const env = createEnv({
    */
   runtimeEnv: {
     DATABASE_URL: process.env.DATABASE_URL,
+    DB_SEEDING: process.env.DB_SEEDING,
+    DB_MIGRATING: process.env.DB_MIGRATING,
     NODE_ENV: process.env.NODE_ENV,
     NEXTAUTH_SECRET: process.env.NEXTAUTH_SECRET,
     NEXTAUTH_URL: process.env.NEXTAUTH_URL,

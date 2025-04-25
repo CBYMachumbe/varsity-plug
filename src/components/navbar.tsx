@@ -3,13 +3,16 @@ import AuthButton from "./auth-button";
 import { GraduationCap, School } from "lucide-react";
 import UserMenu from "./user-menu";
 import { Button } from "./ui/button";
+import { getServerAuthSession } from "@/server/auth";
 
-export const Navbar = () => {
+export const Navbar = async () => {
+  const session = await getServerAuthSession();
+
   return (
     <nav className="border-b-2 py-4 shadow-md">
       <div className="container mx-auto flex items-center justify-between px-4 md:px-6">
         <Link
-          href="/"
+          href={session ? "/dashboard" : "/"}
           className="flex items-center text-xl font-bold md:text-2xl"
         >
           <GraduationCap className="mr-2 size-6 md:size-8" />

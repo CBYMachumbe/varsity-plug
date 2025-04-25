@@ -1,7 +1,9 @@
 import Link from "next/link";
 import AuthButton from "./auth-button";
 import { ModeToggle } from "./mode-toggle";
-import { GraduationCap } from "lucide-react";
+import { GraduationCap, School } from "lucide-react";
+import UserMenu from "./user-menu";
+import { Button } from "./ui/button";
 
 export const Navbar = () => {
   return (
@@ -15,10 +17,14 @@ export const Navbar = () => {
           Varsity Plug
         </Link>
         <div className="flex items-center space-x-4">
+          <Link rel="noopener noreferrer" href="/varsities">
+            <Button variant="secondary">
+              <School className="mr-2 size-5" />
+              Explore Universities
+            </Button>
+          </Link>
           <AuthButton />
-          <div className="hidden md:flex">
-            <ModeToggle />
-          </div>
+          <UserMenu />
         </div>
       </div>
     </nav>

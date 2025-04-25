@@ -3,10 +3,10 @@ import "@/styles/globals.css";
 import { GeistSans } from "geist/font/sans";
 import { type Metadata } from "next";
 
-import { TRPCReactProvider } from "@/trpc/react";
-import { ThemeProvider } from "next-themes";
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
+
+import { Providers } from "@/components/providers";
 
 export const metadata: Metadata = {
   title: "varsity plug",
@@ -21,20 +21,13 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${GeistSans.variable}`}>
       <body>
-        <ThemeProvider
-          attribute="class"
-          defaultTheme="system"
-          enableSystem
-          disableTransitionOnChange
-        >
-          <TRPCReactProvider>
-            <div className="flex h-screen flex-col">
-              <Navbar />
-              {children}
-              <Footer />
-            </div>
-          </TRPCReactProvider>
-        </ThemeProvider>
+        <Providers>
+          <div className="flex h-screen flex-col">
+            <Navbar />
+            {children}
+            <Footer />
+          </div>
+        </Providers>
       </body>
     </html>
   );

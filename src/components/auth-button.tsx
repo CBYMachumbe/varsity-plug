@@ -1,15 +1,18 @@
 import { getServerAuthSession } from "@/server/auth";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
-import { User } from "lucide-react";
+import { LogIn } from "lucide-react";
 
 const AuthButton = async () => {
   const session = await getServerAuthSession();
+
+  if (session) return null; // Don't show the button if the user is logged in
+
   return (
-    <Link href={session ? "/api/auth/signout" : "/api/auth/signin"}>
+    <Link href={"/api/auth/signin"}>
       <Button variant="outline" size="lg">
-        <User className="mr-2 h-4 w-4" />
-        Login
+        <LogIn className="mr-2 h-4 w-4" />
+        Sign In
       </Button>
     </Link>
   );

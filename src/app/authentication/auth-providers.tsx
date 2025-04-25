@@ -7,8 +7,6 @@ import Link from "next/link";
 const AuthProviders = async () => {
   const providers = await getProviders();
   const renderProviderIcon = (providerName: string) => {
-    console.log(providerName);
-
     switch (providerName.toLowerCase()) {
       case "discord":
         return <DiscordLogoIcon className="size-4" />;

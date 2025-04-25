@@ -23,6 +23,7 @@ import {
 } from "lucide-react";
 import { SubjectsMapper } from "./_components/subjects-mapper";
 import { SubjectsPlaceholder } from "./_components/subjects-mapper-alert";
+import { useSession } from "next-auth/react";
 
 // Mock data - replace with actual data fetching in a real application
 const studentData = {
@@ -65,6 +66,7 @@ const studentData = {
 export default function DashboardPage() {
   const [searchTerm, setSearchTerm] = useState("");
   const [isMapperOpen, setIsMapperOpen] = useState(false);
+  const session = useSession();
 
   const openMapper = () => {
     setIsMapperOpen(true);
@@ -78,7 +80,9 @@ export default function DashboardPage() {
 
   return (
     <div className="container mx-auto px-2 py-10">
-      <h1 className="mb-6 text-3xl font-bold">Welcome, {studentData.name}</h1>
+      <h1 className="mb-6 text-3xl font-bold">
+        Welcome, {session.data?.user?.name}
+      </h1>
 
       <div className="grid gap-6 md:grid-cols-2">
         <Card className="relative flex flex-col justify-between">

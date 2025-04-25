@@ -1,6 +1,5 @@
 import Link from "next/link";
 import AuthButton from "./auth-button";
-import { ModeToggle } from "./mode-toggle";
 import { GraduationCap, School } from "lucide-react";
 import UserMenu from "./user-menu";
 import { Button } from "./ui/button";

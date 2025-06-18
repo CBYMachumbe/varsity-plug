@@ -142,7 +142,7 @@ export default async function Home() {
             </Accordion>
           </div>
         </section>
-        <section className="bg-secondary p-8 dark:bg-[#18161c]">
+        <section className="hidden bg-secondary p-8 dark:bg-[#18161c]">
           <div className="container mx-auto">
             <div className="flex flex-col items-center space-y-4">
               <div className="mb-2 space-y-2 text-center">

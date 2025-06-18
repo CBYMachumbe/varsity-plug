@@ -17,6 +17,7 @@ const users = createTable("user", {
     fsp: 3,
   }).default(sql`CURRENT_TIMESTAMP(3)`),
   image: varchar("image", { length: 255 }),
+  role: varchar("role", { length: 25 }).default("learner"),
 });
 
 export const usersRelations = relations(users, ({ many }) => ({

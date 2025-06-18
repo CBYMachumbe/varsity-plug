@@ -5,7 +5,7 @@ import Link from "next/link";
 
 export const Footer = () => {
   return (
-    <footer className="bottom-0 mt-auto w-full py-6">
+    <footer className="bottom-0 mt-auto w-full border-t-2 border-secondary py-6">
       <div className="container mx-auto px-4 md:px-6">
         <div className="flex flex-col items-center justify-between space-y-4 md:flex-row md:space-y-0">
           <div className="flex flex-col text-center md:text-left">

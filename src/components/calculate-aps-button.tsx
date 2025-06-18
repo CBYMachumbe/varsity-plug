@@ -71,7 +71,8 @@ const APSCalculatorButton = (props: ButtonProps) => {
     setIsResultsDialogOpen(true);
     setScore(totalScore);
 
-    // todo: save data to local storage and retrieve after first login
+    localStorage.setItem("subjects", JSON.stringify(subjects));
+    localStorage.setItem("score", JSON.stringify(totalScore));
   };
 
   return (

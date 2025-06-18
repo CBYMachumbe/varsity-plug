@@ -20,6 +20,8 @@ export const APScoreDisplay = ({
   open,
   setOpen,
 }: APScoreDisplayProps) => {
+  //todo: fetch courses and varsities stats & display
+
   return (
     <Dialog open={open} onOpenChange={setOpen}>
       <DialogContent className="sm:max-w-[425px]">
@@ -45,7 +47,7 @@ export const APScoreDisplay = ({
           &nbsp;incredible varsities.
         </p>
         <div className="py-4 text-center">
-          <Link href="/dashboard">
+          <Link href={"/api/auth/signin"}>
             <Button variant="default" size="lg">
               Log In now to discover your perfect fit
             </Button>

@@ -1,7 +1,6 @@
 import { DrizzleAdapter } from "@auth/drizzle-adapter";
 import { getServerSession, type User, type NextAuthOptions } from "next-auth";
 
-import { encode as defaultEncode } from "next-auth/jwt";
 import CredentialsProvider from "next-auth/providers/credentials";
 import DiscordProvider from "next-auth/providers/discord";
 import GoogleProvider from "next-auth/providers/google";
@@ -13,7 +12,7 @@ import {
   user,
   verificationTokens,
 } from "@/server/db/schema";
-import { randomUUID } from "crypto";
+import { authorize, jwtEncode } from "@/lib/helpers/auth";
 
 const adapter = DrizzleAdapter(db, {
   usersTable: user,
@@ -49,30 +48,12 @@ export const authOptions: NextAuthOptions = {
         },
       },
       async authorize(credentials): Promise<User | null> {
-        if (!credentials?.email || !credentials?.password) {
-          return null;
-        }
-
-        const dbUser = await db.query.user.findFirst({
-          where: (user, { eq }) => eq(user.email, credentials.email),
-        });
-
-        if (!dbUser) {
-          return null;
-        }
-
-        const isPasswordValid = credentials.password === dbUser.password;
-
-        if (!isPasswordValid) {
-          return null;
-        }
-
-        return dbUser ? { ...dbUser } : null;
+        return await authorize(credentials);
       },
     }),
   ],
   callbacks: {
-    async jwt({ token, user, account }) {
+    async jwt({ token, account }) {
       if (account?.provider === "credentials") {
         token.credentials = true;
       }
@@ -84,31 +65,12 @@ export const authOptions: NextAuthOptions = {
   },
   jwt: {
     encode: async function (params) {
-      if (params.token?.credentials) {
-        const sessionToken = randomUUID();
-
-        if (!params.token.sub) {
-          throw new Error("No user ID found in token");
-        }
-
-        const createdSession = await adapter?.createSession?.({
-          sessionToken: sessionToken,
-          userId: params.token.sub,
-          expires: new Date(Date.now() + 30 * 24 * 60 * 60 * 1000), // 30 days
-        });
-
-        if (!createdSession) {
-          throw new Error("Failed to create session");
-        }
-
-        return sessionToken;
-      }
-      return defaultEncode(params);
+      return await jwtEncode(adapter, params);
     },
   },
 
   // pages: {
-  //   // signIn: "/authentication/login",
+  //   signIn: "/authentication/login",
   // },
 };
 

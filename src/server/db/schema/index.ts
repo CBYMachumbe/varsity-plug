@@ -2,3 +2,8 @@ export { default as user } from "./user";
 export { default as verificationTokens } from "./vefication-token";
 export { default as sessions } from "./sessions";
 export { default as account } from "./account";
+export { default as grade } from "./grade";
+export { default as score } from "./score";
+export { default as subject } from "./subjects";
+export { default as learner } from "./learner";
+export { default as learnerGrade } from "./learner-grade";

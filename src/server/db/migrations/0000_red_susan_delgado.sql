@@ -51,6 +51,7 @@ CREATE TABLE `session` (
 --> statement-breakpoint
 CREATE TABLE `subject` (
 	`subject_id` varchar(255) NOT NULL,
+	`category` enum('Home Language','First Additional Language','Mathematics','Life Orientation','Other') NOT NULL,
 	`label` varchar(255) NOT NULL,
 	CONSTRAINT `subject_subject_id` PRIMARY KEY(`subject_id`)
 );

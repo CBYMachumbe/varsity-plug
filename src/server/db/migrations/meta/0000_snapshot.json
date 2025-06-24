@@ -1,7 +1,7 @@
 {
   "version": "5",
   "dialect": "mysql",
-  "id": "784e4461-df39-4e82-bc85-cb26094a3eeb",
+  "id": "f5ddc110-c6c2-409a-805b-ef95eb9d0853",
   "prevId": "00000000-0000-0000-0000-000000000000",
   "tables": {
     "account": {
@@ -424,6 +424,13 @@
         "subject_id": {
           "name": "subject_id",
           "type": "varchar(255)",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "category": {
+          "name": "category",
+          "type": "enum('Home Language','First Additional Language','Mathematics','Life Orientation','Other')",
           "primaryKey": false,
           "notNull": true,
           "autoincrement": false

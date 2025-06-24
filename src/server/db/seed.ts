@@ -21,4 +21,5 @@ for (const table of [schema.user, schema.account]) {
 await db.execute(sql.raw(`SET FOREIGN_KEY_CHECKS = 1`));
 await seeds.user(db);
 await seeds.grade(db);
+await seeds.subject(db);
 await connection.end();

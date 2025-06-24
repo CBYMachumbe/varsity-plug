@@ -13,7 +13,8 @@ const globalForDb = globalThis as unknown as {
 };
 
 export const connection =
-  globalForDb.conn ?? createPool({ uri: env.DATABASE_URL });
+  globalForDb.conn ??
+  createPool({ uri: "mysql://root:default@localhost:3308/varsity-plug" });
 if (env.NODE_ENV !== "production") globalForDb.conn = connection;
 
 const db = drizzle(connection, { schema, mode: "default", logger: true });

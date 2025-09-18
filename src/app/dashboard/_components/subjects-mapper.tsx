@@ -1,3 +1,5 @@
+"use client";
+
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -18,46 +20,107 @@ import {
   DialogTrigger,
 } from "@/components/ui/dialog";
 import { Edit } from "lucide-react";
-import { subjectOptions } from "../data";
 import { Label } from "@/components/ui/label";
+import { api } from "@/trpc/react";
+
+type FormSubject = {
+  subjectId: string;
+  grade: number;
+  category:
+    | "Home Language"
+    | "First Additional Language"
+    | "Mathematics"
+    | "Life Orientation"
+    | "Other";
+  formLabel: string;
+};
 
 export const SubjectsMapper = ({
-  isModalOpen,
-  setIsModalOpen,
+  mapperLabel = "Edit Subjects",
 }: {
-  isModalOpen: boolean;
-  setIsModalOpen: (open: boolean) => void;
+  mapperLabel: string;
 }) => {
-  const [grades, setGrades] = useState({
-    "Home Language": { subject: "English", grade: 75 },
-    "First Additional Language": { subject: "Afrikaans", grade: 70 },
-    Mathematics: { subject: "Mathematics", grade: 80 },
-    "Life Orientation": { subject: "Life Orientation", grade: 85 },
-    "Subject 1": { subject: "Physical Sciences", grade: 78 },
-    "Subject 2": { subject: "Life Sciences", grade: 82 },
-    "Subject 3": { subject: "Geography", grade: 76 },
-  });
+  const [isModalOpen, setIsModalOpen] = useState(false);
+  const { data } = api.subjects.getAllSubjects.useQuery();
+  const subjects = data?.subjects;
 
-  const updateSubject = (category, subject) => {
-    setGrades((prev) => ({
-      ...prev,
-      [category]: { ...prev[category], subject },
-    }));
+  const [grades, setGrades] = useState<FormSubject[]>([
+    {
+      formLabel: "Home Language",
+      subjectId: "a185954c-5a99-46f5-8c33-41698a391b40",
+      grade: 75,
+      category: "Home Language",
+    },
+    {
+      formLabel: "First Additional Language",
+      subjectId: "0cb841b0-0ba0-4f9b-b49b-0dc1032b252a",
+      grade: 70,
+      category: "First Additional Language",
+    },
+    {
+      formLabel: "Mathematics",
+      subjectId: "ef35c88d-f071-48b4-8bb5-bf113ca0296c",
+      grade: 80,
+      category: "Mathematics",
+    },
+    {
+      formLabel: "Life Orientation",
+      subjectId: "11de810e-2941-4119-8719-0e751d3b3570",
+      grade: 85,
+      category: "Life Orientation",
+    },
+    {
+      formLabel: "Subject 1",
+      subjectId: "18c2f264-82d1-4249-8379-8822289e7bb0",
+      grade: 78,
+      category: "Other",
+    },
+    {
+      formLabel: "Subject 2",
+      subjectId: "93375d71-feed-4e99-8fa4-2e56dadcab2b",
+      grade: 82,
+      category: "Other",
+    },
+    {
+      formLabel: "Subject 3",
+      subjectId: "c463dd77-2abf-409c-8042-f4d19a1b52b6",
+      grade: 76,
+      category: "Other",
+    },
+  ]);
+
+  const updateSubject = (formLabel: string, subjectId: string) => {
+    const indexToUpdate = grades.findIndex(
+      ({ formLabel: label }) => label === formLabel,
+    );
+    if (indexToUpdate === -1 || !subjects) return;
+    const subject = grades[indexToUpdate];
+    if (subject && subject.subjectId !== subjectId) {
+      subject.subjectId = subjectId;
+      setGrades([...grades]);
+    }
   };
 
-  const updateGrade = (category, grade) => {
-    setGrades((prev) => ({
-      ...prev,
-      [category]: { ...prev[category], grade: Number(grade) },
-    }));
+  const updateGrade = (formLabel: string, grade: string) => {
+    const indexToUpdate = grades.findIndex(
+      ({ formLabel: label }) => label === formLabel,
+    );
+    if (indexToUpdate === -1 || !subjects) return;
+    const subject = grades[indexToUpdate];
+    if (subject) {
+      subject.grade = Number(grade);
+      setGrades([...grades]);
+    }
   };
+
+  if (!subjects) return null;
 
   return (
     <Dialog open={isModalOpen} onOpenChange={setIsModalOpen}>
       <DialogTrigger asChild>
         <Button variant="outline" size="sm">
           <Edit className="mr-2 h-4 w-4" />
-          Edit Subjects
+          {mapperLabel}
         </Button>
       </DialogTrigger>
       <DialogContent className="sm:max-w-[425px]">
@@ -69,24 +132,27 @@ export const SubjectsMapper = ({
           </DialogDescription>
         </DialogHeader>
         <div className="grid gap-4 py-4">
-          {Object.entries(grades).map(([category, { subject, grade }]) => (
-            <div key={category} className="grid grid-cols-4 items-center gap-4">
+          {grades.map(({ subjectId, grade, category, formLabel }) => (
+            <div
+              key={formLabel}
+              className="grid grid-cols-4 items-center gap-4"
+            >
               <Label className="text-right">
-                {category === "First Additional Language"
+                {formLabel === "First Additional Language"
                   ? `First Add'l Language`
-                  : category}
+                  : formLabel}
               </Label>
               <Select
-                value={subject}
-                onValueChange={(value) => updateSubject(category, value)}
+                value={subjectId}
+                onValueChange={(value) => updateSubject(formLabel, value)}
               >
                 <SelectTrigger className="col-span-2">
                   <SelectValue placeholder="Select subject" />
                 </SelectTrigger>
                 <SelectContent>
-                  {subjectOptions[category].map((option) => (
-                    <SelectItem key={option} value={option}>
-                      {option}
+                  {subjects[category].map((option) => (
+                    <SelectItem key={option.subjectId} value={option.subjectId}>
+                      {option.label}
                     </SelectItem>
                   ))}
                 </SelectContent>
@@ -94,7 +160,7 @@ export const SubjectsMapper = ({
               <Input
                 type="number"
                 value={grade}
-                onChange={(e) => updateGrade(category, e.target.value)}
+                onChange={(e) => updateGrade(formLabel, e.target.value)}
                 className="col-span-1"
                 min="0"
                 max="100"

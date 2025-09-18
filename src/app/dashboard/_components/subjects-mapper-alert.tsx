@@ -1,27 +1,18 @@
 import { Alert, AlertDescription, AlertTitle } from "@/components/ui/alert";
-import { Button } from "@/components/ui/button";
-import { AlertTriangle, Edit } from "lucide-react";
+import { AlertTriangle } from "lucide-react";
+import { SubjectsMapper } from "./subjects-mapper";
 
-export const SubjectsPlaceholder = ({
-  mapped,
-  openMapper,
-}: {
-  mapped: boolean;
-  openMapper: () => void;
-}) =>
+export const SubjectsPlaceholder = ({ mapped }: { mapped: boolean }) =>
   !mapped && (
     <Alert variant="default" className="my-6">
       <AlertTriangle className="h-4 w-4" />
       <AlertTitle>Your recommendations can be more accurate!</AlertTitle>
       <AlertDescription>
-        <p>
+        <p className="mb-2">
           Map your subjects to get personalized university and course
           recommendations based on your specific grades and interests.
         </p>
-        <Button variant="outline" className="mt-2" onClick={openMapper}>
-          <Edit className="mr-2 h-4 w-4" />
-          Map Your Subjects Now
-        </Button>
+        <SubjectsMapper mapperLabel="Map Your Subjects Now" />
       </AlertDescription>
     </Alert>
   );

@@ -16,48 +16,12 @@ import { SubjectsPlaceholder } from "./_components/subjects-mapper-alert";
 import { useSession } from "next-auth/react";
 import { QualificationTabs } from "./_components/qualification-tabs";
 import { APSScoreCard } from "./_components/aps-score-card";
-// import { api } from "@/trpc/react";
-
-// Mock data - replace with actual data fetching in a real application
-const studentData = {
-  name: "John Doe",
-  apsScore: 32,
-  maxApsScore: 42,
-  grades: [
-    { subject: "English", grade: 62 },
-    { subject: "Mathematics", grade: 72 },
-    { subject: "Physical Science", grade: 76 },
-    { subject: "Life Sciences", grade: 82 },
-    { subject: "Geography", grade: 79 },
-    { subject: "History", grade: 88 },
-  ],
-  recommendedvarsities: [
-    { id: 1, name: "University of Example", minAps: 30 },
-    { id: 2, name: "Sample State University", minAps: 28 },
-    { id: 3, name: "Tech Institute", minAps: 32 },
-  ],
-  recommendedCourses: [
-    {
-      id: 1,
-      name: "Bachelor of Science in Computer Science",
-      university: "University of Example",
-    },
-    {
-      id: 2,
-      name: "Bachelor of Arts in History",
-      university: "Sample State University",
-    },
-    { id: 3, name: "Bachelor of Engineering", university: "Tech Institute" },
-    {
-      id: 4,
-      name: "Bachelor of Commerce",
-      university: "University of Example",
-    },
-  ],
-};
+import { api } from "@/trpc/react";
+import { getStoredSubjects } from "@/lib/helpers/aps-score";
 
 export default function DashboardPage() {
   const session = useSession();
+  const { data: learnerGrades } = api.leanerGrade.getLearnerGrades.useQuery();
 
   return (
     <div className="container mx-auto px-2 py-10">
@@ -77,17 +41,21 @@ export default function DashboardPage() {
           </CardHeader>
           <CardContent>
             <ul className="space-y-2">
-              {studentData.grades.map((subject) => (
+              {learnerGrades?.map((grade) => (
                 <li
-                  key={subject.subject}
+                  key={grade.subjectId}
                   className="flex items-center justify-between"
                 >
-                  <span>{subject.subject}</span>
+                  <span>{grade.subject.label}</span>
                   <Badge
-                    className={subject.grade >= 80 ? "bg-primary/20" : ""}
-                    variant={subject.grade >= 80 ? "secondary" : "outline"}
+                    className={
+                      Number(grade.mark ?? 0) >= 80 ? "bg-primary/20" : ""
+                    }
+                    variant={
+                      Number(grade.mark ?? 0) >= 80 ? "secondary" : "outline"
+                    }
                   >
-                    {subject.grade}%
+                    {Number(grade.mark ?? 0)}%
                   </Badge>
                 </li>
               ))}
@@ -96,7 +64,7 @@ export default function DashboardPage() {
         </Card>
       </div>
 
-      <SubjectsPlaceholder mapped={false} />
+      <SubjectsPlaceholder />
       <QualificationTabs />
 
       <Card className="mt-6">

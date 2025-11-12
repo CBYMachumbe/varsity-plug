@@ -32,7 +32,8 @@ export const CreateOrUpdateGradeForm = ({
   const { data: grades } = api.grade.getGrades.useQuery();
   const { invalidate: invalidateLearnerData } =
     api.useUtils().learner.getLearner;
-  const { data: learnerGradeData } = api.leanerGrade.getLearnerGrade.useQuery();
+  const { data: learnerGradeData } =
+    api.leanerGrade.getLearnerGrades.useQuery();
 
   const { mutateAsync: updateLearnerGrade } =
     api.learner.updateLearnerGrade.useMutation();

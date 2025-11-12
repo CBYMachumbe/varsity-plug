@@ -22,6 +22,8 @@ import {
 import { Edit } from "lucide-react";
 import { Label } from "@/components/ui/label";
 import { api } from "@/trpc/react";
+import { toast } from "sonner";
+import { clearStoredSubject } from "@/lib/helpers/aps-score";
 
 type FormSubject = {
   subjectId: string;
@@ -42,7 +44,14 @@ export const SubjectsMapper = ({
 }) => {
   const [isModalOpen, setIsModalOpen] = useState(false);
   const { data } = api.subjects.getAllSubjects.useQuery();
+  const { data: learner } = api.learner.getLearner.useQuery();
+  const { mutateAsync: submitMappedGrades } =
+    api.leanerGrade.createOrUpdateLearnerGrade.useMutation();
   const subjects = data?.subjects;
+  const { invalidate: invalidateLearnerData } =
+    api.useUtils().learner.getLearner;
+  const { invalidate: invalidateLearnerGradeData } =
+    api.useUtils().leanerGrade.getLearnerGrades;
 
   const [grades, setGrades] = useState<FormSubject[]>([
     {
@@ -113,11 +122,22 @@ export const SubjectsMapper = ({
     }
   };
 
-  const submitGrades = () => {
-    // TODO: Submit grades to the server or perform any action needed
-    // Show toaster & updated score after
-    console.log("Submitted grades:", grades);
+  const submitGrades = async () => {
+    await submitMappedGrades({
+      gradeId: learner?.gradeId || "",
+      learnerId: learner?.leanerId || "",
+      marks: grades.map(({ subjectId, category, grade }) => ({
+        subjectId,
+        category,
+        obtainedMarks: grade,
+      })),
+    });
+    toast.success("Your marks have been updated successfully!");
+    invalidateLearnerData();
+    invalidateLearnerGradeData();
     setIsModalOpen(false);
+    // todo: clear subjects from local storage
+    clearStoredSubject();
   };
 
   if (!subjects) return null;

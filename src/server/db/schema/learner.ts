@@ -1,8 +1,9 @@
 import { relations } from "drizzle-orm";
-import { index, int, primaryKey, varchar } from "drizzle-orm/mysql-core";
+import { index, primaryKey, varchar } from "drizzle-orm/mysql-core";
 import users from "./user";
 import scores from "./score";
 import { createTable } from "@/lib/drizzle-helpers";
+import grades from "./grade";
 
 const learners = createTable(
   "learner",
@@ -17,7 +18,9 @@ const learners = createTable(
     scoreId: varchar("score_id", { length: 255 })
       .notNull()
       .references(() => scores.scoreId),
-    grade: int("grade"),
+    gradeId: varchar("grade_id", { length: 255 })
+      .notNull()
+      .references(() => grades.gradeId),
   },
   (learner) => ({
     compoundKey: primaryKey({
@@ -32,6 +35,10 @@ export const learnerRelations = relations(learners, ({ one }) => ({
   score: one(scores, {
     fields: [learners.scoreId],
     references: [scores.scoreId],
+  }),
+  grade: one(grades, {
+    fields: [learners.gradeId],
+    references: [grades.gradeId],
   }),
 }));
 

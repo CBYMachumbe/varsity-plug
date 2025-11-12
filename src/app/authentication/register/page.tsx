@@ -25,8 +25,7 @@ const Register = () => {
     </div>
   );
 };
-
-export const RegistrationSchema = z
+const RegistrationSchema = z
   .object({
     firstName: z.string(),
     lastName: z.string(),

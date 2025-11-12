@@ -1,5 +1,8 @@
+import { gradeRouter } from "./routers/grade";
 import { subjectRouter } from "@/server/api/routers/subject";
 import { createCallerFactory, createTRPCRouter } from "@/server/api/trpc";
+import { learnerRouter } from "./routers/learner";
+import { learnerGradeRouter } from "./routers/learnerGrade";
 
 /**
  * This is the primary router for your server.
@@ -8,6 +11,9 @@ import { createCallerFactory, createTRPCRouter } from "@/server/api/trpc";
  */
 export const appRouter = createTRPCRouter({
   subjects: subjectRouter,
+  learner: learnerRouter,
+  grade: gradeRouter,
+  leanerGrade: learnerGradeRouter,
 });
 
 // export type definition of API

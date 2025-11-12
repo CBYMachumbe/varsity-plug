@@ -15,6 +15,7 @@ import { SubjectsMapper } from "./_components/subjects-mapper";
 import { SubjectsPlaceholder } from "./_components/subjects-mapper-alert";
 import { useSession } from "next-auth/react";
 import { QualificationTabs } from "./_components/qualification-tabs";
+import { APSScoreCard } from "./_components/aps-score-card";
 // import { api } from "@/trpc/react";
 
 // Mock data - replace with actual data fetching in a real application
@@ -65,28 +66,7 @@ export default function DashboardPage() {
       </h1>
 
       <div className="grid gap-6 md:grid-cols-2">
-        <Card className="relative flex flex-col justify-between">
-          <div className="absolute right-0 top-0">
-            <Sparkles className="m-8 size-32 text-secondary" />
-          </div>
-          <CardHeader>
-            <CardTitle>Your APS Score</CardTitle>
-            <CardDescription>Based on your current grades</CardDescription>
-          </CardHeader>
-          <CardContent>
-            <div className="mb-2 text-5xl font-bold">
-              <span className="!text-9xl text-primary">
-                {studentData.apsScore}
-              </span>{" "}
-              /{studentData.maxApsScore}
-            </div>
-            <Progress
-              value={(studentData.apsScore / studentData.maxApsScore) * 100}
-              className="w-full"
-            />
-          </CardContent>
-        </Card>
-
+        <APSScoreCard />
         <Card className="">
           <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
             <div>

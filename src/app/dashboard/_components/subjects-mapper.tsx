@@ -113,6 +113,13 @@ export const SubjectsMapper = ({
     }
   };
 
+  const submitGrades = () => {
+    // TODO: Submit grades to the server or perform any action needed
+    // Show toaster & updated score after
+    console.log("Submitted grades:", grades);
+    setIsModalOpen(false);
+  };
+
   if (!subjects) return null;
 
   return (
@@ -169,7 +176,7 @@ export const SubjectsMapper = ({
           ))}
         </div>
         <DialogFooter>
-          <Button onClick={() => setIsModalOpen(false)}>Save changes</Button>
+          <Button onClick={submitGrades}>Save changes</Button>
         </DialogFooter>
       </DialogContent>
     </Dialog>

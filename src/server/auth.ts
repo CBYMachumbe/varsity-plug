@@ -1,5 +1,6 @@
 import { DrizzleAdapter } from "@auth/drizzle-adapter";
-import { getServerSession, type User, type NextAuthOptions } from "next-auth";
+import { getServerSession, type NextAuthOptions } from "next-auth";
+import { type InferSelectModel } from "drizzle-orm";
 
 import CredentialsProvider from "next-auth/providers/credentials";
 import DiscordProvider from "next-auth/providers/discord";
@@ -47,7 +48,9 @@ export const authOptions: NextAuthOptions = {
           placeholder: "password",
         },
       },
-      async authorize(credentials): Promise<User | null> {
+      async authorize(
+        credentials,
+      ): Promise<InferSelectModel<typeof user> | null> {
         return await authorize(credentials);
       },
     }),
@@ -61,6 +64,14 @@ export const authOptions: NextAuthOptions = {
     },
     redirect() {
       return "/dashboard";
+    },
+    async session({ session, token, user }) {
+      if (user) {
+        session.user.id = user.id;
+      } else if (token) {
+        session.user.id = token.sub ?? (token.id as string | undefined) ?? "";
+      }
+      return session;
     },
   },
   jwt: {

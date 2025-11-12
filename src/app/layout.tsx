@@ -5,6 +5,7 @@ import { type Metadata } from "next";
 
 import { Navbar } from "@/components/navbar";
 import { Footer } from "@/components/footer";
+import { Toaster } from "@/components/ui/sonner";
 
 import { Providers } from "@/components/providers";
 
@@ -25,6 +26,7 @@ export default function RootLayout({
           <div className="flex h-screen flex-col">
             <Navbar />
             {children}
+            <Toaster position="top-center" />
             <Footer />
           </div>
         </Providers>

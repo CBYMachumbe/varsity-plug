@@ -1,14 +1,18 @@
 "use client";
 
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import { useParams } from "next/navigation";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
-import { Search, BookOpen, MapPin, Building, Calendar } from "lucide-react";
-import { Badge } from "@/components/ui/badge";
-import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
+import { Search, BookOpen } from "lucide-react";
+import { api } from "@/trpc/react";
+import clsx from "clsx";
+import {
+  VarsityPageBanner,
+  VarsityPageHeader,
+} from "../_components/VarsityPageHeader";
 
 const universities = [
   {
@@ -43,13 +47,17 @@ const universities = [
 
 export default function UniversityPage() {
   const params = useParams();
-  const universityId = Number(params.id);
+  const universityId = 1;
   const university = universities.find((u) => u.id === universityId);
+
+  const { data: varsity } = api.varsity.getVarsityByAlias.useQuery({
+    alias: params.id as string,
+  });
 
   const [searchTerm, setSearchTerm] = useState("");
   const [filter, setFilter] = useState("All");
 
-  if (!university) {
+  if (!varsity) {
     return (
       <div className="container mx-auto py-10 text-center">
         University not found
@@ -57,7 +65,17 @@ export default function UniversityPage() {
     );
   }
 
-  const filteredCourses = university.courses.filter(
+  const varsityType = varsity.isPublic ? "Public" : "Private";
+  const varsityHue = varsity?.hue;
+
+  const bannerClasses = clsx(
+    `absolute inset-0 bg-opacity-50 bg-gradient-to-t from-background from-10% dark:from-green md:rounded-md`,
+    varsity.hue
+      ? `to-[${varsityHue}] dark:to-[${varsityHue}]`
+      : "to-primary dark:to-primary",
+  );
+
+  const filteredCourses = university?.courses.filter(
     (course) =>
       course.name.toLowerCase().includes(searchTerm.toLowerCase()) &&
       (filter === "All" || course.faculty === filter),
@@ -65,52 +83,14 @@ export default function UniversityPage() {
 
   const faculties = [
     "All",
-    ...new Set(university.courses.map((course) => course.faculty)),
+    ...new Set(university?.courses.map((course) => course.faculty)),
   ];
 
   return (
     <div className="flex flex-col md:mx-10">
-      <div className="relative h-[200px] w-full md:mt-2">
-        <div className="absolute inset-0 bg-opacity-50 bg-gradient-to-t from-background from-10% to-primary dark:from-black dark:to-primary md:rounded-md" />
-      </div>
+      <VarsityPageBanner hue={varsityHue} />
       <div className="container mx-auto px-4 py-6 sm:px-6 lg:px-8">
-        <div className="-mt-28 mb-6 flex flex-col md:flex-row md:items-end">
-          <div className="z-10 mb-4 h-full flex-shrink-0 md:mb-0 md:mr-4">
-            <Avatar className="size-32 rounded-full border-4 border-white font-bold">
-              <AvatarImage src={university.icon} />
-              <AvatarFallback>UE</AvatarFallback>
-            </Avatar>
-          </div>
-          <div className="text- z-10 flex-grow">
-            <h1 className="text-3xl font-bold md:text-4xl">
-              {university.name}
-            </h1>
-            <div className="mt-2 flex flex-wrap items-center text-sm">
-              <span className="mb-2 mr-4 flex items-center">
-                <MapPin className="mr-1 h-4 w-4" /> {university.location}
-              </span>
-              <span className="mb-2 mr-4 flex items-center">
-                <Building className="mr-1 h-4 w-4" /> {university.type}
-              </span>
-              <span className="mb-2 flex items-center">
-                <Calendar className="mr-1 h-4 w-4" /> Application:{" "}
-                {new Date(university.applicationStart).toLocaleDateString()} -{" "}
-                {new Date(university.applicationEnd).toLocaleDateString()}
-              </span>
-            </div>
-          </div>
-        </div>
-        <Card className="mb-6">
-          <CardContent className="p-6">
-            <p>{university.description}</p>
-            <div className="mt-4">
-              <Badge variant="outline" className="mr-2">
-                {university.type}
-              </Badge>
-              <Badge variant="outline">Applications Open</Badge>
-            </div>
-          </CardContent>
-        </Card>
+        <VarsityPageHeader varsity={varsity} />
 
         <Tabs defaultValue="courses" className="mt-6">
           <TabsList>
@@ -149,7 +129,7 @@ export default function UniversityPage() {
                   </div>
                 </div>
                 <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
-                  {filteredCourses.map((course) => (
+                  {filteredCourses?.map((course) => (
                     <Card className="border" key={course.id}>
                       <CardContent className="p-4">
                         <h3 className="flex items-center font-semibold">
@@ -163,7 +143,7 @@ export default function UniversityPage() {
                     </Card>
                   ))}
                 </div>
-                {filteredCourses.length === 0 && (
+                {filteredCourses?.length === 0 && (
                   <p className="mt-4 text-center text-muted-foreground">
                     No courses found matching your criteria.
                   </p>
@@ -178,7 +158,7 @@ export default function UniversityPage() {
               </CardHeader>
               <CardContent>
                 <p>
-                  Admissions information for {university.name} will be available
+                  Admissions information for {varsity.name} will be available
                   soon.
                 </p>
               </CardContent>
@@ -191,8 +171,8 @@ export default function UniversityPage() {
               </CardHeader>
               <CardContent>
                 <p>
-                  Information about campus facilities at {university.name} will
-                  be available soon.
+                  Information about campus facilities at {varsity.name} will be
+                  available soon.
                 </p>
               </CardContent>
             </Card>

@@ -1,0 +1,47 @@
+[
+  {
+    "varsity": "uj",
+    "courses": [
+      {
+        "name": "Computer Science",
+        "faculty": "Science"
+      },
+      {
+        "name": "Mechanical Engineering",
+        "faculty": "Engineering"
+      },
+      {
+        "name": "Accounting",
+        "faculty": "Economics"
+      },
+      {
+        "name": "Law",
+        "faculty": "Law"
+      },
+      {
+        "name": "Psychology",
+        "faculty": "Humanities"
+      },
+      {
+        "name": "Marketing Management",
+        "faculty": "Management"
+      },
+      {
+        "name": "Electrical Engineering",
+        "faculty": "Engineering"
+      },
+      {
+        "name": "Biochemistry",
+        "faculty": "Science"
+      },
+      {
+        "name": "Education",
+        "faculty": "Education"
+      },
+      {
+        "name": "Information Technology",
+        "faculty": "Science"
+      }
+    ]
+  }
+]

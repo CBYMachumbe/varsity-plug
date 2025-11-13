@@ -54,13 +54,15 @@ export default function UniversityPage() {
     alias: params.id as string,
   });
 
+  console.log(varsity);
+
   const [searchTerm, setSearchTerm] = useState("");
   const [filter, setFilter] = useState("All");
 
-  const filteredCourses = university?.courses.filter(
+  const filteredCourses = varsity?.courses.filter(
     (course) =>
       course.name.toLowerCase().includes(searchTerm.toLowerCase()) &&
-      (filter === "All" || course.faculty === filter),
+      (filter === "All" || course.faculty.name === filter),
   );
 
   const faculties = [
@@ -114,14 +116,14 @@ export default function UniversityPage() {
                 </div>
                 <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
                   {filteredCourses?.map((course) => (
-                    <Card className="border" key={course.id}>
+                    <Card className="border" key={course.courseId}>
                       <CardContent className="p-4">
                         <h3 className="flex items-center font-semibold">
                           <BookOpen className="mr-2" />
                           {course.name}
                         </h3>
                         <p className="mt-1 text-sm text-muted-foreground">
-                          {course.faculty}
+                          {course.faculty.name}
                         </p>
                       </CardContent>
                     </Card>

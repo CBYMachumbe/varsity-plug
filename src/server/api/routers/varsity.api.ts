@@ -7,6 +7,11 @@ export const varsityRouter = createTRPCRouter({
     .query(async ({ ctx, input }) => {
       const university = await ctx.db.query.varsities.findFirst({
         where: (uni, { eq }) => eq(uni.alias, input.alias.toLocaleUpperCase()),
+        with: {
+          courses: {
+            with: { faculty: true },
+          },
+        },
       });
       return university;
     }),

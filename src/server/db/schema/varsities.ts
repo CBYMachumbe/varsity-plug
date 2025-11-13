@@ -1,5 +1,7 @@
-import { boolean, date, int, varchar } from "drizzle-orm/mysql-core";
+import { boolean, date, varchar } from "drizzle-orm/mysql-core";
 import { createTable } from "@/lib/drizzle-helpers";
+import courses from "./course";
+import { relations } from "drizzle-orm";
 
 const varsities = createTable("varsities", {
   varsityId: varchar("varsity_id", { length: 255 })
@@ -19,5 +21,9 @@ const varsities = createTable("varsities", {
   applicationEndDate: date("application_end_date").notNull(),
   applicationUrl: varchar("application_url", { length: 255 }).notNull(),
 });
+
+export const varsityRelations = relations(varsities, ({ many }) => ({
+  courses: many(courses),
+}));
 
 export default varsities;

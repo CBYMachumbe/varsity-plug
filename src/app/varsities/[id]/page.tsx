@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useState } from "react";
 import { useParams } from "next/navigation";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
@@ -8,11 +8,11 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Search, BookOpen } from "lucide-react";
 import { api } from "@/trpc/react";
-import clsx from "clsx";
 import {
   VarsityPageBanner,
   VarsityPageHeader,
 } from "../_components/VarsityPageHeader";
+import { VarsityPageSkeleton } from "../_components/VarsityPageSkeleton";
 
 const universities = [
   {
@@ -50,30 +50,12 @@ export default function UniversityPage() {
   const universityId = 1;
   const university = universities.find((u) => u.id === universityId);
 
-  const { data: varsity } = api.varsity.getVarsityByAlias.useQuery({
+  const { data: varsity, isLoading } = api.varsity.getVarsityByAlias.useQuery({
     alias: params.id as string,
   });
 
   const [searchTerm, setSearchTerm] = useState("");
   const [filter, setFilter] = useState("All");
-
-  if (!varsity) {
-    return (
-      <div className="container mx-auto py-10 text-center">
-        University not found
-      </div>
-    );
-  }
-
-  const varsityType = varsity.isPublic ? "Public" : "Private";
-  const varsityHue = varsity?.hue;
-
-  const bannerClasses = clsx(
-    `absolute inset-0 bg-opacity-50 bg-gradient-to-t from-background from-10% dark:from-green md:rounded-md`,
-    varsity.hue
-      ? `to-[${varsityHue}] dark:to-[${varsityHue}]`
-      : "to-primary dark:to-primary",
-  );
 
   const filteredCourses = university?.courses.filter(
     (course) =>
@@ -86,9 +68,11 @@ export default function UniversityPage() {
     ...new Set(university?.courses.map((course) => course.faculty)),
   ];
 
-  return (
+  return isLoading ? (
+    <VarsityPageSkeleton />
+  ) : (
     <div className="flex flex-col md:mx-10">
-      <VarsityPageBanner hue={varsityHue} />
+      <VarsityPageBanner hue={varsity?.hue} />
       <div className="container mx-auto px-4 py-6 sm:px-6 lg:px-8">
         <VarsityPageHeader varsity={varsity} />
 
@@ -158,7 +142,7 @@ export default function UniversityPage() {
               </CardHeader>
               <CardContent>
                 <p>
-                  Admissions information for {varsity.name} will be available
+                  Admissions information for {varsity?.name} will be available
                   soon.
                 </p>
               </CardContent>
@@ -171,7 +155,7 @@ export default function UniversityPage() {
               </CardHeader>
               <CardContent>
                 <p>
-                  Information about campus facilities at {varsity.name} will be
+                  Information about campus facilities at {varsity?.name} will be
                   available soon.
                 </p>
               </CardContent>

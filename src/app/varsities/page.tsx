@@ -1,15 +1,11 @@
 import Link from "next/link";
-import { Input } from "@/components/ui/input";
-import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { School, Search } from "lucide-react";
+import { School } from "lucide-react";
 import { api } from "@/trpc/server";
 import { VarsitySearchBar } from "./_components/varsity-search-bar";
 
 export default async function UniversitiesPage() {
   const universities = await api.varsity.getAllVarsities();
-
-  console.log(universities.map((u) => u.hue));
 
   return (
     <div className="container px-2 py-10 md:mx-auto">

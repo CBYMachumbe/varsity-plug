@@ -4,8 +4,8 @@ import { MapPin, School, Calendar } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import clsx from "clsx";
-import { AppRouter } from "@/server/api/root";
-import { inferRouterOutputs } from "@trpc/server";
+import { type AppRouter } from "@/server/api/root";
+import { type inferRouterOutputs } from "@trpc/server";
 
 type VarsityPageHeaderProps = {
   varsity?: inferRouterOutputs<AppRouter>["varsity"]["getVarsityByAlias"];
@@ -62,7 +62,7 @@ export const VarsityPageHeader = ({ varsity }: VarsityPageHeaderProps) => {
   );
 };
 
-export const VarsityPageBanner = ({ hue }: { hue: string }) => {
+export const VarsityPageBanner = ({ hue }: { hue?: string }) => {
   const bannerClasses = clsx(
     `absolute inset-0 bg-opacity-50 bg-gradient-to-t from-background from-10% dark:from-green md:rounded-md`,
     hue ? `to-[${hue}] dark:to-[${hue}]` : "to-primary dark:to-primary",

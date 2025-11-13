@@ -1,0 +1,1 @@
+ALTER TABLE `varsities` ADD `alias` varchar(10) NOT NULL;

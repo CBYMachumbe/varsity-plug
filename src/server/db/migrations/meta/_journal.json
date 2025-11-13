@@ -8,6 +8,34 @@
       "when": 1750762516340,
       "tag": "0000_red_susan_delgado",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1763030631252,
+      "tag": "0001_material_gauntlet",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1763031029892,
+      "tag": "0002_parallel_shadow_king",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1763031324095,
+      "tag": "0003_volatile_onslaught",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "5",
+      "when": 1763031733019,
+      "tag": "0004_needy_bishop",
+      "breakpoints": true
     }
   ]
 }

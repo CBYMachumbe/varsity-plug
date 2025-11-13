@@ -1,0 +1,1 @@
+ALTER TABLE `varsities` ADD `banner` varchar(255) NOT NULL;

@@ -1,0 +1,1 @@
+ALTER TABLE `varsities` MODIFY COLUMN `application_end_date` date NOT NULL;

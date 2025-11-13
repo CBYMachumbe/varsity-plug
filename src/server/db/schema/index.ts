@@ -12,3 +12,4 @@ export { default as learner } from "./learner";
 export { learnerRelations } from "./learner";
 export { default as learnerGrade } from "./learner-grade";
 export { leanerGradeRelations } from "./learner-grade";
+export { default as varsities } from "./varsities";

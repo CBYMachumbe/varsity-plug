@@ -12,14 +12,15 @@ async function resetTable(db: iDB, table: Table) {
   return db.execute(sql.raw(`TRUNCATE TABLE ${getTableName(table)} `));
 }
 
-await db.execute(sql.raw(`SET FOREIGN_KEY_CHECKS = 0`));
+// await db.execute(sql.raw(`SET FOREIGN_KEY_CHECKS = 0`));
 
-for (const table of [schema.user, schema.account]) {
-  await resetTable(db, table);
-}
+// for (const table of [schema.user, schema.account]) {
+//   await resetTable(db, table);
+// }
 
-await db.execute(sql.raw(`SET FOREIGN_KEY_CHECKS = 1`));
-await seeds.user(db);
-await seeds.grade(db);
-await seeds.subject(db);
+// await db.execute(sql.raw(`SET FOREIGN_KEY_CHECKS = 1`));
+// await seeds.user(db);
+// await seeds.grade(db);
+// await seeds.subject(db);
+await seeds.varsities(db);
 await connection.end();

@@ -11,3 +11,7 @@ export { default as learnerGrade, leanerGradeRelations } from "./learner-grade";
 export { default as varsities, varsityRelations } from "./varsities";
 export { default as faculty, facultyRelations } from "./faculty";
 export { default as courses, courseRelations } from "./course";
+export {
+  default as courseSubjects,
+  courseSubjectRelations,
+} from "./course-subject";

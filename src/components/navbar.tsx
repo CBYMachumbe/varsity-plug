@@ -15,8 +15,8 @@ export const Navbar = async () => {
           href={session ? "/dashboard" : "/"}
           className="flex items-center text-xl font-bold md:text-2xl"
         >
-          <GraduationCap className="mr-2 size-6 md:size-8" />
-          Varsity Plug
+          <GraduationCap className="mr-2 size-8" />
+          <span className="hidden md:block">Varsity Plug</span>
         </Link>
         <div className="flex items-center space-x-4">
           <Link rel="noopener noreferrer" href="/varsities">

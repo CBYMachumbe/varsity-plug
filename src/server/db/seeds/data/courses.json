@@ -4,43 +4,53 @@
     "courses": [
       {
         "name": "Computer Science",
-        "faculty": "Science"
+        "faculty": "Science",
+        "minimumAPS": 21
       },
       {
         "name": "Mechanical Engineering",
-        "faculty": "Engineering"
+        "faculty": "Engineering",
+        "minimumAPS": 23
       },
       {
         "name": "Accounting",
-        "faculty": "Economics"
+        "faculty": "Economics",
+        "minimumAPS": 21
       },
       {
         "name": "Law",
-        "faculty": "Law"
+        "faculty": "Law",
+        "minimumAPS": 21
       },
       {
         "name": "Psychology",
-        "faculty": "Humanities"
+        "faculty": "Humanities",
+        "minimumAPS": 21
       },
       {
         "name": "Marketing Management",
-        "faculty": "Management"
+        "faculty": "Management",
+        "minimumAPS": 21
       },
       {
         "name": "Electrical Engineering",
-        "faculty": "Engineering"
+        "faculty": "Engineering",
+        "minimumAPS": 21
       },
       {
         "name": "Biochemistry",
-        "faculty": "Science"
+        "faculty": "Science",
+        "minimumAPS": 21
       },
       {
         "name": "Education",
-        "faculty": "Education"
+        "faculty": "Education",
+        "minimumAPS": 21
       },
       {
         "name": "Information Technology",
-        "faculty": "Science"
+        "faculty": "Science",
+        "minimumAPS": 21
       }
     ]
   }

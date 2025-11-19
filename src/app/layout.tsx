@@ -18,13 +18,15 @@ export const metadata: Metadata = {
 
 export default function RootLayout({
   children,
-}: Readonly<{ children: React.ReactNode }>) {
+  modal,
+}: Readonly<{ children: React.ReactNode; modal: React.ReactNode }>) {
   return (
     <html lang="en" className={`${GeistSans.variable}`}>
       <body>
         <Providers>
           <div className="flex h-screen flex-col">
             <Navbar />
+            {modal}
             {children}
             <Toaster position="top-center" />
             <Footer />

@@ -1,0 +1,1 @@
+ALTER TABLE `courseSubject` RENAME COLUMN `is_public` TO `is_required`;

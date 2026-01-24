@@ -15,45 +15,15 @@ import {
 import { VarsityPageSkeleton } from "../_components/VarsityPageSkeleton";
 import { CourseCard } from "../_components/course-card";
 
-const universities = [
-  {
-    id: 1,
-    name: "University of Example",
-    location: "Example City",
-    type: "Public",
-    description:
-      "Discover your passion and shape your future at [University Name]. Our innovative programs in engineering, business, and the arts, taught by world-renowned faculty, will equip you for success. Enjoy a vibrant campus life with over 100 student organizations, state-of-the-art facilities, and a prime location in the heart of [City]. Our dedicated advisors and counselors will support you every step of the way, and our financial aid office offers a variety of scholarships and grants to help you achieve your goals.",
-    bannerImage: "",
-    icon: "",
-    applicationStart: "2023-09-01",
-    applicationEnd: "2024-03-31",
-    courses: [
-      {
-        id: 1,
-        name: "Bachelor of Science in Computer Science",
-        faculty: "Science",
-      },
-      { id: 2, name: "Bachelor of Arts in Literature", faculty: "Arts" },
-      { id: 3, name: "Master of Business Administration", faculty: "Business" },
-      {
-        id: 4,
-        name: "Bachelor of Engineering in Electrical Engineering",
-        faculty: "Engineering",
-      },
-      { id: 5, name: "Bachelor of Medicine", faculty: "Medicine" },
-    ],
-  },
-  // ... other universities
-];
-
 export default function UniversityPage() {
   const params = useParams();
-  const universityId = 1;
-  const university = universities.find((u) => u.id === universityId);
 
-  const { data: varsity, isLoading } = api.varsity.getVarsityByAlias.useQuery({
+  const { data: varsity, isLoading } = api.faculty.getVarsityByAlias.useQuery({
     alias: params.id as string,
   });
+
+  const { data: _faculties, isLoading: facultiesLoading } =
+    api.faculties.getFaculties.useQuery();
 
   const [searchTerm, setSearchTerm] = useState("");
   const [filter, setFilter] = useState("All");
@@ -66,7 +36,7 @@ export default function UniversityPage() {
 
   const faculties = [
     "All",
-    ...new Set(university?.courses.map((course) => course.faculty)),
+    ...new Set(_faculties?.map((faculty) => faculty.name)),
   ];
 
   // todo: apply hue to score of the course the user qualifies for

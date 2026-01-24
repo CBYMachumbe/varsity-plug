@@ -1,4 +1,4 @@
-import { decimal, varchar } from "drizzle-orm/mysql-core";
+import { decimal, varchar, int } from "drizzle-orm/mysql-core";
 import { createTable } from "@/lib/drizzle-helpers";
 import varsities from "./varsities";
 import faculty from "./faculty";
@@ -12,6 +12,10 @@ const courses = createTable("course", {
     .$defaultFn(() => crypto.randomUUID()),
   name: varchar("name", { length: 255 }).notNull(),
   minimumAPS: decimal("minimum_aps").notNull(),
+  programType: varchar("program_type", { length: 255 }).notNull(),
+  nqfLevel: varchar("nqf_level", { length: 3 }).notNull(),
+  qualificationType: varchar("qualification_type", { length: 255 }).notNull(),
+  yearsOfStudy: int("years_of_study").notNull(),
   varsityId: varchar("varsity_id", { length: 255 })
     .notNull()
     .references(() => varsities.varsityId),

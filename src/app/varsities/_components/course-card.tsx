@@ -1,4 +1,4 @@
-import { FacultyDisplay } from "@/components/faculty-display";
+import { FacultyDisplay } from "@/components/varsity";
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent } from "@/components/ui/card";
 import {
@@ -28,10 +28,10 @@ type CourseCardProps = {
 };
 
 export const CourseCard = ({ course, varsityHue }: CourseCardProps) => {
-  // todo: get course by Id
   const { data: fullCourseDetails } = api.courses.getCourseById.useQuery({
     courseId: course?.courseId ?? "",
   });
+
   return (
     <Dialog>
       <DialogTrigger asChild>

@@ -9,3 +9,5 @@ export const gradeRouter = createTRPCRouter({
     });
   }),
 });
+
+// TODO: add a job that adds new grade entries for learners at the start of the year

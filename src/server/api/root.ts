@@ -6,6 +6,7 @@ import { learnerGradeRouter } from "./routers/learnerGrade";
 import { varsityRouter } from "./routers/varsity.api";
 import { coursesRouter } from "./routers/course";
 import { facultyRouter } from "./routers/faculty";
+import { computeRouter } from "./routers/compute";
 
 /**
  * This is the primary router for your server.
@@ -20,6 +21,7 @@ export const appRouter = createTRPCRouter({
   faculty: varsityRouter,
   courses: coursesRouter,
   faculties: facultyRouter,
+  compute: computeRouter,
 });
 
 // export type definition of API

@@ -6,7 +6,7 @@ import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
-import { Search } from "lucide-react";
+import { Search, CloudDownload } from "lucide-react";
 import { api } from "@/trpc/react";
 import {
   VarsityPageBanner,
@@ -22,9 +22,6 @@ export default function UniversityPage() {
     alias: params.id as string,
   });
 
-  const { data: _faculties, isLoading: facultiesLoading } =
-    api.faculties.getFaculties.useQuery();
-
   const [searchTerm, setSearchTerm] = useState("");
   const [filter, setFilter] = useState("All");
 
@@ -34,10 +31,11 @@ export default function UniversityPage() {
       (filter === "All" || course.faculty.name === filter),
   );
 
-  const faculties = [
-    "All",
-    ...new Set(_faculties?.map((faculty) => faculty.name)),
-  ];
+  const varsityCoursesFaculties = varsity?.courses.map(
+    (course) => course.faculty.name,
+  );
+
+  const faculties = ["All", ...new Set(varsityCoursesFaculties)];
 
   // todo: apply hue to score of the course the user qualifies for
 
@@ -94,10 +92,17 @@ export default function UniversityPage() {
                     />
                   ))}
                 </div>
-                {filteredCourses?.length === 0 && (
-                  <p className="mt-4 text-center text-muted-foreground">
-                    No courses found matching your criteria.
-                  </p>
+                {filteredCourses?.length === 0 &&
+                  varsity?.courses.length !== 0 && (
+                    <p className="mt-4 text-center text-muted-foreground">
+                      No courses found matching your criteria.
+                    </p>
+                  )}
+                {varsity?.courses.length === 0 && (
+                  <div className="mt-4 flex flex-col items-center justify-center text-center text-muted-foreground">
+                    <CloudDownload className="mb-2 size-36" />
+                    <p className="text-lg font-bold">Courses coming soon</p>
+                  </div>
                 )}
               </CardContent>
             </Card>

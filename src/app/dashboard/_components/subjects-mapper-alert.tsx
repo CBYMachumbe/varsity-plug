@@ -4,11 +4,19 @@ import { SubjectsMapper } from "./subjects-mapper";
 import { getStoredSubjects } from "@/lib/helpers/aps-score";
 import { useMemo } from "react";
 
-export const SubjectsPlaceholder = () => {
+type SubjectsPlaceholderProps = {
+  hasSubjects: boolean;
+};
+
+export const SubjectsPlaceholder = ({
+  hasSubjects,
+}: SubjectsPlaceholderProps) => {
   const storedStoreSubjects = getStoredSubjects();
   const showAlert = useMemo(() => {
-    return storedStoreSubjects && storedStoreSubjects.length > 0;
-  }, [storedStoreSubjects]);
+    return (
+      !hasSubjects && storedStoreSubjects && storedStoreSubjects.length > 0
+    );
+  }, [hasSubjects, storedStoreSubjects]);
   return (
     showAlert && (
       <Alert variant="default" className="my-6">

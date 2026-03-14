@@ -7,7 +7,6 @@ import {
   CardHeader,
   CardTitle,
 } from "@/components/ui/card";
-import { Progress } from "@/components/ui/progress";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { BookOpen, GraduationCap, Sparkles } from "lucide-react";
@@ -17,17 +16,34 @@ import { useSession } from "next-auth/react";
 import { QualificationTabs } from "./_components/qualification-tabs";
 import { APSScoreCard } from "./_components/aps-score-card";
 import { api } from "@/trpc/react";
-import { getStoredSubjects } from "@/lib/helpers/aps-score";
+import { OnboardingDialog } from "@/components/onboarding";
 
 export default function DashboardPage() {
   const session = useSession();
   const { data: learnerGrades } = api.leanerGrade.getLearnerGrades.useQuery();
+  const { data: qualifiedCourses, refetch } = api.compute.compute.useQuery(
+    undefined,
+    {
+      enabled: false,
+    },
+  );
+
+  console.log("qualifiedCourses", qualifiedCourses);
 
   return (
     <div className="container mx-auto px-2 py-10">
-      <h1 className="mb-6 text-3xl font-bold">
-        Welcome, {session.data?.user?.name}
-      </h1>
+      <div className="flex justify-between">
+        <h1 className="mb-6 text-3xl font-bold">
+          Welcome, {session.data?.user?.name}
+        </h1>
+        <Button
+          onClick={() => refetch()}
+          disabled={!learnerGrades || learnerGrades.length === 0}
+        >
+          <Sparkles className="mr-2" />
+          See what courses you qualify for
+        </Button>
+      </div>
 
       <div className="grid gap-6 md:grid-cols-2">
         <APSScoreCard />
@@ -64,7 +80,9 @@ export default function DashboardPage() {
         </Card>
       </div>
 
-      <SubjectsPlaceholder />
+      <SubjectsPlaceholder
+        hasSubjects={!!learnerGrades && learnerGrades.length > 0}
+      />
       <QualificationTabs />
 
       <Card className="mt-6">
@@ -87,6 +105,7 @@ export default function DashboardPage() {
           </div>
         </CardContent>
       </Card>
+      <OnboardingDialog />
     </div>
   );
 }

@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useCallback } from "react";
+import { useState, useCallback, useMemo } from "react";
 import { cn } from "@/lib/utils";
 import { WelcomeStep } from "./welcome-step";
 import { InterestsStep } from "./interests-step";
@@ -9,6 +9,7 @@ import { CityStep } from "./city-step";
 import { SummaryStep } from "./summary-step";
 import { CompleteStep } from "./complete-step";
 import { type OnboardingData } from "./onboarding";
+import { api } from "@/trpc/react";
 
 const STEPS = [
   { id: "welcome", label: "Welcome" },
@@ -35,6 +36,15 @@ export function OnboardingWizard({
     customCareer: "",
     cities: [],
   });
+
+  const { data: allCities } = api.cities.getAllCities.useQuery();
+
+  const namedCities = useMemo(() => {
+    return data.cities
+      .map((cityId) => allCities?.find((c) => c.id === cityId))
+      .filter(Boolean)
+      .map((c) => c!.name);
+  }, [data.cities, allCities]);
 
   const handleComplete = useCallback(() => {
     onComplete(data);
@@ -152,6 +162,7 @@ export function OnboardingWizard({
             )}
             {step === 3 && (
               <CityStep
+                dbCities={allCities}
                 selectedCities={data.cities}
                 onUpdate={(cities) => setData((d) => ({ ...d, cities }))}
                 onNext={next}
@@ -163,7 +174,7 @@ export function OnboardingWizard({
                 interests={data.interests}
                 career={data.career}
                 customCareer={data.customCareer}
-                cities={data.cities}
+                cities={namedCities}
                 onBack={back}
                 onComplete={() => setIsComplete(true)}
               />

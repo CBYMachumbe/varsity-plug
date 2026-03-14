@@ -15,3 +15,5 @@ export {
   default as courseSubjects,
   courseSubjectRelations,
 } from "./course-subject";
+export { default as provinces, provincesRelations } from "./province";
+export { default as cities, citiesRelations } from "./city";

@@ -6,101 +6,45 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { cn } from "@/lib/utils";
 
-const POPULAR_CITIES = [
-  {
-    id: "london",
-    name: "London",
-    country: "England",
-    tag: "Big City Life",
-    icon: Building2,
-  },
-  {
-    id: "manchester",
-    name: "Manchester",
-    country: "England",
-    tag: "Creative Hub",
-    icon: Building2,
-  },
-  {
-    id: "edinburgh",
-    name: "Edinburgh",
-    country: "Scotland",
-    tag: "Historic & Cultural",
-    icon: Building2,
-  },
-  {
-    id: "birmingham",
-    name: "Birmingham",
-    country: "England",
-    tag: "Well Connected",
-    icon: Train,
-  },
-  {
-    id: "bristol",
-    name: "Bristol",
-    country: "England",
-    tag: "Vibrant & Green",
-    icon: Trees,
-  },
-  {
-    id: "leeds",
-    name: "Leeds",
-    country: "England",
-    tag: "Growing Tech Scene",
-    icon: Building2,
-  },
-  {
-    id: "glasgow",
-    name: "Glasgow",
-    country: "Scotland",
-    tag: "Affordable & Friendly",
-    icon: Building2,
-  },
-  {
-    id: "cardiff",
-    name: "Cardiff",
-    country: "Wales",
-    tag: "Compact & Lively",
-    icon: Building2,
-  },
-  {
-    id: "nottingham",
-    name: "Nottingham",
-    country: "England",
-    tag: "Student Favourite",
-    icon: Building2,
-  },
-  {
-    id: "brighton",
-    name: "Brighton",
-    country: "England",
-    tag: "Seaside & Creative",
-    icon: Sun,
-  },
-  {
-    id: "liverpool",
-    name: "Liverpool",
-    country: "England",
-    tag: "Cultural Capital",
-    icon: Building2,
-  },
-  {
-    id: "oxford",
-    name: "Oxford",
-    country: "England",
-    tag: "World-Class",
-    icon: Building2,
-  },
-];
-
 interface CityStepProps {
+  dbCities:
+    | {
+        id: string;
+        name: string;
+        provinceId: string;
+        province: {
+          id: string;
+          name: string;
+        };
+      }[]
+    | undefined;
   selectedCities: string[];
   onUpdate: (cities: string[]) => void;
   onNext: () => void;
   onBack: () => void;
 }
 
+interface CityIconsProps {
+  index: number;
+  isSelected: boolean;
+}
+
+const CityIcon = ({ index, isSelected }: CityIconsProps) => {
+  const icons = [Building2, Train, Sun, Trees];
+  const Icon = icons[index % icons.length] as React.ElementType;
+  return (
+    <Icon
+      index={index}
+      className={cn(
+        "h-5 w-5 transition-colors",
+        isSelected ? "text-primary" : "text-muted-foreground",
+      )}
+    />
+  );
+};
+
 export function CityStep({
+  dbCities,
   selectedCities,
   onUpdate,
   onNext,
@@ -109,12 +53,10 @@ export function CityStep({
   const [cities, setCities] = useState<string[]>(selectedCities);
   const [search, setSearch] = useState("");
 
-  const filteredCities = POPULAR_CITIES.filter(
-    (city) =>
-      city.name.toLowerCase().includes(search.toLowerCase()) ||
-      city.country.toLowerCase().includes(search.toLowerCase()) ||
-      city.tag.toLowerCase().includes(search.toLowerCase()),
-  );
+  const filteredCities =
+    dbCities?.filter((city) =>
+      city.name.toLowerCase().includes(search.toLowerCase()),
+    ) ?? [];
 
   const toggleCity = (id: string) => {
     setCities((prev) => {
@@ -150,7 +92,7 @@ export function CityStep({
       {cities.length > 0 && (
         <div className="mb-4 flex flex-wrap gap-2">
           {cities.map((cityId) => {
-            const city = POPULAR_CITIES.find((c) => c.id === cityId);
+            const city = dbCities?.find((c) => c.id === cityId);
             if (!city) return null;
             return (
               <button
@@ -180,7 +122,7 @@ export function CityStep({
       )}
 
       <div className="grid max-h-[400px] min-h-[200px] grid-cols-1 gap-3 overflow-y-auto md:max-h-[450px] md:grid-cols-2">
-        {filteredCities.map((city) => {
+        {filteredCities.map((city, index) => {
           const isSelected = cities.includes(city.id);
           return (
             <button
@@ -201,12 +143,7 @@ export function CityStep({
                   isSelected ? "bg-primary/10" : "bg-muted",
                 )}
               >
-                <city.icon
-                  className={cn(
-                    "h-5 w-5 transition-colors",
-                    isSelected ? "text-primary" : "text-muted-foreground",
-                  )}
-                />
+                <CityIcon index={index} isSelected={isSelected} />
               </div>
               <div className="min-w-0 flex-1">
                 <div className="flex items-center gap-2">
@@ -214,12 +151,10 @@ export function CityStep({
                     {city.name}
                   </p>
                   <span className="text-xs text-muted-foreground">
-                    {city.country}
+                    {city.province.name}
                   </span>
                 </div>
-                <p className="mt-0.5 text-xs text-muted-foreground">
-                  {city.tag}
-                </p>
+                {/* <p className="mt-0.5 text-xs text-muted-foreground">{`tags`}</p> */}
               </div>
               {isSelected && (
                 <div className="flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-primary">

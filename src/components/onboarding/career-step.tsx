@@ -17,81 +17,22 @@ import {
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
+import { api } from "@/trpc/react";
 
-const CAREER_PATHS = [
-  {
-    id: "tech",
-    label: "Technology & Software",
-    icon: Monitor,
-    example: "Developer, Data Analyst, UX Designer",
-  },
-  {
-    id: "healthcare",
-    label: "Healthcare & Medicine",
-    icon: Stethoscope,
-    example: "Doctor, Nurse, Therapist",
-  },
-  {
-    id: "business",
-    label: "Business & Management",
-    icon: Briefcase,
-    example: "Manager, Consultant, Entrepreneur",
-  },
-  {
-    id: "engineering",
-    label: "Engineering",
-    icon: Hammer,
-    example: "Civil, Mechanical, Electrical",
-  },
-  {
-    id: "marketing",
-    label: "Marketing & Media",
-    icon: Megaphone,
-    example: "Marketing, PR, Social Media",
-  },
-  {
-    id: "education",
-    label: "Education & Research",
-    icon: GraduationCap,
-    example: "Teacher, Professor, Researcher",
-  },
-  {
-    id: "creative",
-    label: "Creative & Design",
-    icon: PenTool,
-    example: "Graphic Designer, Architect, Artist",
-  },
-  {
-    id: "law",
-    label: "Law & Public Service",
-    icon: Shield,
-    example: "Lawyer, Policy Maker, Social Worker",
-  },
-  {
-    id: "travel",
-    label: "Travel & Hospitality",
-    icon: Plane,
-    example: "Tourism, Hotel Management, Events",
-  },
-  {
-    id: "environment",
-    label: "Environmental",
-    icon: Sprout,
-    example: "Sustainability, Conservation, Ecology",
-  },
-  {
-    id: "social",
-    label: "Social Sciences",
-    icon: Users,
-    example: "Psychologist, Sociologist, Counselor",
-  },
-  {
-    id: "entertainment",
-    label: "Entertainment & Arts",
-    icon: Clapperboard,
-    example: "Film, Music, Performance",
-  },
-];
+const iconMap = {
+  Monitor,
+  Stethoscope,
+  Briefcase,
+  Hammer,
+  Megaphone,
+  GraduationCap,
+  PenTool,
+  Shield,
+  Plane,
+  Sprout,
+  Users,
+  Clapperboard,
+};
 
 interface CareerStepProps {
   selectedCareer: string | null;
@@ -110,6 +51,7 @@ export function CareerStep({
 }: CareerStepProps) {
   const [career, setCareer] = useState<string | null>(selectedCareer);
   const [custom, setCustom] = useState(customCareer);
+  const { data: careersData } = api.careers.getAllCareers.useQuery();
 
   const selectCareer = (id: string) => {
     const newCareer = career === id ? null : id;
@@ -119,6 +61,15 @@ export function CareerStep({
   };
 
   const hasSelection = career !== null || custom.trim().length > 0;
+
+  if (!careersData) {
+    return <div>Loading...</div>;
+  }
+
+  const careerPathsWithIcons = careersData.careers.map((path) => ({
+    ...path,
+    icon: iconMap[path.icon as keyof typeof iconMap],
+  }));
 
   return (
     <div className="flex flex-col">
@@ -135,12 +86,12 @@ export function CareerStep({
         className="grid grid-cols-1 gap-3 overflow-y-auto md:grid-cols-2"
         style={{ maxHeight: "500px", minHeight: "200px" }}
       >
-        {CAREER_PATHS.map((path) => {
-          const isSelected = career === path.id;
+        {careerPathsWithIcons.map((path) => {
+          const isSelected = career === path.careerId;
           return (
             <button
-              key={path.id}
-              onClick={() => selectCareer(path.id)}
+              key={path.careerId}
+              onClick={() => selectCareer(path.careerId)}
               className={cn(
                 "flex items-start gap-3 rounded-xl border-2 p-4 text-left transition-all duration-200",
                 "hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2",

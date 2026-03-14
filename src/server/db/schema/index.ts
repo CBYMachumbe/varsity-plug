@@ -18,3 +18,4 @@ export {
 export { default as provinces, provincesRelations } from "./province";
 export { default as cities, citiesRelations } from "./city";
 export { default as interest } from "./interest";
+export { default as career } from "./career";

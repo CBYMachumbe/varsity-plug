@@ -1,0 +1,62 @@
+[
+  {
+    "label": "Technology & Software",
+    "icon": "Monitor",
+    "example": "Developer, Data Analyst, UX Designer"
+  },
+  {
+    "label": "Healthcare & Medicine",
+    "icon": "Stethoscope",
+    "example": "Doctor, Nurse, Therapist"
+  },
+  {
+    "label": "Business & Management",
+    "icon": "Briefcase",
+    "example": "Manager, Consultant, Entrepreneur"
+  },
+  {
+    "label": "Engineering",
+    "icon": "Hammer",
+    "example": "Civil, Mechanical, Electrical"
+  },
+  {
+    "label": "Marketing & Media",
+    "icon": "Megaphone",
+    "example": "Marketing, PR, Social Media"
+  },
+  {
+    "label": "Education & Research",
+    "icon": "GraduationCap",
+    "example": "Teacher, Professor, Researcher"
+  },
+  {
+    "label": "Creative & Design",
+    "icon": "PenTool",
+    "example": "Graphic Designer, Architect, Artist"
+  },
+  {
+    "label": "Law & Public Service",
+    "icon": "Shield",
+    "example": "Lawyer, Policy Maker, Social Worker"
+  },
+  {
+    "label": "Travel & Hospitality",
+    "icon": "Plane",
+    "example": "Tourism, Hotel Management, Events"
+  },
+  {
+    "label": "Environmental",
+    "icon": "Sprout",
+    "example": "Sustainability, Conservation, Ecology"
+  },
+  {
+    "label": "Social Sciences",
+    "icon": "Users",
+    "example": "Psychologist, Sociologist, Counselor"
+  },
+  {
+    "label": "Entertainment & Arts",
+    "icon": "Clapperboard",
+    "example": "Film, Music, Performance"
+  }
+]

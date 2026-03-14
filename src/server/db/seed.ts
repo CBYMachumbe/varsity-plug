@@ -24,5 +24,7 @@ await seeds.subject(db);
 await seeds.varsities(db);
 await seeds.faculties(db);
 await seeds.courses(db);
+await seeds.interest(db);
+await seeds.career(db);
 await db.execute(sql.raw(`SET FOREIGN_KEY_CHECKS = 1`));
 await connection.end();

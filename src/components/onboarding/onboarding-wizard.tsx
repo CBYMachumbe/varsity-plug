@@ -38,6 +38,8 @@ export function OnboardingWizard({
   });
 
   const { data: allCities } = api.cities.getAllCities.useQuery();
+  const { data: allInterests } = api.interests.getAllInterests.useQuery();
+  const { data: allCareers } = api.careers.getAllCareers.useQuery();
 
   const namedCities = useMemo(() => {
     return data.cities
@@ -45,6 +47,21 @@ export function OnboardingWizard({
       .filter(Boolean)
       .map((c) => c!.name);
   }, [data.cities, allCities]);
+
+  const namedInterests = useMemo(() => {
+    return data.interests
+      .map((interestId) =>
+        allInterests?.interests.find((i) => i.interestId === interestId),
+      )
+      .filter(Boolean)
+      .map((i) => i!.label);
+  }, [data.interests, allInterests]);
+
+  const namedCareer = useMemo(() => {
+    if (!data.career || !allCareers) return null;
+    const career = allCareers.careers.find((c) => c.careerId === data.career);
+    return career?.label ?? null;
+  }, [data.career, allCareers]);
 
   const handleComplete = useCallback(() => {
     onComplete(data);
@@ -171,8 +188,8 @@ export function OnboardingWizard({
             )}
             {step === 4 && (
               <SummaryStep
-                interests={data.interests}
-                career={data.career}
+                interests={namedInterests}
+                career={namedCareer}
                 customCareer={data.customCareer}
                 cities={namedCities}
                 onBack={back}

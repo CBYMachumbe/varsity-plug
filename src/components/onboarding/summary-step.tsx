@@ -12,55 +12,6 @@ interface SummaryStepProps {
   onComplete: () => void;
 }
 
-const INTEREST_LABELS: Record<string, string> = {
-  "art-design": "Art & Design",
-  "computer-science": "Computer Science",
-  science: "Science",
-  music: "Music",
-  mathematics: "Mathematics",
-  languages: "Languages",
-  healthcare: "Healthcare",
-  literature: "Literature",
-  photography: "Photography & Film",
-  environment: "Environment",
-  law: "Law & Politics",
-  business: "Business & Finance",
-  engineering: "Engineering",
-  writing: "Creative Writing",
-  sports: "Sports Science",
-  "performing-arts": "Performing Arts",
-};
-
-const CAREER_LABELS: Record<string, string> = {
-  tech: "Technology & Software",
-  healthcare: "Healthcare & Medicine",
-  business: "Business & Management",
-  engineering: "Engineering",
-  marketing: "Marketing & Media",
-  education: "Education & Research",
-  creative: "Creative & Design",
-  law: "Law & Public Service",
-  travel: "Travel & Hospitality",
-  environment: "Environmental",
-  social: "Social Sciences",
-  entertainment: "Entertainment & Arts",
-};
-
-const CITY_LABELS: Record<string, string> = {
-  london: "London",
-  manchester: "Manchester",
-  edinburgh: "Edinburgh",
-  birmingham: "Birmingham",
-  bristol: "Bristol",
-  leeds: "Leeds",
-  glasgow: "Glasgow",
-  cardiff: "Cardiff",
-  nottingham: "Nottingham",
-  brighton: "Brighton",
-  liverpool: "Liverpool",
-  oxford: "Oxford",
-};
-
 export function SummaryStep({
   interests,
   career,
@@ -69,9 +20,7 @@ export function SummaryStep({
   onBack,
   onComplete,
 }: SummaryStepProps) {
-  const careerDisplay = career
-    ? (CAREER_LABELS[career] ?? career)
-    : customCareer;
+  const careerDisplay = career ?? customCareer;
 
   return (
     <div className="flex flex-col items-center">
@@ -95,12 +44,12 @@ export function SummaryStep({
             </h3>
           </div>
           <div className="flex flex-wrap gap-2">
-            {interests.map((id) => (
+            {interests.map((label) => (
               <span
-                key={id}
+                key={label}
                 className="rounded-full bg-primary/10 px-3 py-1 text-xs font-medium text-primary"
               >
-                {INTEREST_LABELS[id] ?? id}
+                {label}
               </span>
             ))}
           </div>
@@ -124,13 +73,13 @@ export function SummaryStep({
             </h3>
           </div>
           <div className="flex flex-wrap gap-2">
-            {cities.map((id) => (
+            {cities.map((name) => (
               <span
-                key={id}
+                key={name}
                 className="inline-flex items-center gap-1 rounded-full bg-primary/10 px-3 py-1 text-xs font-medium text-primary"
               >
                 <MapPin className="h-3 w-3" />
-                {CITY_LABELS[id] ?? id}
+                {name}
               </span>
             ))}
           </div>

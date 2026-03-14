@@ -71,6 +71,13 @@
       "when": 1773528957596,
       "tag": "0009_wet_abomination",
       "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "5",
+      "when": 1773531654281,
+      "tag": "0010_violet_gabe_jones",
+      "breakpoints": true
     }
   ]
 }

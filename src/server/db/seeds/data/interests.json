@@ -1,0 +1,66 @@
+[
+  {
+    "label": "Art & Design",
+    "icon": "Palette"
+  },
+  {
+    "label": "Computer Science",
+    "icon": "Code"
+  },
+  {
+    "label": "Science",
+    "icon": "FlaskConical"
+  },
+  {
+    "label": "Music",
+    "icon": "Music"
+  },
+  {
+    "label": "Mathematics",
+    "icon": "Calculator"
+  },
+  {
+    "label": "Languages",
+    "icon": "Globe"
+  },
+  {
+    "label": "Healthcare",
+    "icon": "Heart"
+  },
+  {
+    "label": "Literature",
+    "icon": "BookOpen"
+  },
+  {
+    "label": "Photography & Film",
+    "icon": "Camera"
+  },
+  {
+    "label": "Environment",
+    "icon": "Leaf"
+  },
+  {
+    "label": "Law & Politics",
+    "icon": "Scale"
+  },
+  {
+    "label": "Business & Finance",
+    "icon": "TrendingUp"
+  },
+  {
+    "label": "Engineering",
+    "icon": "Cpu"
+  },
+  {
+    "label": "Creative Writing",
+    "icon": "Pen"
+  },
+  {
+    "label": "Sports Science",
+    "icon": "Dumbbell"
+  },
+  {
+    "label": "Performing Arts",
+    "icon": "Theater"
+  }
+]

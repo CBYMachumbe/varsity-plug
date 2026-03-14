@@ -21,25 +21,26 @@ import {
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
+import { api } from "@/trpc/react";
 
-const INTERESTS = [
-  { id: "art-design", label: "Art & Design", icon: Palette },
-  { id: "computer-science", label: "Computer Science", icon: Code },
-  { id: "science", label: "Science", icon: FlaskConical },
-  { id: "music", label: "Music", icon: Music },
-  { id: "mathematics", label: "Mathematics", icon: Calculator },
-  { id: "languages", label: "Languages", icon: Globe },
-  { id: "healthcare", label: "Healthcare", icon: Heart },
-  { id: "literature", label: "Literature", icon: BookOpen },
-  { id: "photography", label: "Photography & Film", icon: Camera },
-  { id: "environment", label: "Environment", icon: Leaf },
-  { id: "law", label: "Law & Politics", icon: Scale },
-  { id: "business", label: "Business & Finance", icon: TrendingUp },
-  { id: "engineering", label: "Engineering", icon: Cpu },
-  { id: "writing", label: "Creative Writing", icon: Pen },
-  { id: "sports", label: "Sports Science", icon: Dumbbell },
-  { id: "performing-arts", label: "Performing Arts", icon: Theater },
-];
+const iconMap = {
+  Palette,
+  Code,
+  FlaskConical,
+  Music,
+  Calculator,
+  Globe,
+  Heart,
+  BookOpen,
+  Camera,
+  Leaf,
+  Scale,
+  TrendingUp,
+  Cpu,
+  Pen,
+  Dumbbell,
+  Theater,
+};
 
 interface InterestsStepProps {
   selected: string[];
@@ -55,6 +56,7 @@ export function InterestsStep({
   onBack,
 }: InterestsStepProps) {
   const [interests, setInterests] = useState<string[]>(selected);
+  const { data: interestsData } = api.interests.getAllInterests.useQuery();
 
   const toggleInterest = (id: string) => {
     setInterests((prev) => {
@@ -65,6 +67,15 @@ export function InterestsStep({
       return updated;
     });
   };
+
+  if (!interestsData) {
+    return <div>Loading...</div>;
+  }
+
+  const interestsWithIcons = interestsData.interests.map((interest) => ({
+    ...interest,
+    icon: iconMap[interest.icon as keyof typeof iconMap],
+  }));
 
   return (
     <div className="flex flex-col">
@@ -95,12 +106,12 @@ export function InterestsStep({
         className="grid grid-cols-2 gap-3 overflow-y-auto md:grid-cols-4"
         style={{ maxHeight: "500px", minHeight: "200px" }}
       >
-        {INTERESTS.map((interest) => {
-          const isSelected = interests.includes(interest.id);
+        {interestsWithIcons.map((interest) => {
+          const isSelected = interests.includes(interest.interestId);
           return (
             <button
-              key={interest.id}
-              onClick={() => toggleInterest(interest.id)}
+              key={interest.interestId}
+              onClick={() => toggleInterest(interest.interestId)}
               className={cn(
                 "group relative flex flex-col items-center gap-2 rounded-xl border-2 p-4 text-center transition-all duration-200",
                 "hover:shadow-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2",

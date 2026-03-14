@@ -6,3 +6,4 @@ export { default as faculties } from "./faculty";
 export { default as courses } from "./courses";
 export { default as provinces } from "./provinces";
 export { default as cities } from "./cities";
+export { default as interest } from "./interest";

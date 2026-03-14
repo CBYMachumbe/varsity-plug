@@ -17,3 +17,4 @@ export {
 } from "./course-subject";
 export { default as provinces, provincesRelations } from "./province";
 export { default as cities, citiesRelations } from "./city";
+export { default as interest } from "./interest";

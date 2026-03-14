@@ -8,6 +8,7 @@ import { coursesRouter } from "./routers/course";
 import { facultyRouter } from "./routers/faculty";
 import { computeRouter } from "./routers/compute";
 import { cityRouter } from "./routers/city.api";
+import { interestRouter } from "./routers/interest";
 
 /**
  * This is the primary router for your server.
@@ -24,6 +25,7 @@ export const appRouter = createTRPCRouter({
   faculties: facultyRouter,
   compute: computeRouter,
   cities: cityRouter,
+  interests: interestRouter,
 });
 
 // export type definition of API

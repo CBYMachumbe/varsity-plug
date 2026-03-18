@@ -14,20 +14,18 @@ export {
   varsityCityRelations,
   varsityRelations,
 } from "./varsities";
-export { default as faculty, facultyRelations } from "./faculty";
+export { default as faculty } from "./faculty";
 export {
   default as courses,
+  courseSubjects,
   courseCareers,
   courseInterests,
+  courseSubjectRelations,
   courseCareersRelations,
   courseInterestsRelations,
   courseRelations,
 } from "./course";
-export {
-  default as courseSubjects,
-  courseSubjectRelations,
-} from "./course-subject";
-export { default as provinces, provincesRelations } from "./province";
+export { default as provinces } from "./province";
 export { default as cities, citiesRelations } from "./city";
 export { default as interest } from "./interest";
 export { default as career } from "./career";

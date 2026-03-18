@@ -25,9 +25,15 @@ export const computeRouter = createTRPCRouter({
       where: eq(userPreference.userId, ctx.session.user.id),
     });
 
+    console.log("Learner Preferences:", preferences);
+
     if (!preferences) return [];
 
-    const { cities: cityIds, interests: interestIds, career: careerId } = preferences;
+    const {
+      cities: cityIds,
+      interests: interestIds,
+      career: careerId,
+    } = preferences;
 
     if (cityIds.length === 0) return [];
 
@@ -36,6 +42,8 @@ export const computeRouter = createTRPCRouter({
       .select({ varsityId: varsityCities.varsityId })
       .from(varsityCities)
       .where(inArray(varsityCities.cityId, cityIds));
+
+    console.log("Varsity IDs by Cities:", varsityIdsByCities);
 
     // Relevance filters: career match OR interest match
     const relevanceFilters: SQL[] = [];
@@ -70,6 +78,25 @@ export const computeRouter = createTRPCRouter({
       },
     });
 
-    return filteredCourses;
+    console.log("Filtered Courses:", filteredCourses);
+
+    // Build a lookup of the learner's mark per subject
+    const learnerMarkBySubject = new Map(
+      learnerGrades.map((lg) => [lg.subjectId, Number(lg.mark ?? 0)]),
+    );
+
+    const isEligible = (course: (typeof filteredCourses)[number]) =>
+      course.courseSubjects
+        .filter((cs) => cs.isRequired)
+        .every(
+          (cs) =>
+            (learnerMarkBySubject.get(cs.subjectId) ?? 0) >=
+            Number(cs.minimumRequiredMark),
+        );
+
+    return {
+      eligible: filteredCourses.filter((c) => isEligible(c)),
+      ineligible: filteredCourses.filter((c) => !isEligible(c)),
+    };
   }),
 });

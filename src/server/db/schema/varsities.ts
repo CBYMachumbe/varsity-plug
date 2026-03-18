@@ -1,6 +1,5 @@
 import { boolean, date, varchar } from "drizzle-orm/mysql-core";
 import { createTable } from "@/lib/drizzle-helpers";
-import courses from "./course";
 import cities from "./city";
 import { relations } from "drizzle-orm";
 
@@ -48,7 +47,6 @@ export const varsityCityRelations = relations(varsityCities, ({ one }) => ({
 }));
 
 export const varsityRelations = relations(varsities, ({ many }) => ({
-  courses: many(courses),
   cities: many(varsityCities),
 }));
 

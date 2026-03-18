@@ -1,11 +1,11 @@
-import { decimal, varchar, int } from "drizzle-orm/mysql-core";
+import { decimal, boolean, varchar, int } from "drizzle-orm/mysql-core";
 import { createTable } from "@/lib/drizzle-helpers";
 import varsities from "./varsities";
 import faculty from "./faculty";
 import career from "./career";
 import interest from "./interest";
+import subject from "./subjects";
 import { relations } from "drizzle-orm";
-import courseSubjects from "./course-subject";
 
 const courses = createTable("course", {
   courseId: varchar("course_id", { length: 255 })
@@ -24,6 +24,21 @@ const courses = createTable("course", {
   facultyId: varchar("faculty_id", { length: 255 })
     .notNull()
     .references(() => faculty.facultyId),
+});
+
+export const courseSubjects = createTable("courseSubject", {
+  courseSubjectId: varchar("course_subject_id", { length: 255 })
+    .notNull()
+    .primaryKey()
+    .$defaultFn(() => crypto.randomUUID()),
+  minimumRequiredMark: decimal("minimum_required_mark").notNull(),
+  isRequired: boolean("is_required").notNull().default(true),
+  courseId: varchar("course_id", { length: 255 })
+    .notNull()
+    .references(() => courses.courseId),
+  subjectId: varchar("subject_id", { length: 255 })
+    .notNull()
+    .references(() => subject.subjectId),
 });
 
 export const courseCareers = createTable("course_career", {
@@ -51,6 +66,17 @@ export const courseInterests = createTable("course_interest", {
     .notNull()
     .references(() => interest.interestId, { onDelete: "cascade" }),
 });
+
+export const courseSubjectRelations = relations(courseSubjects, ({ one }) => ({
+  course: one(courses, {
+    fields: [courseSubjects.courseId],
+    references: [courses.courseId],
+  }),
+  subjects: one(subject, {
+    fields: [courseSubjects.subjectId],
+    references: [subject.subjectId],
+  }),
+}));
 
 export const courseCareersRelations = relations(courseCareers, ({ one }) => ({
   course: one(courses, {

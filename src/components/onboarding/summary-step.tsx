@@ -6,7 +6,6 @@ import { Button } from "@/components/ui/button";
 interface SummaryStepProps {
   interests: string[];
   career: string | null;
-  customCareer: string;
   cities: string[];
   onBack: () => void;
   onComplete: () => void;
@@ -15,12 +14,11 @@ interface SummaryStepProps {
 export function SummaryStep({
   interests,
   career,
-  customCareer,
   cities,
   onBack,
   onComplete,
 }: SummaryStepProps) {
-  const careerDisplay = career ?? customCareer;
+  const careerDisplay = career;
 
   return (
     <div className="flex flex-col items-center">

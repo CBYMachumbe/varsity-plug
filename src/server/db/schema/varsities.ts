@@ -1,6 +1,7 @@
 import { boolean, date, varchar } from "drizzle-orm/mysql-core";
 import { createTable } from "@/lib/drizzle-helpers";
 import courses from "./course";
+import cities from "./city";
 import { relations } from "drizzle-orm";
 
 const varsities = createTable("varsities", {
@@ -22,8 +23,33 @@ const varsities = createTable("varsities", {
   applicationUrl: varchar("application_url", { length: 255 }).notNull(),
 });
 
+export const varsityCities = createTable("varsity_city", {
+  id: varchar("id", { length: 255 })
+    .notNull()
+    .primaryKey()
+    .$defaultFn(() => crypto.randomUUID()),
+  varsityId: varchar("varsity_id", { length: 255 })
+    .notNull()
+    .references(() => varsities.varsityId, { onDelete: "cascade" }),
+  cityId: varchar("city_id", { length: 255 })
+    .notNull()
+    .references(() => cities.id, { onDelete: "cascade" }),
+});
+
+export const varsityCityRelations = relations(varsityCities, ({ one }) => ({
+  varsity: one(varsities, {
+    fields: [varsityCities.varsityId],
+    references: [varsities.varsityId],
+  }),
+  city: one(cities, {
+    fields: [varsityCities.cityId],
+    references: [cities.id],
+  }),
+}));
+
 export const varsityRelations = relations(varsities, ({ many }) => ({
   courses: many(courses),
+  cities: many(varsityCities),
 }));
 
 export default varsities;

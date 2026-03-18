@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useCallback, useMemo } from "react";
+import { useState, useCallback, useEffect, useMemo } from "react";
 import { cn } from "@/lib/utils";
 import { WelcomeStep } from "./welcome-step";
 import { InterestsStep } from "./interests-step";
@@ -22,20 +22,31 @@ const STEPS = [
 type OnboardingWizardProps = {
   onClose: () => void;
   onComplete: (data: OnboardingData) => void;
+  initialData?: OnboardingData;
 };
 
 export function OnboardingWizard({
   onClose,
   onComplete,
+  initialData,
 }: OnboardingWizardProps) {
   const [step, setStep] = useState(0);
   const [isComplete, setIsComplete] = useState(false);
-  const [data, setData] = useState<OnboardingData>({
-    interests: [],
-    career: null,
-    customCareer: "",
-    cities: [],
-  });
+  const [data, setData] = useState<OnboardingData>(
+    initialData ?? {
+      interests: [],
+      career: null,
+      customCareer: "",
+      cities: [],
+    },
+  );
+
+  // Sync state if initialData changes after first render
+  useEffect(() => {
+    if (initialData) {
+      setData(initialData);
+    }
+  }, [initialData]);
 
   const { data: allCities } = api.cities.getAllCities.useQuery();
   const { data: allInterests } = api.interests.getAllInterests.useQuery();
@@ -169,7 +180,6 @@ export function OnboardingWizard({
             {step === 2 && (
               <CareerStep
                 selectedCareer={data.career}
-                customCareer={data.customCareer}
                 onUpdate={(career, customCareer) =>
                   setData((d) => ({ ...d, career, customCareer }))
                 }
@@ -190,7 +200,6 @@ export function OnboardingWizard({
               <SummaryStep
                 interests={namedInterests}
                 career={namedCareer}
-                customCareer={data.customCareer}
                 cities={namedCities}
                 onBack={back}
                 onComplete={() => setIsComplete(true)}

@@ -1,10 +1,17 @@
 import { createTRPCRouter, protectedProcedure } from "@/server/api/trpc";
-import { courses, learner, learnerGrade } from "@/server/db/schema";
-import { eq } from "drizzle-orm";
+import {
+  courses,
+  learner,
+  learnerGrade,
+  userPreference,
+  varsityCities,
+  courseCareers,
+  courseInterests,
+} from "@/server/db/schema";
+import { and, eq, inArray, or, type SQL } from "drizzle-orm";
 
 export const computeRouter = createTRPCRouter({
   compute: protectedProcedure.query(async ({ ctx }) => {
-    // pull all courses & filter them by with the subjects the learner and their grades
     const dbLearner = await ctx.db.query.learner.findFirst({
       where: eq(learner.userId, ctx.session.user.id),
       with: { score: true, grade: true },
@@ -14,24 +21,55 @@ export const computeRouter = createTRPCRouter({
       where: eq(learnerGrade.leanerId, dbLearner!.leanerId),
     });
 
-    const dbCourses = await ctx.db.query.courses.findMany({
-      where: eq(courses.facultyId, dbLearner!.grade.facultyId),
-      with: { courseSubjects: true },
+    const preferences = await ctx.db.query.userPreference.findFirst({
+      where: eq(userPreference.userId, ctx.session.user.id),
     });
 
-    // console.log("courses", courses);
-    console.log("learnerGrades", dbLearner);
+    if (!preferences) return [];
 
-    const qualifiedCourses = courses.filter((course) => {
-      const courseSubjectIds = course.courseSubjects.map((cs) => cs.subjectId);
+    const { cities: cityIds, interests: interestIds, career: careerId } = preferences;
 
-      const hasAllSubjects = courseSubjectIds.every((subjectId) =>
-        learnerGrades.some((lg) => lg.subjectId === subjectId),
-      );
+    if (cityIds.length === 0) return [];
 
-      return hasAllSubjects;
+    // Subquery: varsity IDs whose cities match the user's preferred cities
+    const varsityIdsByCities = ctx.db
+      .select({ varsityId: varsityCities.varsityId })
+      .from(varsityCities)
+      .where(inArray(varsityCities.cityId, cityIds));
+
+    // Relevance filters: career match OR interest match
+    const relevanceFilters: SQL[] = [];
+
+    if (careerId) {
+      const careerCourseIds = ctx.db
+        .select({ courseId: courseCareers.courseId })
+        .from(courseCareers)
+        .where(eq(courseCareers.careerId, careerId));
+      relevanceFilters.push(inArray(courses.courseId, careerCourseIds));
+    }
+
+    if (interestIds.length > 0) {
+      const interestCourseIds = ctx.db
+        .select({ courseId: courseInterests.courseId })
+        .from(courseInterests)
+        .where(inArray(courseInterests.interestId, interestIds));
+      relevanceFilters.push(inArray(courses.courseId, interestCourseIds));
+    }
+
+    const filteredCourses = await ctx.db.query.courses.findMany({
+      where: and(
+        inArray(courses.varsityId, varsityIdsByCities),
+        relevanceFilters.length > 0 ? or(...relevanceFilters) : undefined,
+      ),
+      with: {
+        varsity: true,
+        faculty: true,
+        courseSubjects: { with: { subjects: true } },
+        careers: { with: { career: true } },
+        interests: { with: { interest: true } },
+      },
     });
 
-    return qualifiedCourses;
+    return filteredCourses;
   }),
 });

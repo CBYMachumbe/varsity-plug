@@ -36,7 +36,6 @@ const iconMap = {
 
 interface CareerStepProps {
   selectedCareer: string | null;
-  customCareer: string;
   onUpdate: (career: string | null, custom: string) => void;
   onNext: () => void;
   onBack: () => void;
@@ -44,23 +43,20 @@ interface CareerStepProps {
 
 export function CareerStep({
   selectedCareer,
-  customCareer,
   onUpdate,
   onNext,
   onBack,
 }: CareerStepProps) {
   const [career, setCareer] = useState<string | null>(selectedCareer);
-  const [custom, setCustom] = useState(customCareer);
   const { data: careersData } = api.careers.getAllCareers.useQuery();
 
   const selectCareer = (id: string) => {
     const newCareer = career === id ? null : id;
     setCareer(newCareer);
-    setCustom("");
     onUpdate(newCareer, "");
   };
 
-  const hasSelection = career !== null || custom.trim().length > 0;
+  const hasSelection = career !== null;
 
   if (!careersData) {
     return <div>Loading...</div>;

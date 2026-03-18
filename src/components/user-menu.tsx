@@ -11,7 +11,7 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
-import { LogOut, HelpCircle } from "lucide-react";
+import { LogOut, HelpCircle, SlidersHorizontal } from "lucide-react";
 import { ModeToggle } from "./mode-toggle";
 
 export default function UserMenu() {
@@ -58,7 +58,13 @@ export default function UserMenu() {
           </div>
         </DropdownMenuLabel>
         <DropdownMenuSeparator />
-
+        <DropdownMenuItem
+          className="flex cursor-pointer items-center gap-2"
+          onClick={() => router.push("/preferences")}
+        >
+          <SlidersHorizontal className="h-4 w-4" />
+          <span>Preferences</span>
+        </DropdownMenuItem>
         <DropdownMenuItem>
           <ModeToggle />
         </DropdownMenuItem>

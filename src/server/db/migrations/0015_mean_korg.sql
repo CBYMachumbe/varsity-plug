@@ -1,0 +1,1 @@
+ALTER TABLE `learner` MODIFY COLUMN `score_id` varchar(255);

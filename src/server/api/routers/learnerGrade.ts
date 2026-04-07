@@ -1,6 +1,11 @@
 import { calculateAPSScore } from "@/lib/helpers/aps-score";
 import { createTRPCRouter, protectedProcedure } from "@/server/api/trpc";
-import { learner, learnerGrade, score } from "@/server/db/schema";
+import {
+  learner,
+  learnerComputedCourses,
+  learnerGrade,
+  score,
+} from "@/server/db/schema";
 import { eq } from "drizzle-orm";
 import { z } from "zod";
 
@@ -44,17 +49,46 @@ export const learnerGradeRouter = createTRPCRouter({
         where: eq(learner.leanerId, input.learnerId),
       });
 
-      return await ctx.db
-        .update(score)
-        .set({
+      if (!dbLearner?.scoreId) {
+        // create score entry for learner if it doesn't exist
+        const scoreId = crypto.randomUUID();
+        await ctx.db.insert(score).values({
+          scoreId: scoreId,
           score: calculateAPSScore(
             input.marks.map((m) => ({
               category: m.category,
               mark: m.obtainedMarks,
             })),
           ),
-        })
-        .where(eq(score.scoreId, dbLearner!.scoreId));
+        });
+
+        await ctx.db
+          .update(learner)
+          .set({ scoreId: scoreId })
+          .where(eq(learner.leanerId, input.learnerId));
+      }
+
+      let grades = null;
+      if (dbLearner?.scoreId) {
+        grades = await ctx.db
+          .update(score)
+          .set({
+            score: calculateAPSScore(
+              input.marks.map((m) => ({
+                category: m.category,
+                mark: m.obtainedMarks,
+              })),
+            ),
+          })
+          .where(eq(score.scoreId, dbLearner.scoreId));
+      }
+
+      await ctx.db
+        .update(learnerComputedCourses)
+        .set({ stale: true })
+        .where(eq(learnerComputedCourses.learnerId, input.learnerId));
+
+      return grades;
     }),
   getLearnerGrades: protectedProcedure.query(async ({ ctx }) => {
     const dbLearner = await ctx.db.query.learner.findFirst({

@@ -15,9 +15,9 @@ const learners = createTable(
     userId: varchar("user_id", { length: 255 })
       .notNull()
       .references(() => users.id),
-    scoreId: varchar("score_id", { length: 255 })
-      .notNull()
-      .references(() => scores.scoreId),
+    scoreId: varchar("score_id", { length: 255 }).references(
+      () => scores.scoreId,
+    ),
     gradeId: varchar("grade_id", { length: 255 })
       .notNull()
       .references(() => grades.gradeId),

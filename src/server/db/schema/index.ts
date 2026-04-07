@@ -30,3 +30,7 @@ export { default as cities, citiesRelations } from "./city";
 export { default as interest } from "./interest";
 export { default as career } from "./career";
 export { default as userPreference, userPreferenceRelations } from "./user-preference";
+export {
+  default as learnerComputedCourses,
+  learnerComputedCoursesRelations,
+} from "./learner-computed-courses";

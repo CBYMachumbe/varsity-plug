@@ -1,14 +1,23 @@
 import { createTRPCRouter, protectedProcedure } from "@/server/api/trpc";
 import {
   courses,
+  courseCareers,
+  courseInterests,
   learner,
+  learnerComputedCourses,
   learnerGrade,
   userPreference,
   varsityCities,
-  courseCareers,
-  courseInterests,
 } from "@/server/db/schema";
 import { and, eq, inArray, or, type SQL } from "drizzle-orm";
+
+const courseWith = {
+  varsity: true,
+  faculty: true,
+  courseSubjects: { with: { subjects: true } },
+  careers: { with: { career: true } },
+  interests: { with: { interest: true } },
+} as const;
 
 export const computeRouter = createTRPCRouter({
   compute: protectedProcedure.query(async ({ ctx }) => {
@@ -17,35 +26,58 @@ export const computeRouter = createTRPCRouter({
       with: { score: true, grade: true },
     });
 
-    const learnerGrades = await ctx.db.query.learnerGrade.findMany({
-      where: eq(learnerGrade.leanerId, dbLearner!.leanerId),
+    if (!dbLearner) return { eligible: [], ineligible: [] };
+
+    // Return cached result if it is not stale
+    const cached = await ctx.db.query.learnerComputedCourses.findFirst({
+      where: and(
+        eq(learnerComputedCourses.learnerId, dbLearner.leanerId),
+        eq(learnerComputedCourses.stale, false),
+      ),
     });
 
-    const preferences = await ctx.db.query.userPreference.findFirst({
-      where: eq(userPreference.userId, ctx.session.user.id),
-    });
+    if (cached) {
+      const allIds = [
+        ...cached.eligibleCourseIds,
+        ...cached.ineligibleCourseIds,
+      ];
+      if (allIds.length === 0) return { eligible: [], ineligible: [] };
 
-    console.log("Learner Preferences:", preferences);
+      const cachedCourses = await ctx.db.query.courses.findMany({
+        where: inArray(courses.courseId, allIds),
+        with: courseWith,
+      });
 
-    if (!preferences) return [];
+      const eligibleSet = new Set(cached.eligibleCourseIds);
+      return {
+        eligible: cachedCourses.filter((c) => eligibleSet.has(c.courseId)),
+        ineligible: cachedCourses.filter((c) => !eligibleSet.has(c.courseId)),
+      };
+    }
 
-    const {
-      cities: cityIds,
-      interests: interestIds,
-      career: careerId,
-    } = preferences;
+    // --- Full compute ---
 
-    if (cityIds.length === 0) return [];
+    const [learnerGrades, preferences] = await Promise.all([
+      ctx.db.query.learnerGrade.findMany({
+        where: eq(learnerGrade.leanerId, dbLearner.leanerId),
+      }),
+      ctx.db.query.userPreference.findFirst({
+        where: eq(userPreference.userId, ctx.session.user.id),
+      }),
+    ]);
 
-    // Subquery: varsity IDs whose cities match the user's preferred cities
+    if (!preferences) return { eligible: [], ineligible: [] };
+
+    const { cities: cityIds, interests: interestIds, career: careerId } =
+      preferences;
+
+    if (cityIds.length === 0) return { eligible: [], ineligible: [] };
+
     const varsityIdsByCities = ctx.db
       .select({ varsityId: varsityCities.varsityId })
       .from(varsityCities)
       .where(inArray(varsityCities.cityId, cityIds));
 
-    console.log("Varsity IDs by Cities:", varsityIdsByCities);
-
-    // Relevance filters: career match OR interest match
     const relevanceFilters: SQL[] = [];
 
     if (careerId) {
@@ -69,18 +101,9 @@ export const computeRouter = createTRPCRouter({
         inArray(courses.varsityId, varsityIdsByCities),
         relevanceFilters.length > 0 ? or(...relevanceFilters) : undefined,
       ),
-      with: {
-        varsity: true,
-        faculty: true,
-        courseSubjects: { with: { subjects: true } },
-        careers: { with: { career: true } },
-        interests: { with: { interest: true } },
-      },
+      with: courseWith,
     });
 
-    console.log("Filtered Courses:", filteredCourses);
-
-    // Build a lookup of the learner's mark per subject
     const learnerMarkBySubject = new Map(
       learnerGrades.map((lg) => [lg.subjectId, Number(lg.mark ?? 0)]),
     );
@@ -94,9 +117,27 @@ export const computeRouter = createTRPCRouter({
             Number(cs.minimumRequiredMark),
         );
 
-    return {
-      eligible: filteredCourses.filter((c) => isEligible(c)),
-      ineligible: filteredCourses.filter((c) => !isEligible(c)),
-    };
+    const eligible = filteredCourses.filter((c) => isEligible(c));
+    const ineligible = filteredCourses.filter((c) => !isEligible(c));
+
+    // Save / update cache
+    await ctx.db
+      .insert(learnerComputedCourses)
+      .values({
+        learnerId: dbLearner.leanerId,
+        eligibleCourseIds: eligible.map((c) => c.courseId),
+        ineligibleCourseIds: ineligible.map((c) => c.courseId),
+        stale: false,
+      })
+      .onDuplicateKeyUpdate({
+        set: {
+          eligibleCourseIds: eligible.map((c) => c.courseId),
+          ineligibleCourseIds: ineligible.map((c) => c.courseId),
+          stale: false,
+          computedAt: new Date(),
+        },
+      });
+
+    return { eligible, ineligible };
   }),
 });

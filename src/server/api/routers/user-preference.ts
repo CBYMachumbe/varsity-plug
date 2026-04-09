@@ -1,7 +1,12 @@
 import { TRPCError } from "@trpc/server";
 import { createTRPCRouter, protectedProcedure } from "@/server/api/trpc";
-import userPreference from "@/server/db/schema/user-preference";
+import {
+  userPreference,
+  learnerComputedCourses,
+  learner,
+} from "@/server/db/schema";
 import { z } from "zod";
+import { eq } from "drizzle-orm";
 
 const preferencesSchema = z.object({
   interests: z.array(z.string()),
@@ -62,9 +67,19 @@ export const userPreferenceRouter = createTRPCRouter({
           customCareer,
           cities,
         })
-        .where((userPreference, { eq }) =>
-          eq(userPreference.userId, ctx.session.user.id),
-        );
+        .where(eq(userPreference.userId, ctx.session.user.id));
+
+      const dbLearner = await ctx.db.query.learner.findFirst({
+        where: eq(learner.userId, ctx.session.user.id),
+      });
+
+      // Invalidate cached compute results
+      if (dbLearner) {
+        await ctx.db
+          .update(learnerComputedCourses)
+          .set({ stale: true })
+          .where(eq(learnerComputedCourses.learnerId, dbLearner.leanerId));
+      }
 
       return { success: true };
     }),

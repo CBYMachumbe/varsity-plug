@@ -8,8 +8,10 @@ import {
   learnerGrade,
   userPreference,
   varsityCities,
+  user,
 } from "@/server/db/schema";
 import { and, eq, inArray, or, type SQL } from "drizzle-orm";
+import { z } from "zod";
 
 const courseWith = {
   varsity: true,
@@ -68,8 +70,11 @@ export const computeRouter = createTRPCRouter({
 
     if (!preferences) return { eligible: [], ineligible: [] };
 
-    const { cities: cityIds, interests: interestIds, career: careerId } =
-      preferences;
+    const {
+      cities: cityIds,
+      interests: interestIds,
+      career: careerId,
+    } = preferences;
 
     if (cityIds.length === 0) return { eligible: [], ineligible: [] };
 
@@ -139,5 +144,27 @@ export const computeRouter = createTRPCRouter({
       });
 
     return { eligible, ineligible };
+  }),
+  getComputedResult: protectedProcedure.query(async ({ ctx }) => {
+    const dbUser = await ctx.db.query.user.findFirst({
+      where: eq(user.id, ctx.session.user.id),
+    });
+
+    if (!dbUser) {
+      throw new Error("User not found");
+    }
+
+    const dbLearner = await ctx.db.query.learner.findFirst({
+      where: eq(learner.userId, dbUser.id),
+    });
+
+    if (!dbLearner) {
+      throw new Error("Learner profile not found");
+    }
+
+    const result = await ctx.db.query.learnerComputedCourses.findFirst({
+      where: eq(learnerComputedCourses.learnerId, dbLearner.leanerId),
+    });
+    return result;
   }),
 });

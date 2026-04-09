@@ -8,7 +8,7 @@ import { type AppRouter } from "@/server/api/root";
 import { type inferRouterOutputs } from "@trpc/server";
 
 type VarsityPageHeaderProps = {
-  varsity?: inferRouterOutputs<AppRouter>["varsity"]["getVarsityByAlias"];
+  varsity?: inferRouterOutputs<AppRouter>["faculty"]["getVarsityByAlias"];
 };
 
 export const VarsityPageHeader = ({ varsity }: VarsityPageHeaderProps) => {

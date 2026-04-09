@@ -6,7 +6,7 @@ export default {
   schema: "./src/server/db/schema/index.ts",
   dialect: "mysql",
   dbCredentials: {
-    url: env.DATABASE_URL,
+    url: env.DATABASE_URL!,
   },
   migrations: {
     table: "plug_migrations", // `__drizzle_migrations` by default

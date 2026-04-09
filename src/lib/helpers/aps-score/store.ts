@@ -13,6 +13,7 @@ export const clearScore = () => {
 };
 
 export const getStoredScore = (): number | null => {
+  if (typeof window === "undefined") return null;
   const score = localStorage.getItem("score");
   return score ? JSON.parse(score) : null;
 };
@@ -20,6 +21,7 @@ export const getStoredScore = (): number | null => {
 export const getStoredSubjects = ():
   | { id: string; name: string; mark: number }[]
   | null => {
+  if (typeof window === "undefined") return null;
   const subjects = localStorage.getItem("subjects");
   return subjects ? JSON.parse(subjects) : null;
 };

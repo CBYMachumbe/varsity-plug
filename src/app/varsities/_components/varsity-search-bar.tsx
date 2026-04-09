@@ -10,7 +10,7 @@ import { UseTRPCQueryResult } from "@trpc/react-query/shared";
 import { Button } from "@/components/ui/button";
 
 type VarsitySearchBarProps = {
-  universities?: inferRouterOutputs<AppRouter>["varsity"]["getAllVarsities"];
+  universities?: inferRouterOutputs<AppRouter>["faculty"]["getAllVarsities"];
 };
 
 export const VarsitySearchBar = ({ universities }: VarsitySearchBarProps) => {

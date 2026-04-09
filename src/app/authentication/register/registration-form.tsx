@@ -13,12 +13,13 @@ import { Label } from "@/components/ui/label";
 import { Form } from "@/components/ui/form";
 import { type UseFormReturn } from "react-hook-form";
 import { type RegistrationSchema } from "./page";
+import { type z } from "zod";
 
 export const description =
   "A sign up form with first name, last name, email and password inside a card. There's an option to sign up with GitHub and a link to login if you already have an account";
 
 type RegistrationFormProps = {
-  form: UseFormReturn<typeof RegistrationSchema>;
+  form: UseFormReturn<z.infer<typeof RegistrationSchema>>;
 };
 
 const RegistrationForm = ({ form }: RegistrationFormProps) => {

@@ -41,7 +41,7 @@ export const CreateOrUpdateGradeForm = ({
     api.learner.createLearnerGrade.useMutation();
 
   const [selectedGrade, setSelectedGrade] = useState<string>(
-    learnerGradeData?.gradeId ?? "",
+    learnerGradeData?.[0]?.gradeId ?? "",
   );
 
   const handleSaveGrade = async () => {

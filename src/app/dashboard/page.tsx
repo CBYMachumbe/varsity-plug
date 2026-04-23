@@ -21,14 +21,6 @@ import { SubjectsMapperDialog } from "./_components/subjects-mapper-dialog";
 export default function DashboardPage() {
   const session = useSession();
   const { data: learnerGrades } = api.leanerGrade.getLearnerGrades.useQuery();
-  const { data: qualifiedCourses, refetch } = api.compute.compute.useQuery(
-    undefined,
-    {
-      enabled: false,
-    },
-  );
-
-  console.log("grades", learnerGrades);
 
   return (
     <div className="container mx-auto px-2 py-10">
@@ -36,13 +28,6 @@ export default function DashboardPage() {
         <h1 className="mb-6 text-3xl font-bold">
           Welcome, {session.data?.user?.name}
         </h1>
-        <Button
-          onClick={() => refetch()}
-          disabled={!learnerGrades || learnerGrades.length === 0}
-        >
-          <Sparkles className="mr-2" />
-          See what courses you qualify for
-        </Button>
       </div>
 
       <div className="grid gap-6 md:grid-cols-2">
@@ -60,7 +45,7 @@ export default function DashboardPage() {
               {learnerGrades?.map((grade) => (
                 <li
                   key={grade?.subjectId}
-                  className="jutify-between flex items-center"
+                  className="flex items-center justify-between"
                 >
                   <span>{grade.subject?.label}</span>
                   <Badge

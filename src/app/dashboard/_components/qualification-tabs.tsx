@@ -1,6 +1,7 @@
 "use client";
 
 import { Badge } from "@/components/ui/badge";
+import { Button } from "@/components/ui/button";
 import {
   Card,
   CardContent,
@@ -12,7 +13,13 @@ import { Skeleton } from "@/components/ui/skeleton";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { type RouterOutputs } from "@/trpc/react";
 import { api } from "@/trpc/react";
-import { CheckCircle, GraduationCap, XCircle } from "lucide-react";
+import {
+  GraduationCap,
+  CheckCircle,
+  CircleMinus,
+  Bookmark,
+  Download,
+} from "lucide-react";
 
 type ComputeOutput = RouterOutputs["compute"]["compute"];
 type Course = ComputeOutput["eligible"][number];
@@ -37,51 +44,81 @@ export const QualificationTabs = () => {
 
       <TabsContent value="courses">
         <Card>
-          <CardHeader>
-            <CardTitle>Courses You Might Be Interested In</CardTitle>
-            <CardDescription>Based on your APS score and grades</CardDescription>
+          <CardHeader className="mb-4 flex flex-row items-center justify-between space-y-0 pb-2">
+            <div>
+              <CardTitle>Courses You Might Be Interested In</CardTitle>
+              <CardDescription>
+                Based on your APS score and grades
+              </CardDescription>
+            </div>
+            <Button variant="outline" size="sm" className="ml-auto">
+              <Download className="mr-2 size-4" /> Download report
+            </Button>
           </CardHeader>
-          <CardContent className="space-y-6">
-            {isLoading ? (
-              <CoursesSkeleton />
-            ) : eligible.length === 0 && ineligible.length === 0 ? (
-              <p className="text-sm text-muted-foreground">
-                No courses found. Update your preferences to see results.
-              </p>
-            ) : (
-              <>
-                {eligible.length > 0 && (
-                  <section>
-                    <h3 className="mb-3 flex items-center gap-2 text-sm font-semibold text-green-600 dark:text-green-400">
-                      <CheckCircle className="size-4" />
-                      Eligible ({eligible.length})
-                    </h3>
-                    <div className="grid gap-3 md:grid-cols-2">
-                      {eligible.map((course) => (
-                        <CourseCard key={course.courseId} course={course} eligible />
-                      ))}
-                    </div>
-                  </section>
+          <CardContent>
+            <Tabs defaultValue="eligible" className="w-full">
+              <TabsList className="grid w-full grid-cols-3">
+                <TabsTrigger value="eligible">
+                  <CheckCircle className="mr-2 size-4 text-green-500" />
+                  Eligible ({eligible.length})
+                </TabsTrigger>
+                <TabsTrigger value="ineligible">
+                  <CircleMinus className="mr-2 size-4 text-muted-foreground" />
+                  Not Yet Eligible ({ineligible.length})
+                </TabsTrigger>
+                <TabsTrigger value="bookmarked">
+                  <Bookmark className="mr-2 size-4" /> Bookmarked
+                </TabsTrigger>
+              </TabsList>
+
+              <TabsContent value="eligible" className="mt-6">
+                {isLoading ? (
+                  <CoursesSkeleton />
+                ) : eligible.length === 0 ? (
+                  <p className="text-sm text-muted-foreground">
+                    No eligible courses found. Update your preferences to see
+                    results.
+                  </p>
+                ) : (
+                  <div className="grid gap-3 md:grid-cols-2">
+                    {eligible.map((course) => (
+                      <CourseCard
+                        key={course.courseId}
+                        course={course}
+                        eligible
+                      />
+                    ))}
+                  </div>
                 )}
-                {ineligible.length > 0 && (
-                  <section>
-                    <h3 className="mb-3 flex items-center gap-2 text-sm font-semibold text-muted-foreground">
-                      <XCircle className="size-4" />
-                      Not Yet Eligible ({ineligible.length})
-                    </h3>
-                    <div className="grid gap-3 md:grid-cols-2">
-                      {ineligible.map((course) => (
-                        <CourseCard
-                          key={course.courseId}
-                          course={course}
-                          eligible={false}
-                        />
-                      ))}
-                    </div>
-                  </section>
+              </TabsContent>
+
+              <TabsContent value="ineligible" className="mt-6">
+                {isLoading ? (
+                  <CoursesSkeleton />
+                ) : ineligible.length === 0 ? (
+                  <p className="text-sm text-muted-foreground">
+                    No ineligible courses found. Keep working on your grades!
+                  </p>
+                ) : (
+                  <div className="grid gap-3 md:grid-cols-2">
+                    {ineligible.map((course) => (
+                      <CourseCard
+                        key={course.courseId}
+                        course={course}
+                        eligible={false}
+                      />
+                    ))}
+                  </div>
                 )}
-              </>
-            )}
+              </TabsContent>
+
+              <TabsContent value="bookmarked" className="mt-6">
+                <p className="text-sm text-muted-foreground">
+                  No bookmarked courses yet. Bookmark courses to save them for
+                  later.
+                </p>
+              </TabsContent>
+            </Tabs>
           </CardContent>
         </Card>
       </TabsContent>
@@ -124,10 +161,8 @@ type CourseCardProps = { course: Course; eligible: boolean };
 
 const CourseCard = ({ course, eligible }: CourseCardProps) => (
   <div
-    className={`rounded-lg border p-4 ${
-      eligible
-        ? "border-green-200 bg-green-50/50 dark:border-green-900 dark:bg-green-950/20"
-        : "border-border bg-muted/30"
+    className={`rounded-lg border border-border p-4 ${
+      eligible ? "" : "border-border bg-muted/30"
     }`}
   >
     <div className="mb-2 flex items-start justify-between gap-2">
@@ -177,7 +212,7 @@ const VarsityCard = ({ varsity, courseCount }: VarsityCardProps) => (
     )}
     <div className="min-w-0">
       <p className="truncate font-medium">{varsity.name}</p>
-      <p className="text-xs text-muted-foreground uppercase">{varsity.alias}</p>
+      <p className="text-xs uppercase text-muted-foreground">{varsity.alias}</p>
       <p className="mt-0.5 text-xs text-muted-foreground">
         {courseCount} eligible course{courseCount !== 1 ? "s" : ""}
       </p>

@@ -127,6 +127,13 @@
       "when": 1776949586720,
       "tag": "0017_purple_firestar",
       "breakpoints": true
+    },
+    {
+      "idx": 18,
+      "version": "5",
+      "when": 1776981878195,
+      "tag": "0018_slimy_whizzer",
+      "breakpoints": true
     }
   ]
 }

@@ -10,7 +10,6 @@ Premium tier (~R79/year, matric-cycle pricing):
 Unlimited saved results & grade tracking
 Full university/course match list with fit scores
 Application deadline reminders
-Bursary & NSFAS eligibility indicators
 PDF report to share with parents/counselors
 One-off annual price beats monthly subscriptions for students with irregular income.
 

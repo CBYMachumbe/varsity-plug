@@ -34,3 +34,7 @@ export {
   default as learnerComputedCourses,
   learnerComputedCoursesRelations,
 } from "./learner-computed-courses";
+export {
+  default as subscriptions,
+  subscriptionRelations,
+} from "./subscription";

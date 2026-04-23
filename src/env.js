@@ -36,6 +36,10 @@ export const env = createEnv({
     DISCORD_CLIENT_SECRET: z.string().optional(),
     GOOGLE_CLIENT_ID: z.string().optional(),
     GOOGLE_CLIENT_SECRET: z.string().optional(),
+    PAYFAST_MERCHANT_ID: z.string().optional(),
+    PAYFAST_MERCHANT_KEY: z.string().optional(),
+    PAYFAST_PASSPHRASE: z.string().optional(),
+    PAYFAST_SANDBOX: z.enum(["true", "false"]).default("true"),
   },
 
   /**
@@ -62,6 +66,10 @@ export const env = createEnv({
     DISCORD_CLIENT_SECRET: process.env.DISCORD_CLIENT_SECRET,
     GOOGLE_CLIENT_ID: process.env.GOOGLE_CLIENT_ID,
     GOOGLE_CLIENT_SECRET: process.env.GOOGLE_CLIENT_SECRET,
+    PAYFAST_MERCHANT_ID: process.env.PAYFAST_MERCHANT_ID,
+    PAYFAST_MERCHANT_KEY: process.env.PAYFAST_MERCHANT_KEY,
+    PAYFAST_PASSPHRASE: process.env.PAYFAST_PASSPHRASE,
+    PAYFAST_SANDBOX: process.env.PAYFAST_SANDBOX,
   },
   /**
    * Run `build` or `dev` with `SKIP_ENV_VALIDATION` to skip env validation. This is especially

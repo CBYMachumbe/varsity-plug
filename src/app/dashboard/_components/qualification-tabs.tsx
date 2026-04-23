@@ -19,21 +19,55 @@ import {
   CircleMinus,
   Bookmark,
   Download,
+  Lock,
+  Sparkles,
 } from "lucide-react";
+import { useState } from "react";
 
 type ComputeOutput = RouterOutputs["compute"]["compute"];
 type Course = ComputeOutput["eligible"][number];
 type Varsity = Course["varsity"];
 
+async function initiateUpgrade() {
+  const res = await fetch("/api/payfast/initiate", { method: "POST" });
+  if (!res.ok) return;
+  const { url, payload } = (await res.json()) as {
+    url: string;
+    payload: Record<string, string>;
+  };
+  const form = document.createElement("form");
+  form.method = "POST";
+  form.action = url;
+  Object.entries(payload).forEach(([key, value]) => {
+    const input = document.createElement("input");
+    input.type = "hidden";
+    input.name = key;
+    input.value = value;
+    form.appendChild(input);
+  });
+  document.body.appendChild(form);
+  form.submit();
+}
+
 export const QualificationTabs = () => {
   const { data, isLoading } = api.compute.compute.useQuery();
+  const [upgrading, setUpgrading] = useState(false);
 
   const eligible = data?.eligible ?? [];
   const ineligible = data?.ineligible ?? [];
+  const totalEligible = data?.totalEligible ?? 0;
+  const isPremium = data?.isPremium ?? false;
+  const hiddenCount = totalEligible - eligible.length;
 
   const eligibleVarsities = Array.from(
     new Map(eligible.map((c) => [c.varsity.varsityId, c.varsity])).values(),
   );
+
+  const handleUpgrade = async () => {
+    setUpgrading(true);
+    await initiateUpgrade();
+    setUpgrading(false);
+  };
 
   return (
     <Tabs defaultValue="courses" className="mt-6">
@@ -51,20 +85,40 @@ export const QualificationTabs = () => {
                 Based on your APS score and grades
               </CardDescription>
             </div>
-            <Button variant="outline" size="sm" className="ml-auto">
-              <Download className="mr-2 size-4" /> Download report
-            </Button>
+            {isPremium ? (
+              <Button variant="outline" size="sm" className="ml-auto">
+                <Download className="mr-2 size-4" /> Download report
+              </Button>
+            ) : (
+              <Button
+                variant="outline"
+                size="sm"
+                className="ml-auto"
+                disabled
+                title="Premium feature"
+              >
+                <Lock className="mr-2 size-4" /> Download report
+              </Button>
+            )}
           </CardHeader>
           <CardContent>
             <Tabs defaultValue="eligible" className="w-full">
               <TabsList className="grid w-full grid-cols-3">
                 <TabsTrigger value="eligible">
                   <CheckCircle className="mr-2 size-4 text-green-500" />
-                  Eligible ({eligible.length})
+                  Eligible ({eligible.length}
+                  {!isPremium && totalEligible > eligible.length
+                    ? `/${totalEligible}`
+                    : ""}
+                  )
                 </TabsTrigger>
                 <TabsTrigger value="ineligible">
-                  <CircleMinus className="mr-2 size-4 text-muted-foreground" />
-                  Not Yet Eligible ({ineligible.length})
+                  {isPremium ? (
+                    <CircleMinus className="mr-2 size-4 text-muted-foreground" />
+                  ) : (
+                    <Lock className="mr-2 size-4 text-muted-foreground" />
+                  )}
+                  Not Yet Eligible{isPremium ? ` (${ineligible.length})` : ""}
                 </TabsTrigger>
                 <TabsTrigger value="bookmarked">
                   <Bookmark className="mr-2 size-4" /> Bookmarked
@@ -80,21 +134,34 @@ export const QualificationTabs = () => {
                     results.
                   </p>
                 ) : (
-                  <div className="grid gap-3 md:grid-cols-2">
-                    {eligible.map((course) => (
-                      <CourseCard
-                        key={course.courseId}
-                        course={course}
-                        eligible
+                  <>
+                    <div className="grid gap-3 md:grid-cols-2">
+                      {eligible.map((course) => (
+                        <CourseCard
+                          key={course.courseId}
+                          course={course}
+                          eligible
+                          isPremium={isPremium}
+                        />
+                      ))}
+                    </div>
+
+                    {!isPremium && hiddenCount > 0 && (
+                      <PremiumBanner
+                        hiddenCount={hiddenCount}
+                        onUpgrade={handleUpgrade}
+                        upgrading={upgrading}
                       />
-                    ))}
-                  </div>
+                    )}
+                  </>
                 )}
               </TabsContent>
 
               <TabsContent value="ineligible" className="mt-6">
                 {isLoading ? (
                   <CoursesSkeleton />
+                ) : !isPremium ? (
+                  <LockedTab onUpgrade={handleUpgrade} upgrading={upgrading} />
                 ) : ineligible.length === 0 ? (
                   <p className="text-sm text-muted-foreground">
                     No ineligible courses found. Keep working on your grades!
@@ -106,6 +173,7 @@ export const QualificationTabs = () => {
                         key={course.courseId}
                         course={course}
                         eligible={false}
+                        isPremium={isPremium}
                       />
                     ))}
                   </div>
@@ -127,7 +195,14 @@ export const QualificationTabs = () => {
         <Card>
           <CardHeader>
             <CardTitle>Varsities You Qualify For</CardTitle>
-            <CardDescription>Based on your APS score</CardDescription>
+            <CardDescription>
+              Based on your APS score
+              {!isPremium && totalEligible > eligible.length && (
+                <span className="ml-2 text-amber-600 dark:text-amber-400">
+                  · showing partial results
+                </span>
+              )}
+            </CardDescription>
           </CardHeader>
           <CardContent>
             {isLoading ? (
@@ -137,18 +212,28 @@ export const QualificationTabs = () => {
                 No varsities found. Update your preferences to see results.
               </p>
             ) : (
-              <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-                {eligibleVarsities.map((varsity) => (
-                  <VarsityCard
-                    key={varsity.varsityId}
-                    varsity={varsity}
-                    courseCount={
-                      eligible.filter((c) => c.varsityId === varsity.varsityId)
-                        .length
-                    }
+              <>
+                <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+                  {eligibleVarsities.map((varsity) => (
+                    <VarsityCard
+                      key={varsity.varsityId}
+                      varsity={varsity}
+                      courseCount={
+                        eligible.filter((c) => c.varsityId === varsity.varsityId)
+                          .length
+                      }
+                    />
+                  ))}
+                </div>
+
+                {!isPremium && hiddenCount > 0 && (
+                  <PremiumBanner
+                    hiddenCount={hiddenCount}
+                    onUpgrade={handleUpgrade}
+                    upgrading={upgrading}
                   />
-                ))}
-              </div>
+                )}
+              </>
             )}
           </CardContent>
         </Card>
@@ -157,36 +242,103 @@ export const QualificationTabs = () => {
   );
 };
 
-type CourseCardProps = { course: Course; eligible: boolean };
+type PremiumBannerProps = {
+  hiddenCount: number;
+  onUpgrade: () => void;
+  upgrading: boolean;
+};
 
-const CourseCard = ({ course, eligible }: CourseCardProps) => (
-  <div
-    className={`rounded-lg border border-border p-4 ${
-      eligible ? "" : "border-border bg-muted/30"
-    }`}
-  >
-    <div className="mb-2 flex items-start justify-between gap-2">
-      <p className="font-medium leading-tight">{course.name}</p>
-      <Badge variant={eligible ? "default" : "secondary"} className="shrink-0">
-        NQF {course.nqfLevel}
-      </Badge>
+const PremiumBanner = ({ hiddenCount, onUpgrade, upgrading }: PremiumBannerProps) => (
+  <div className="mt-4 flex flex-col items-center gap-3 rounded-lg border border-amber-200 bg-amber-50 px-6 py-5 text-center dark:border-amber-900/50 dark:bg-amber-950/20">
+    <div className="flex size-10 items-center justify-center rounded-full bg-amber-100 dark:bg-amber-900/40">
+      <Lock className="size-5 text-amber-600 dark:text-amber-400" />
     </div>
-    <p className="mb-3 text-sm text-muted-foreground">
-      {course.varsity.name} &middot; {course.faculty.name}
-    </p>
-    <div className="flex flex-wrap gap-2">
-      <Badge variant="outline" className="text-xs">
-        {course.programType}
-      </Badge>
-      <Badge variant="outline" className="text-xs">
-        {course.yearsOfStudy} yr{course.yearsOfStudy !== 1 ? "s" : ""}
-      </Badge>
-      <Badge variant="outline" className="text-xs">
-        APS {course.minimumAPS}+
-      </Badge>
+    <div>
+      <p className="font-semibold text-amber-900 dark:text-amber-200">
+        {hiddenCount} more eligible course{hiddenCount !== 1 ? "s" : ""} hidden
+      </p>
+      <p className="mt-1 text-sm text-amber-700 dark:text-amber-400">
+        Upgrade to Premium to see all your matches, fit scores, and which
+        courses you&apos;re closest to qualifying for.
+      </p>
     </div>
+    <Button
+      onClick={onUpgrade}
+      disabled={upgrading}
+      size="sm"
+      className="bg-amber-600 text-white hover:bg-amber-700 dark:bg-amber-500 dark:hover:bg-amber-400"
+    >
+      <Sparkles className="mr-2 size-4" />
+      {upgrading ? "Redirecting…" : "Unlock all results — R79/year"}
+    </Button>
   </div>
 );
+
+type LockedTabProps = { onUpgrade: () => void; upgrading: boolean };
+
+const LockedTab = ({ onUpgrade, upgrading }: LockedTabProps) => (
+  <div className="flex flex-col items-center gap-3 rounded-lg border border-dashed py-10 text-center">
+    <div className="flex size-12 items-center justify-center rounded-full bg-muted">
+      <Lock className="size-5 text-muted-foreground" />
+    </div>
+    <div>
+      <p className="font-medium">Premium only</p>
+      <p className="mt-1 max-w-xs text-sm text-muted-foreground">
+        See which courses you&apos;re close to qualifying for and what grades
+        you need to improve.
+      </p>
+    </div>
+    <Button onClick={onUpgrade} disabled={upgrading} size="sm" variant="outline">
+      <Sparkles className="mr-2 size-4" />
+      {upgrading ? "Redirecting…" : "Upgrade for R79/year"}
+    </Button>
+  </div>
+);
+
+type CourseCardProps = { course: Course; eligible: boolean; isPremium: boolean };
+
+const CourseCard = ({ course, eligible, isPremium }: CourseCardProps) => {
+  const fitScore = "fitScore" in course ? (course.fitScore as number) : null;
+
+  return (
+    <div
+      className={`rounded-lg border border-border p-4 ${
+        eligible ? "" : "border-border bg-muted/30"
+      }`}
+    >
+      <div className="mb-2 flex items-start justify-between gap-2">
+        <p className="font-medium leading-tight">{course.name}</p>
+        <div className="flex shrink-0 items-center gap-1.5">
+          {isPremium && fitScore !== null && (
+            <Badge
+              variant="outline"
+              className="border-green-200 bg-green-50 text-xs text-green-700 dark:border-green-900 dark:bg-green-950/30 dark:text-green-400"
+            >
+              {fitScore}% fit
+            </Badge>
+          )}
+          <Badge variant={eligible ? "default" : "secondary"}>
+            NQF {course.nqfLevel}
+          </Badge>
+        </div>
+      </div>
+      <p className="mb-3 text-sm text-muted-foreground">
+        {course.varsity.name} &middot; {course.faculty.name}
+      </p>
+      <div className="flex flex-wrap gap-2">
+        <Badge variant="outline" className="text-xs">
+          {course.programType}
+        </Badge>
+        <Badge variant="outline" className="text-xs">
+          {course.yearsOfStudy} yr{course.yearsOfStudy !== 1 ? "s" : ""}
+        </Badge>
+        <Badge variant="outline" className="text-xs">
+          APS {course.minimumAPS}+
+        </Badge>
+      </div>
+    </div>
+  );
+};
 
 type VarsityCardProps = { varsity: Varsity; courseCount: number };
 

@@ -56,9 +56,12 @@ export const authOptions: NextAuthOptions = {
     }),
   ],
   callbacks: {
-    async jwt({ token, account }) {
+    async jwt({ token, account, user }) {
       if (account?.provider === "credentials") {
         token.credentials = true;
+      }
+      if (user) {
+        token.plan = (user as { plan?: string }).plan ?? "free";
       }
       return token;
     },
@@ -68,8 +71,10 @@ export const authOptions: NextAuthOptions = {
     async session({ session, token, user }) {
       if (user) {
         session.user.id = user.id;
+        session.user.plan = (user as { plan?: string }).plan ?? "free";
       } else if (token) {
         session.user.id = token.sub ?? (token.id as string | undefined) ?? "";
+        session.user.plan = token.plan ?? "free";
       }
       return session;
     },

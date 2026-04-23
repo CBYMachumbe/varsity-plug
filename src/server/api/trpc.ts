@@ -131,3 +131,10 @@ export const protectedProcedure = t.procedure
       },
     });
   });
+
+export const premiumProcedure = protectedProcedure.use(({ ctx, next }) => {
+  if (ctx.session.user.plan !== "premium") {
+    throw new TRPCError({ code: "FORBIDDEN", message: "Premium subscription required" });
+  }
+  return next({ ctx });
+});

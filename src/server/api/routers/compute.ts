@@ -1,4 +1,5 @@
 import { createTRPCRouter, protectedProcedure } from "@/server/api/trpc";
+import { isPremium } from "@/lib/helpers/subscription/is-premium";
 import {
   courses,
   courseCareers,
@@ -11,7 +12,8 @@ import {
   user,
 } from "@/server/db/schema";
 import { and, eq, inArray, or, type SQL } from "drizzle-orm";
-import { z } from "zod";
+
+const FREE_ELIGIBLE_LIMIT = 5;
 
 const courseWith = {
   varsity: true,
@@ -21,29 +23,80 @@ const courseWith = {
   interests: { with: { interest: true } },
 } as const;
 
+interface CourseWithSubjects {
+  courseId: string;
+  courseSubjects: Array<{
+    isRequired: boolean;
+    subjectId: string;
+    minimumRequiredMark: string | null;
+  }>;
+}
+
+function calcFitScore(
+  course: CourseWithSubjects,
+  learnerMarkBySubject: Map<string, number>,
+): number {
+  const required = course.courseSubjects.filter((cs) => cs.isRequired);
+  if (required.length === 0) return 100;
+  const total = required.reduce((sum: number, cs) => {
+    const learnerMark = learnerMarkBySubject.get(cs.subjectId) ?? 0;
+    const minMark = Number(cs.minimumRequiredMark) || 1;
+    return sum + Math.min(learnerMark / minMark, 1);
+  }, 0);
+  return Math.round((total / required.length) * 100);
+}
+
+function applyPlanGating<T extends CourseWithSubjects>(
+  eligible: T[],
+  ineligible: T[],
+  learnerMarkBySubject: Map<string, number>,
+  premium: boolean,
+) {
+  const scored = eligible
+    .map((c) => ({ ...c, fitScore: calcFitScore(c, learnerMarkBySubject) }))
+    .sort((a, b) => b.fitScore - a.fitScore);
+
+  return {
+    eligible: premium ? scored : scored.slice(0, FREE_ELIGIBLE_LIMIT),
+    ineligible: premium ? ineligible : [],
+    totalEligible: eligible.length,
+    isPremium: premium,
+  };
+}
+
 export const computeRouter = createTRPCRouter({
   compute: protectedProcedure.query(async ({ ctx }) => {
+    const premium = isPremium(ctx.session.user);
+
     const dbLearner = await ctx.db.query.learner.findFirst({
       where: eq(learner.userId, ctx.session.user.id),
       with: { score: true, grade: true },
     });
 
-    if (!dbLearner) return { eligible: [], ineligible: [] };
+    if (!dbLearner) return { eligible: [], ineligible: [], totalEligible: 0, isPremium: premium };
 
-    // Return cached result if it is not stale
-    const cached = await ctx.db.query.learnerComputedCourses.findFirst({
-      where: and(
-        eq(learnerComputedCourses.learnerId, dbLearner.leanerId),
-        eq(learnerComputedCourses.stale, false),
-      ),
-    });
+    const [cached, learnerGrades] = await Promise.all([
+      ctx.db.query.learnerComputedCourses.findFirst({
+        where: and(
+          eq(learnerComputedCourses.learnerId, dbLearner.leanerId),
+          eq(learnerComputedCourses.stale, false),
+        ),
+      }),
+      ctx.db.query.learnerGrade.findMany({
+        where: eq(learnerGrade.leanerId, dbLearner.leanerId),
+      }),
+    ]);
+
+    const learnerMarkBySubject = new Map(
+      learnerGrades.map((lg) => [lg.subjectId, Number(lg.mark ?? 0)]),
+    );
 
     if (cached) {
       const allIds = [
         ...cached.eligibleCourseIds,
         ...cached.ineligibleCourseIds,
       ];
-      if (allIds.length === 0) return { eligible: [], ineligible: [] };
+      if (allIds.length === 0) return { eligible: [], ineligible: [], totalEligible: 0, isPremium: premium };
 
       const cachedCourses = await ctx.db.query.courses.findMany({
         where: inArray(courses.courseId, allIds),
@@ -51,32 +104,23 @@ export const computeRouter = createTRPCRouter({
       });
 
       const eligibleSet = new Set(cached.eligibleCourseIds);
-      return {
-        eligible: cachedCourses.filter((c) => eligibleSet.has(c.courseId)),
-        ineligible: cachedCourses.filter((c) => !eligibleSet.has(c.courseId)),
-      };
+      const eligible = cachedCourses.filter((c) => eligibleSet.has(c.courseId));
+      const ineligible = cachedCourses.filter((c) => !eligibleSet.has(c.courseId));
+
+      return applyPlanGating(eligible, ineligible, learnerMarkBySubject, premium);
     }
 
     // --- Full compute ---
 
-    const [learnerGrades, preferences] = await Promise.all([
-      ctx.db.query.learnerGrade.findMany({
-        where: eq(learnerGrade.leanerId, dbLearner.leanerId),
-      }),
-      ctx.db.query.userPreference.findFirst({
-        where: eq(userPreference.userId, ctx.session.user.id),
-      }),
-    ]);
+    const preferences = await ctx.db.query.userPreference.findFirst({
+      where: eq(userPreference.userId, ctx.session.user.id),
+    });
 
-    if (!preferences) return { eligible: [], ineligible: [] };
+    if (!preferences) return { eligible: [], ineligible: [], totalEligible: 0, isPremium: premium };
 
-    const {
-      cities: cityIds,
-      interests: interestIds,
-      career: careerId,
-    } = preferences;
+    const { cities: cityIds, interests: interestIds, career: careerId } = preferences;
 
-    if (cityIds.length === 0) return { eligible: [], ineligible: [] };
+    if (cityIds.length === 0) return { eligible: [], ineligible: [], totalEligible: 0, isPremium: premium };
 
     const varsityIdsByCities = ctx.db
       .select({ varsityId: varsityCities.varsityId })
@@ -109,11 +153,7 @@ export const computeRouter = createTRPCRouter({
       with: courseWith,
     });
 
-    const learnerMarkBySubject = new Map(
-      learnerGrades.map((lg) => [lg.subjectId, Number(lg.mark ?? 0)]),
-    );
-
-    const isEligible = (course: (typeof filteredCourses)[number]) =>
+    const isEligible = (course: CourseWithSubjects) =>
       course.courseSubjects
         .filter((cs) => cs.isRequired)
         .every(
@@ -143,8 +183,9 @@ export const computeRouter = createTRPCRouter({
         },
       });
 
-    return { eligible, ineligible };
+    return applyPlanGating(eligible, ineligible, learnerMarkBySubject, premium);
   }),
+
   getComputedResult: protectedProcedure.query(async ({ ctx }) => {
     const dbUser = await ctx.db.query.user.findFirst({
       where: eq(user.id, ctx.session.user.id),

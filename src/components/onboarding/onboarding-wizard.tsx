@@ -10,9 +10,11 @@ import { SummaryStep } from "./summary-step";
 import { CompleteStep } from "./complete-step";
 import { type OnboardingData } from "./onboarding";
 import { api } from "@/trpc/react";
+import { SubjectMarkStep } from "./subject-mark-step";
 
 const STEPS = [
   { id: "welcome", label: "Welcome" },
+  { id: "subjects", label: "Subjects" },
   { id: "interests", label: "Interests" },
   { id: "career", label: "Career" },
   { id: "city", label: "Location" },
@@ -34,6 +36,7 @@ export function OnboardingWizard({
   const [isComplete, setIsComplete] = useState(false);
   const [data, setData] = useState<OnboardingData>(
     initialData ?? {
+      marks: [],
       interests: [],
       career: null,
       customCareer: "",
@@ -73,6 +76,16 @@ export function OnboardingWizard({
     const career = allCareers.careers.find((c) => c.careerId === data.career);
     return career?.label ?? null;
   }, [data.career, allCareers]);
+
+  const namedMarks = useMemo(() => {
+    return data.marks.map((mark) => {
+      const label = mark.category; // You can map this to a more user-friendly label if needed
+      return {
+        ...mark,
+        label,
+      };
+    });
+  }, [data.marks]);
 
   const handleComplete = useCallback(() => {
     onComplete(data);
@@ -170,6 +183,13 @@ export function OnboardingWizard({
           <div className="transition-opacity duration-300" key={step}>
             {step === 0 && <WelcomeStep onNext={next} />}
             {step === 1 && (
+              <SubjectMarkStep
+                onUpdate={(marks) => setData((d) => ({ ...d, marks }))}
+                onNext={next}
+                onBack={back}
+              />
+            )}
+            {step === 2 && (
               <InterestsStep
                 selected={data.interests}
                 onUpdate={(interests) => setData((d) => ({ ...d, interests }))}
@@ -177,7 +197,7 @@ export function OnboardingWizard({
                 onBack={back}
               />
             )}
-            {step === 2 && (
+            {step === 3 && (
               <CareerStep
                 selectedCareer={data.career}
                 onUpdate={(career, customCareer) =>
@@ -187,7 +207,7 @@ export function OnboardingWizard({
                 onBack={back}
               />
             )}
-            {step === 3 && (
+            {step === 4 && (
               <CityStep
                 dbCities={allCities}
                 selectedCities={data.cities}
@@ -196,8 +216,9 @@ export function OnboardingWizard({
                 onBack={back}
               />
             )}
-            {step === 4 && (
+            {step === 5 && (
               <SummaryStep
+                marks={namedMarks}
                 interests={namedInterests}
                 career={namedCareer}
                 cities={namedCities}

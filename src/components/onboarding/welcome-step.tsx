@@ -1,6 +1,12 @@
 "use client";
 
-import { GraduationCap, Sparkles, MapPin, Briefcase } from "lucide-react";
+import {
+  GraduationCap,
+  Sparkles,
+  MapPin,
+  Briefcase,
+  CheckCheck,
+} from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { DialogTitle } from "../ui/dialog";
 
@@ -11,20 +17,25 @@ interface WelcomeStepProps {
 export function WelcomeStep({ onNext }: WelcomeStepProps) {
   return (
     <div className="flex flex-col items-center text-center">
-      <div className="mb-8 flex h-20 w-20 items-center justify-center rounded-2xl bg-primary/10">
+      <div className="mb-2 flex size-14 items-center justify-center rounded-2xl bg-primary/10 md:mb-8 md:size-20">
         <GraduationCap className="h-10 w-10 text-primary" />
       </div>
 
-      <DialogTitle className="mb-3 text-balance text-3xl font-bold tracking-tight text-foreground md:text-4xl">
+      <DialogTitle className="text-balance text-2xl font-bold tracking-tight text-foreground md:mb-3 md:text-4xl">
         Find Your Perfect Course
       </DialogTitle>
-      <p className="mb-10 max-w-md text-pretty text-base leading-relaxed text-muted-foreground md:text-lg">
+      <p className="max-w-md text-pretty text-sm leading-relaxed text-muted-foreground md:mb-10 md:mb-5 md:text-lg">
         Answer a few quick questions and we will match you with university and
         college courses tailored just for you.
       </p>
 
-      <div className="mb-10 grid w-full max-w-sm gap-4">
+      <div className="mb-5 grid w-full max-w-sm gap-4 md:mb-10">
         {[
+          {
+            icon: CheckCheck,
+            label: "Your Marks",
+            desc: "How you've performed",
+          },
           { icon: Sparkles, label: "Your Interests", desc: "What excites you" },
           {
             icon: Briefcase,

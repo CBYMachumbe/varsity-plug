@@ -10,13 +10,13 @@ import {
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { BookOpen, GraduationCap, Sparkles } from "lucide-react";
-import { SubjectsMapper } from "./_components/subjects-mapper";
 import { SubjectsPlaceholder } from "./_components/subjects-mapper-alert";
 import { useSession } from "next-auth/react";
 import { QualificationTabs } from "./_components/qualification-tabs";
 import { APSScoreCard } from "./_components/aps-score-card";
 import { api } from "@/trpc/react";
 import { OnboardingDialog } from "@/components/onboarding";
+import { SubjectsMapperDialog } from "./_components/subjects-mapper-dialog";
 
 export default function DashboardPage() {
   const session = useSession();
@@ -53,7 +53,7 @@ export default function DashboardPage() {
               <CardTitle>Your Grades</CardTitle>
               <CardDescription>Individual subject performance</CardDescription>
             </div>
-            <SubjectsMapper mapperLabel="Edit Subjects" />
+            <SubjectsMapperDialog mapperLabel="Edit Subjects" />
           </CardHeader>
           <CardContent>
             <ul className="space-y-2">

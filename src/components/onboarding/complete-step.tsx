@@ -4,6 +4,8 @@ import { useEffect, useState } from "react";
 import { PartyPopper, Loader2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Progress } from "@/components/ui/progress";
+import { api } from "@/trpc/react";
+import confetti from "canvas-confetti";
 
 interface CompleteStepProps {
   onClose: () => void;
@@ -18,7 +20,15 @@ export function CompleteStep({ onClose }: CompleteStepProps) {
     const timer2 = setTimeout(() => setProgress(60), 900);
     const timer3 = setTimeout(() => setProgress(85), 1400);
     const timer4 = setTimeout(() => setProgress(100), 1800);
-    const timer5 = setTimeout(() => setDone(true), 2200);
+    const timer5 = setTimeout(() => {
+      setDone(true);
+      // Trigger confetti animation
+      confetti({
+        particleCount: 100,
+        spread: 70,
+        origin: { y: 0.6 },
+      });
+    }, 2200);
     return () => {
       clearTimeout(timer1);
       clearTimeout(timer2);
@@ -53,13 +63,11 @@ export function CompleteStep({ onClose }: CompleteStepProps) {
         {"You're all set!"}
       </h2>
       <p className="mb-8 max-w-md text-pretty text-sm leading-relaxed text-muted-foreground md:text-base">
-        {
-          "We've found 47 courses that match your profile. Ready to explore your personalised recommendations?"
-        }
+        {`We've found courses that match your profile. Ready to explore your personalised recommendations?`}
       </p>
 
       <Button onClick={onClose} size="lg">
-        Complete Profile & View Matches
+        View Courses & Universities
       </Button>
     </div>
   );

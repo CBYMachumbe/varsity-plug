@@ -5,6 +5,7 @@ import { AlertTriangle } from "lucide-react";
 import { SubjectsMapper } from "./subjects-mapper";
 import { getStoredSubjects } from "@/lib/helpers/aps-score";
 import { useMemo } from "react";
+import { SubjectsMapperDialog } from "./subjects-mapper-dialog";
 
 type SubjectsPlaceholderProps = {
   hasSubjects: boolean;
@@ -29,7 +30,7 @@ export const SubjectsPlaceholder = ({
             Map your subjects to get personalized university and course
             recommendations based on your specific grades and interests.
           </p>
-          <SubjectsMapper mapperLabel="Map Your Subjects Now" />
+          <SubjectsMapperDialog mapperLabel="Map Your Subjects Now" />
         </AlertDescription>
       </Alert>
     )

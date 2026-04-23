@@ -14,6 +14,13 @@ import {
   Sprout,
   Users,
   Clapperboard,
+  BarChart,
+  FlaskConical,
+  Wrench,
+  Palette,
+  Scale,
+  Building,
+  TrendingUp,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
@@ -32,6 +39,13 @@ const iconMap = {
   Sprout,
   Users,
   Clapperboard,
+  BarChart,
+  FlaskConical,
+  Wrench,
+  Palette,
+  Scale,
+  Building,
+  TrendingUp,
 };
 
 interface CareerStepProps {

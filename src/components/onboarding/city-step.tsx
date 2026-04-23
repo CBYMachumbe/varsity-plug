@@ -63,9 +63,15 @@ export function CityStep({
       const updated = prev.includes(id)
         ? prev.filter((c) => c !== id)
         : [...prev, id];
-      onUpdate(updated);
       return updated;
     });
+  };
+
+  const handleOnNext = () => {
+    if (cities.length > 0) {
+      onUpdate(cities);
+      onNext();
+    }
   };
 
   return (
@@ -196,7 +202,7 @@ export function CityStep({
           Back
         </Button>
         <Button
-          onClick={onNext}
+          onClick={handleOnNext}
           disabled={cities.length === 0}
           className="flex-1 rounded-xl font-semibold"
         >

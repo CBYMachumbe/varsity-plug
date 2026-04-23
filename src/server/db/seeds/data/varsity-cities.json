@@ -1,0 +1,58 @@
+[
+  {
+    "varsityAlias": "uj",
+    "cityName": "Johannesburg"
+  },
+  {
+    "varsityAlias": "uj",
+    "cityName": "Soweto"
+  },
+  {
+    "varsityAlias": "nwu",
+    "cityName": "Potchefstroom"
+  },
+  {
+    "varsityAlias": "nwu",
+    "cityName": "Mafikeng"
+  },
+  {
+    "varsityAlias": "nwu",
+    "cityName": "Vanderbijlpark"
+  },
+  {
+    "varsityAlias": "sun",
+    "cityName": "Stellenbosch"
+  },
+  {
+    "varsityAlias": "uct",
+    "cityName": "Cape Town"
+  },
+  {
+    "varsityAlias": "ukzn",
+    "cityName": "Durban"
+  },
+  {
+    "varsityAlias": "ukzn",
+    "cityName": "Pietermaritzburg"
+  },
+  {
+    "varsityAlias": "ukzn",
+    "cityName": "Westville"
+  },
+  {
+    "varsityAlias": "up",
+    "cityName": "Pretoria"
+  },
+  {
+    "varsityAlias": "uwc",
+    "cityName": "Cape Town"
+  },
+  {
+    "varsityAlias": "uwc",
+    "cityName": "Bellville"
+  },
+  {
+    "varsityAlias": "wits",
+    "cityName": "Johannesburg"
+  }
+]

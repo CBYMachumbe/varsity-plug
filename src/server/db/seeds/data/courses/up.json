@@ -1,0 +1,4862 @@
+[
+  {
+    "name": "Bachelor of Administration specialising in Public Administration",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Economic & Financial Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Administration specialising in Public Administration",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Administration specialising in Public Administration",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Bachelor of Administration specialising in Public Administration",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Administration specialising in Public Administration",
+        "subject": "Mathematical Literacy"
+      }
+    ],
+    "courseCareers": [
+      "Government / Public Administrator",
+      "Policy Analyst / Researcher",
+      "Foreign Service Officer",
+      "HR Manager / Consultant",
+      "Management Consultant"
+    ],
+    "courseInterests": [
+      "Politics & Governance",
+      "Leadership & Management",
+      "Social Sciences",
+      "Economics & Finance"
+    ]
+  },
+  {
+    "name": "Bachelor of Commerce in Accounting Sciences",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "34",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Economic & Financial Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce in Accounting Sciences",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Commerce in Accounting Sciences",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce in Accounting Sciences",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Accountant / Chartered Accountant",
+      "Auditor",
+      "Tax Consultant",
+      "Financial Analyst / Manager"
+    ],
+    "courseInterests": [
+      "Economics & Finance",
+      "Mathematics",
+      "Business & Entrepreneurship",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "name": "Bachelor of Commerce specialising in Investment Management",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "34",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Economic & Financial Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce specialising in Investment Management",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Commerce specialising in Investment Management",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce specialising in Investment Management",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Investment Advisor / Stockbroker",
+      "Risk Manager",
+      "Financial Analyst / Manager",
+      "Actuary / Actuarial Analyst"
+    ],
+    "courseInterests": [
+      "Economics & Finance",
+      "Mathematics",
+      "Business & Entrepreneurship",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "name": "Bachelor of Commerce specialising in Financial Management Sciences",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "32",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Economic & Financial Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce specialising in Financial Management Sciences",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Commerce specialising in Financial Management Sciences",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce specialising in Financial Management Sciences",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Accountant / Chartered Accountant",
+      "Financial Analyst / Manager",
+      "Tax Consultant",
+      "Auditor",
+      "Risk Manager"
+    ],
+    "courseInterests": [
+      "Economics & Finance",
+      "Mathematics",
+      "Business & Entrepreneurship",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "name": "Bachelor of Commerce specialising in Econometrics",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "32",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Economic & Financial Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce specialising in Econometrics",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Commerce specialising in Econometrics",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce specialising in Econometrics",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Data Scientist / Analyst",
+      "Financial Analyst / Manager",
+      "Researcher / Research Mathematician",
+      "Policy Analyst / Researcher"
+    ],
+    "courseInterests": [
+      "Economics & Finance",
+      "Mathematics",
+      "Data & Analytics",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "Bachelor of Commerce specialising in Economics",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "32",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Economic & Financial Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce specialising in Economics",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Commerce specialising in Economics",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce specialising in Economics",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Financial Analyst / Manager",
+      "Policy Analyst / Researcher",
+      "Management Consultant",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Economics & Finance",
+      "Mathematics",
+      "Politics & Governance",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "Bachelor of Commerce specialising in Law",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "32",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Economic & Financial Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce specialising in Law",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Commerce specialising in Law",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce specialising in Law",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Lawyer / Attorney / Advocate",
+      "Legal Advisor / Compliance Officer",
+      "Magistrate / Public Prosecutor"
+    ],
+    "courseInterests": [
+      "Human Rights & Law",
+      "Economics & Finance",
+      "Business & Entrepreneurship"
+    ]
+  },
+  {
+    "name": "Bachelor of Commerce specialising in Statistics and Data Science",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "32",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Economic & Financial Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce specialising in Statistics and Data Science",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Commerce specialising in Statistics and Data Science",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce specialising in Statistics and Data Science",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Data Scientist / Analyst",
+      "Researcher / Research Mathematician",
+      "Management Consultant"
+    ],
+    "courseInterests": [
+      "Mathematics",
+      "Data & Analytics",
+      "Research & Science",
+      "Artificial Intelligence"
+    ]
+  },
+  {
+    "name": "Bachelor of Commerce specialising in Information Systems",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Economic & Financial Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce specialising in Information Systems",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Commerce specialising in Information Systems",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce specialising in Information Systems",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "IT Manager / Support Specialist",
+      "Software Developer / Engineer",
+      "Data Scientist / Analyst",
+      "Business Manager / Executive"
+    ],
+    "courseInterests": [
+      "Computer Programming",
+      "Data & Analytics",
+      "Business & Entrepreneurship",
+      "Engineering & Technology"
+    ]
+  },
+  {
+    "name": "Bachelor of Commerce specialising in Agribusiness Management",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Economic & Financial Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce specialising in Agribusiness Management",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Commerce specialising in Agribusiness Management",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce specialising in Agribusiness Management",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Operations Manager",
+      "Entrepreneur / Startup Founder",
+      "Financial Analyst / Manager",
+      "Management Consultant"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Economics & Finance",
+      "Business & Entrepreneurship",
+      "Environment & Sustainability"
+    ]
+  },
+  {
+    "name": "Bachelor of Commerce specialising in Business Management",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Economic & Financial Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce specialising in Business Management",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Commerce specialising in Business Management",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce specialising in Business Management",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Business Manager / Executive",
+      "Management Consultant",
+      "HR Manager / Consultant",
+      "Entrepreneur / Startup Founder"
+    ],
+    "courseInterests": [
+      "Business & Entrepreneurship",
+      "Leadership & Management",
+      "Economics & Finance"
+    ]
+  },
+  {
+    "name": "Bachelor of Commerce specialising in Supply Chain Management",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Economic & Financial Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce specialising in Supply Chain Management",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Commerce specialising in Supply Chain Management",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce specialising in Supply Chain Management",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Procurement & Supply Chain Manager",
+      "Operations Manager",
+      "Logistics / Transport Manager",
+      "Business Manager / Executive"
+    ],
+    "courseInterests": [
+      "Business & Entrepreneurship",
+      "Leadership & Management",
+      "Economics & Finance",
+      "Engineering & Technology"
+    ]
+  },
+  {
+    "name": "Bachelor of Commerce specialising in Marketing Management",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Economic & Financial Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce specialising in Marketing Management",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Commerce specialising in Marketing Management",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce specialising in Marketing Management",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Marketing Manager / Strategist",
+      "Public Relations Officer / Spokesperson",
+      "Social Media Strategist",
+      "Business Manager / Executive"
+    ],
+    "courseInterests": [
+      "Business & Entrepreneurship",
+      "Communication",
+      "Media",
+      "Leadership & Management"
+    ]
+  },
+  {
+    "name": "Bachelor of Commerce specialising in Human Resource Management",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Economic & Financial Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce specialising in Human Resource Management",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Commerce specialising in Human Resource Management",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce specialising in Human Resource Management",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "HR Manager / Consultant",
+      "Recruitment Specialist",
+      "Organisational Development Consultant",
+      "Training & Development Officer",
+      "Labour Relations Officer"
+    ],
+    "courseInterests": [
+      "Business & Entrepreneurship",
+      "Leadership & Management",
+      "Social Sciences",
+      "Psychology & Mental Health"
+    ]
+  },
+  {
+    "name": "Bachelor of Commerce",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Economic & Financial Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Commerce",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Business Manager / Executive",
+      "Financial Analyst / Manager",
+      "Management Consultant",
+      "Entrepreneur / Startup Founder"
+    ],
+    "courseInterests": [
+      "Business & Entrepreneurship",
+      "Economics & Finance",
+      "Leadership & Management"
+    ]
+  },
+  {
+    "name": "Bachelor of Commerce (4-year programme)",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "26",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Economic & Financial Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce (4-year programme)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Bachelor of Commerce (4-year programme)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce (4-year programme)",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Business Manager / Executive",
+      "Financial Analyst / Manager",
+      "Management Consultant",
+      "Entrepreneur / Startup Founder"
+    ],
+    "courseInterests": [
+      "Business & Entrepreneurship",
+      "Economics & Finance",
+      "Leadership & Management"
+    ]
+  },
+  {
+    "name": "Bachelor of Education in Early Childhood Care and Education",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Education in Early Childhood Care and Education",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Education in Early Childhood Care and Education",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Early Childhood Educator",
+      "Teacher (Primary / Secondary / Subject-Specific)"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Community Service",
+      "Health & Wellness"
+    ]
+  },
+  {
+    "name": "Bachelor of Education in Foundation Phase Teaching",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Education in Foundation Phase Teaching",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Education in Foundation Phase Teaching",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Early Childhood Educator",
+      "Education Specialist / School Principal"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Languages & Linguistics",
+      "Community Service"
+    ]
+  },
+  {
+    "name": "Bachelor of Education in Intermediate Phase Teaching",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Education in Intermediate Phase Teaching",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Education in Intermediate Phase Teaching",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Education Specialist / School Principal",
+      "Curriculum Developer"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Community Service",
+      "Leadership & Management"
+    ]
+  },
+  {
+    "name": "Bachelor of Education in Senior Phase and Further Education and Training Teaching",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Education in Senior Phase and Further Education and Training Teaching",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Education in Senior Phase and Further Education and Training Teaching",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Curriculum Developer",
+      "Education Specialist / School Principal"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Research & Science",
+      "Community Service"
+    ]
+  },
+  {
+    "name": "Higher Certificate in Sports Sciences (1 year)",
+    "description": "",
+    "yearOfStudy": "1",
+    "minimumAPS": "20",
+    "programType": "Undergraduate",
+    "NQFLevel": "5",
+    "qualificationType": "Higher Certificate",
+    "varsity": "up",
+    "faculty": "Faculty of Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Higher Certificate in Sports Sciences (1 year)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Higher Certificate in Sports Sciences (1 year)",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Sports Scientist / Coach / Manager",
+      "Trainer / Coach / Tutor"
+    ],
+    "courseInterests": [
+      "Sports & Recreation",
+      "Health & Wellness",
+      "Education & Teaching"
+    ]
+  },
+  {
+    "name": "Higher Certificate in Sports Sciences (2 years, online)",
+    "description": "",
+    "yearOfStudy": "2",
+    "minimumAPS": "20",
+    "programType": "Undergraduate",
+    "NQFLevel": "5",
+    "qualificationType": "Higher Certificate",
+    "varsity": "up",
+    "faculty": "Faculty of Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Higher Certificate in Sports Sciences (2 years, online)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Higher Certificate in Sports Sciences (2 years, online)",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Sports Scientist / Coach / Manager",
+      "Trainer / Coach / Tutor"
+    ],
+    "courseInterests": [
+      "Sports & Recreation",
+      "Health & Wellness",
+      "Education & Teaching"
+    ]
+  },
+  {
+    "name": "Bachelor of Engineering in Chemical Engineering",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "35",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering in Chemical Engineering",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Engineering in Chemical Engineering",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering in Chemical Engineering",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering in Chemical Engineering",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Chemical Engineer",
+      "Environmental Engineer",
+      "Energy Engineer",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Chemistry",
+      "Engineering & Technology",
+      "Environment & Sustainability",
+      "Research & Science",
+      "Manufacturing & Production"
+    ]
+  },
+  {
+    "name": "Bachelor of Engineering in Civil Engineering",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "35",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering in Civil Engineering",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Engineering in Civil Engineering",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering in Civil Engineering",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering in Civil Engineering",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Civil / Structural Engineer",
+      "Transport / Roads Engineer",
+      "Environmental Engineer",
+      "Urban / Town / Regional Planner"
+    ],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Construction & Building",
+      "Mathematics",
+      "Environment & Sustainability"
+    ]
+  },
+  {
+    "name": "Bachelor of Engineering in Computer Engineering",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "35",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering in Computer Engineering",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Engineering in Computer Engineering",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering in Computer Engineering",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering in Computer Engineering",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Software Developer / Engineer",
+      "AI / Machine Learning Engineer",
+      "Cybersecurity Analyst",
+      "Robotics / Control Systems Engineer"
+    ],
+    "courseInterests": [
+      "Computer Programming",
+      "Engineering & Technology",
+      "Artificial Intelligence",
+      "Electronics"
+    ]
+  },
+  {
+    "name": "Bachelor of Engineering in Electrical Engineering",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "35",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering in Electrical Engineering",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Engineering in Electrical Engineering",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering in Electrical Engineering",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering in Electrical Engineering",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Electrical / Electronics Engineer",
+      "Energy Engineer",
+      "Robotics / Control Systems Engineer",
+      "Telecommunications Engineer"
+    ],
+    "courseInterests": [
+      "Electronics",
+      "Engineering & Technology",
+      "Physics",
+      "Energy & Sustainability"
+    ]
+  },
+  {
+    "name": "Bachelor of Engineering in Electronic Engineering",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "35",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering in Electronic Engineering",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Engineering in Electronic Engineering",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering in Electronic Engineering",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering in Electronic Engineering",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Electrical / Electronics Engineer",
+      "Telecommunications Engineer",
+      "Robotics / Control Systems Engineer",
+      "Software Developer / Engineer"
+    ],
+    "courseInterests": [
+      "Electronics",
+      "Engineering & Technology",
+      "Physics",
+      "Computer Programming"
+    ]
+  },
+  {
+    "name": "Bachelor of Engineering in Industrial Engineering",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "35",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering in Industrial Engineering",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Engineering in Industrial Engineering",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering in Industrial Engineering",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering in Industrial Engineering",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Industrial / Manufacturing Engineer",
+      "Operations Manager",
+      "Project Manager",
+      "Manufacturing & Production"
+    ],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Mathematics",
+      "Manufacturing & Production",
+      "Leadership & Management"
+    ]
+  },
+  {
+    "name": "Bachelor of Engineering in Mechanical Engineering",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "35",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering in Mechanical Engineering",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Engineering in Mechanical Engineering",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering in Mechanical Engineering",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering in Mechanical Engineering",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Mechanical Engineer",
+      "Energy Engineer",
+      "Industrial / Manufacturing Engineer",
+      "Robotics / Control Systems Engineer"
+    ],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Physics",
+      "Mathematics",
+      "Manufacturing & Production"
+    ]
+  },
+  {
+    "name": "Bachelor of Engineering in Metallurgical Engineering",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "35",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering in Metallurgical Engineering",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Engineering in Metallurgical Engineering",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering in Metallurgical Engineering",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering in Metallurgical Engineering",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Materials Scientist",
+      "Mining / Geotechnical Engineer",
+      "Chemical Engineer",
+      "Industrial / Manufacturing Engineer"
+    ],
+    "courseInterests": [
+      "Chemistry",
+      "Engineering & Technology",
+      "Physics",
+      "Manufacturing & Production",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "Bachelor of Engineering in Mining Engineering",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "35",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering in Mining Engineering",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Engineering in Mining Engineering",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering in Mining Engineering",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering in Mining Engineering",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Mining / Geotechnical Engineer",
+      "Environmental Engineer",
+      "Operations Manager",
+      "Financial Analyst / Manager"
+    ],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Nature & Outdoors",
+      "Environment & Sustainability",
+      "Mathematics"
+    ]
+  },
+  {
+    "name": "Bachelor of Engineering (5-year programme)",
+    "description": "",
+    "yearOfStudy": "5",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering (5-year programme)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Engineering (5-year programme)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "65",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering (5-year programme)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "65",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering (5-year programme)",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Civil / Structural Engineer",
+      "Mechanical Engineer",
+      "Electrical / Electronics Engineer",
+      "Chemical Engineer",
+      "Industrial / Manufacturing Engineer"
+    ],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Mathematics",
+      "Physics",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Architecture",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Architecture",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Architecture",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Architecture",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Architecture",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Architect / Landscape Architect",
+      "Urban / Town / Regional Planner",
+      "Set / Exhibition Designer"
+    ],
+    "courseInterests": [
+      "Construction & Building",
+      "Visual Arts",
+      "Engineering & Technology",
+      "Urban Planning"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Construction Management",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Construction Management",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Construction Management",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Construction Management",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Construction Management",
+        "subject": "Accounting"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Construction Management",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Civil / Structural Engineer",
+      "Quantity Surveyor / Cost Estimator",
+      "Operations Manager",
+      "Project Manager"
+    ],
+    "courseInterests": [
+      "Construction & Building",
+      "Engineering & Technology",
+      "Leadership & Management",
+      "Economics & Finance"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Real Estate",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Real Estate",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Real Estate",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Real Estate",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Real Estate",
+        "subject": "Accounting"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Real Estate",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Investment Advisor / Stockbroker",
+      "Financial Analyst / Manager",
+      "Quantity Surveyor / Cost Estimator",
+      "Entrepreneur / Startup Founder"
+    ],
+    "courseInterests": [
+      "Economics & Finance",
+      "Construction & Building",
+      "Business & Entrepreneurship",
+      "Urban Planning"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Quantity Surveying",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Quantity Surveying",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Quantity Surveying",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Quantity Surveying",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Quantity Surveying",
+        "subject": "Accounting"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Quantity Surveying",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Quantity Surveyor / Cost Estimator",
+      "Mine Surveyor / Survey Technologist",
+      "Financial Analyst / Manager",
+      "Operations Manager"
+    ],
+    "courseInterests": [
+      "Construction & Building",
+      "Economics & Finance",
+      "Mathematics",
+      "Engineering & Technology"
+    ]
+  },
+  {
+    "name": "Bachelor of Town and Regional Planning",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "27",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Town and Regional Planning",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Town and Regional Planning",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Town and Regional Planning",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Urban / Town / Regional Planner",
+      "Environmental Manager / Analyst",
+      "Policy Analyst / Researcher",
+      "GIS Specialist / Geomatics Engineer"
+    ],
+    "courseInterests": [
+      "Urban Planning",
+      "Environment & Sustainability",
+      "Social Sciences",
+      "Politics & Governance"
+    ]
+  },
+  {
+    "name": "Bachelor of Information Science",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Computer Science & Information Technology",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "Bachelor of Information Science",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Bachelor of Information Science",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "IT Manager / Support Specialist",
+      "Data Scientist / Analyst",
+      "Database Administrator",
+      "Software Developer / Engineer"
+    ],
+    "courseInterests": [
+      "Computer Programming",
+      "Data & Analytics",
+      "Communication",
+      "Digital Media"
+    ]
+  },
+  {
+    "name": "Bachelor of Information Science specialising in Publishing",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Computer Science & Information Technology",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Information Science specialising in Publishing",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Information Science specialising in Publishing",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Journalist / Editor / Content Creator",
+      "Copywriter / Technical Writer",
+      "Marketing Manager / Strategist",
+      "Media Planner / Liaison"
+    ],
+    "courseInterests": [
+      "Creative Writing",
+      "Languages & Linguistics",
+      "Media",
+      "Digital Media",
+      "Communication"
+    ]
+  },
+  {
+    "name": "Bachelor of Information Science specialising in Multimedia",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Computer Science & Information Technology",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "Bachelor of Information Science specialising in Multimedia",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Bachelor of Information Science specialising in Multimedia",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Information Science specialising in Multimedia",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Web Developer / Designer",
+      "Motion Graphics / Multimedia Artist",
+      "Software Developer / Engineer",
+      "Graphic / Visual Designer"
+    ],
+    "courseInterests": [
+      "Computer Programming",
+      "Digital Media",
+      "Film & Media",
+      "Graphic Design",
+      "Arts & Crafts"
+    ]
+  },
+  {
+    "name": "Bachelor of Information Technology in Information Systems",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Computer Science & Information Technology",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Information Technology in Information Systems",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Information Technology in Information Systems",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Information Technology in Information Systems",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "IT Manager / Support Specialist",
+      "Data Scientist / Analyst",
+      "Software Developer / Engineer",
+      "Database Administrator"
+    ],
+    "courseInterests": [
+      "Computer Programming",
+      "Data & Analytics",
+      "Business & Entrepreneurship",
+      "Engineering & Technology"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Computer Science",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Computer Science & Information Technology",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Computer Science",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Computer Science",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Computer Science",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Software Developer / Engineer",
+      "Computer Scientist / Programmer",
+      "Database Administrator",
+      "AI / Machine Learning Engineer"
+    ],
+    "courseInterests": [
+      "Computer Programming",
+      "Mathematics",
+      "Artificial Intelligence",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Information Technology in Information and Knowledge Systems",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Computer Science & Information Technology",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Information Technology in Information and Knowledge Systems",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Information Technology in Information and Knowledge Systems",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Information Technology in Information and Knowledge Systems",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Data Scientist / Analyst",
+      "Software Developer / Engineer",
+      "IT Manager / Support Specialist",
+      "GIS Specialist / Geomatics Engineer"
+    ],
+    "courseInterests": [
+      "Computer Programming",
+      "Data & Analytics",
+      "Research & Science",
+      "Artificial Intelligence"
+    ]
+  },
+  {
+    "name": "Bachelor of Dental Surgery",
+    "description": "",
+    "yearOfStudy": "5",
+    "minimumAPS": "35",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Dental Surgery",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Dental Surgery",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "Bachelor of Dental Surgery",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Dental Surgery",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Dentist / Oral Health Specialist",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Biology & Life Sciences",
+      "Research & Science",
+      "Health & Wellness"
+    ]
+  },
+  {
+    "name": "Bachelor of Oral Hygiene",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "25",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Oral Hygiene",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Oral Hygiene",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Oral Hygiene",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Oral Hygiene",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Dentist / Oral Health Specialist",
+      "Allied Health Practitioner (Chiropractor, Podiatrist, Homeopath, etc.)"
+    ],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Health & Wellness",
+      "Biology & Life Sciences"
+    ]
+  },
+  {
+    "name": "Bachelor of Dietetics",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Dietetics",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Dietetics",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Dietetics",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Dietetics",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Nutritionist / Dietitian",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Biology & Life Sciences",
+      "Health & Wellness",
+      "Culinary Arts"
+    ]
+  },
+  {
+    "name": "Bachelor of Nursing Science",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Nursing Science",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Nursing Science",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Nursing Science",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Nursing Science",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Nurse / Midwife",
+      "Allied Health Practitioner (Chiropractor, Podiatrist, Homeopath, etc.)"
+    ],
+    "courseInterests": [
+      "Nursing & Caregiving",
+      "Medicine & Healthcare",
+      "Biology & Life Sciences",
+      "Community Service"
+    ]
+  },
+  {
+    "name": "Bachelor of Occupational Therapy",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Occupational Therapy",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Occupational Therapy",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Occupational Therapy",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Occupational Therapy",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Occupational Therapist",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Health & Wellness",
+      "Psychology & Mental Health",
+      "Community Service"
+    ]
+  },
+  {
+    "name": "Bachelor of Physiotherapy",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Physiotherapy",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Physiotherapy",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Physiotherapy",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Physiotherapy",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Physiotherapist / Biokineticist",
+      "Sports Scientist / Coach / Manager",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Health & Wellness",
+      "Sports & Recreation",
+      "Biology & Life Sciences"
+    ]
+  },
+  {
+    "name": "Bachelor of Radiography in Diagnostics",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Radiography in Diagnostics",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Radiography in Diagnostics",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Radiography in Diagnostics",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Radiography in Diagnostics",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Radiographer / Medical Imaging Specialist",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Physics",
+      "Technology",
+      "Health & Wellness"
+    ]
+  },
+  {
+    "name": "Bachelor of Clinical Medical Practice",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Clinical Medical Practice",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Clinical Medical Practice",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Clinical Medical Practice",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Clinical Medical Practice",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Clinical Medical Practice",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Allied Health Practitioner (Chiropractor, Podiatrist, Homeopath, etc.)",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Biology & Life Sciences",
+      "Community Service",
+      "Health & Wellness"
+    ]
+  },
+  {
+    "name": "Bachelor of Medicine and Surgery",
+    "description": "",
+    "yearOfStudy": "6",
+    "minimumAPS": "35",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Medicine and Surgery",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Medicine and Surgery",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "Bachelor of Medicine and Surgery",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Medicine and Surgery",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Medical Doctor / Specialist",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Biology & Life Sciences",
+      "Chemistry",
+      "Research & Science",
+      "Health & Wellness"
+    ]
+  },
+  {
+    "name": "Bachelor of Sports Science",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Sports Science",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Sports Science",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Sports Science",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Sports Science",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Sports Science",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Sports Scientist / Coach / Manager",
+      "Physiotherapist / Biokineticist",
+      "Trainer / Coach / Tutor"
+    ],
+    "courseInterests": [
+      "Sports & Recreation",
+      "Health & Wellness",
+      "Biology & Life Sciences",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "Bachelor of Arts in Speech-Language Pathology",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "32",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts in Speech-Language Pathology",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts in Speech-Language Pathology",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Arts in Speech-Language Pathology",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Counsellor / Therapist",
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Languages & Linguistics",
+      "Psychology & Mental Health",
+      "Education & Teaching"
+    ]
+  },
+  {
+    "name": "Bachelor of Arts in Audiology",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "32",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts in Audiology",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts in Audiology",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Arts in Audiology",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Allied Health Practitioner (Chiropractor, Podiatrist, Homeopath, etc.)",
+      "Counsellor / Therapist",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Languages & Linguistics",
+      "Psychology & Mental Health",
+      "Biology & Life Sciences"
+    ]
+  },
+  {
+    "name": "Bachelor of Arts in Information Design",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts in Information Design",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Arts in Information Design",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Graphic / Visual Designer",
+      "Motion Graphics / Multimedia Artist",
+      "UX / UI Designer",
+      "Media Planner / Liaison"
+    ],
+    "courseInterests": [
+      "Graphic Design",
+      "Visual Arts",
+      "Digital Media",
+      "Creative Writing",
+      "Arts & Crafts"
+    ]
+  },
+  {
+    "name": "Bachelor of Arts",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Arts",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Psychologist (Clinical / Educational / Industrial)",
+      "Social Worker / Development Practitioner",
+      "Journalist / Editor / Content Creator",
+      "Policy Analyst / Researcher"
+    ],
+    "courseInterests": [
+      "Social Sciences",
+      "Psychology & Mental Health",
+      "Philosophy & Ethics",
+      "History & Heritage",
+      "Languages & Linguistics"
+    ]
+  },
+  {
+    "name": "Bachelor of Social Work",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Social Work",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Social Work",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Social Worker / Development Practitioner",
+      "Welfare / Rehabilitation Officer",
+      "Counsellor / Therapist"
+    ],
+    "courseInterests": [
+      "Community Service",
+      "Social Sciences",
+      "Psychology & Mental Health",
+      "Human Rights & Law"
+    ]
+  },
+  {
+    "name": "Bachelor of Arts specialising in Law",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "34",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts specialising in Law",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Arts specialising in Law",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Lawyer / Attorney / Advocate",
+      "Legal Advisor / Compliance Officer",
+      "Magistrate / Public Prosecutor"
+    ],
+    "courseInterests": [
+      "Human Rights & Law",
+      "Social Sciences",
+      "Politics & Governance"
+    ]
+  },
+  {
+    "name": "Bachelor of Arts specialising in Languages",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts specialising in Languages",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Arts specialising in Languages",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Translator / Interpreter / Linguist",
+      "Copywriter / Technical Writer",
+      "Journalist / Editor / Content Creator",
+      "Teacher (Primary / Secondary / Subject-Specific)"
+    ],
+    "courseInterests": [
+      "Languages & Linguistics",
+      "Creative Writing",
+      "Communication",
+      "Education & Teaching",
+      "Media"
+    ]
+  },
+  {
+    "name": "Bachelor of Social Science specialising in Industrial Sociology and Labour Studies",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Social Science specialising in Industrial Sociology and Labour Studies",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Social Science specialising in Industrial Sociology and Labour Studies",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Labour Relations Officer",
+      "Policy Analyst / Researcher",
+      "Government / Public Administrator",
+      "HR Manager / Consultant"
+    ],
+    "courseInterests": [
+      "Social Sciences",
+      "Politics & Governance",
+      "Human Rights & Law",
+      "Community Service"
+    ]
+  },
+  {
+    "name": "Bachelor of Social Science in Heritage and Cultural Sciences",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Social Science in Heritage and Cultural Sciences",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Social Science in Heritage and Cultural Sciences",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Hospitality / Hotel Manager",
+      "Tourism Manager / Consultant",
+      "Journalist / Editor / Content Creator",
+      "Government / Public Administrator"
+    ],
+    "courseInterests": [
+      "History & Heritage",
+      "Hospitality & Tourism",
+      "Social Sciences",
+      "Arts & Crafts"
+    ]
+  },
+  {
+    "name": "Bachelor of Music (4 years)",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Music (4 years)",
+        "subject": "Music"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Music (4 years)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Music (4 years)",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Music",
+      "Trainer / Coach / Tutor",
+      "Education Specialist / School Principal"
+    ],
+    "courseInterests": [
+      "Music",
+      "Arts & Crafts",
+      "Education & Teaching",
+      "Creative Writing"
+    ]
+  },
+  {
+    "name": "Bachelor of Music (5 years)",
+    "description": "",
+    "yearOfStudy": "5",
+    "minimumAPS": "26",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Music (5 years)",
+        "subject": "Music"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Music (5 years)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Music (5 years)",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": ["Music", "Trainer / Coach / Tutor"],
+    "courseInterests": ["Music", "Arts & Crafts", "Education & Teaching"]
+  },
+  {
+    "name": "Bachelor of Drama (3 years)",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Drama (3 years)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Drama (3 years)",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Journalist / Editor / Content Creator",
+      "Motion Graphics / Multimedia Artist",
+      "Set / Exhibition Designer",
+      "Media Planner / Liaison"
+    ],
+    "courseInterests": [
+      "Drama & Theatre",
+      "Film & Media",
+      "Creative Writing",
+      "Arts & Crafts",
+      "Communication"
+    ]
+  },
+  {
+    "name": "Bachelor of Drama (4 years)",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "26",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Drama (4 years)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Drama (4 years)",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Journalist / Editor / Content Creator",
+      "Motion Graphics / Multimedia Artist",
+      "Set / Exhibition Designer"
+    ],
+    "courseInterests": [
+      "Drama & Theatre",
+      "Film & Media",
+      "Creative Writing",
+      "Arts & Crafts"
+    ]
+  },
+  {
+    "name": "Bachelor of Arts specialising in Philosophy, Politics and Economics",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "32",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts specialising in Philosophy, Politics and Economics",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts specialising in Philosophy, Politics and Economics",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Arts specialising in Philosophy, Politics and Economics",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Policy Analyst / Researcher",
+      "Foreign Service Officer",
+      "Journalist / Editor / Content Creator",
+      "Government / Public Administrator"
+    ],
+    "courseInterests": [
+      "Philosophy & Ethics",
+      "Politics & Governance",
+      "Economics & Finance",
+      "Social Sciences"
+    ]
+  },
+  {
+    "name": "Bachelor of Political Science specialising in International Studies",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Political Science specialising in International Studies",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Political Science specialising in International Studies",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Foreign Service Officer",
+      "Policy Analyst / Researcher",
+      "Government / Public Administrator",
+      "Legal Advisor / Compliance Officer"
+    ],
+    "courseInterests": [
+      "Politics & Governance",
+      "Social Sciences",
+      "History & Heritage",
+      "Philosophy & Ethics"
+    ]
+  },
+  {
+    "name": "Bachelor of Political Science specialising in Political Studies",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Political Science specialising in Political Studies",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Political Science specialising in Political Studies",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Policy Analyst / Researcher",
+      "Government / Public Administrator",
+      "Foreign Service Officer",
+      "Journalist / Editor / Content Creator"
+    ],
+    "courseInterests": [
+      "Politics & Governance",
+      "Social Sciences",
+      "Philosophy & Ethics",
+      "Leadership & Management"
+    ]
+  },
+  {
+    "name": "Bachelor of Arts in Fine Arts (4 years)",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts in Fine Arts (4 years)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Arts in Fine Arts (4 years)",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Graphic / Visual Designer",
+      "Motion Graphics / Multimedia Artist",
+      "Journalist / Editor / Content Creator"
+    ],
+    "courseInterests": [
+      "Visual Arts",
+      "Arts & Crafts",
+      "Photography",
+      "Creative Writing",
+      "Graphic Design"
+    ]
+  },
+  {
+    "name": "Bachelor of Arts in Fine Arts (5 years)",
+    "description": "",
+    "yearOfStudy": "5",
+    "minimumAPS": "26",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts in Fine Arts (5 years)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Arts in Fine Arts (5 years)",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Graphic / Visual Designer",
+      "Motion Graphics / Multimedia Artist",
+      "Arts & Crafts"
+    ],
+    "courseInterests": [
+      "Visual Arts",
+      "Arts & Crafts",
+      "Graphic Design",
+      "Photography"
+    ]
+  },
+  {
+    "name": "Bachelor of Arts specialising in Visual Studies",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts specialising in Visual Studies",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Arts specialising in Visual Studies",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Graphic / Visual Designer",
+      "Journalist / Editor / Content Creator",
+      "Social Media Strategist"
+    ],
+    "courseInterests": [
+      "Visual Arts",
+      "Arts & Crafts",
+      "Photography",
+      "Film & Media",
+      "Media"
+    ]
+  },
+  {
+    "name": "Bachelor of Laws",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "35",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Law",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "Bachelor of Laws",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "Bachelor of Laws",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Lawyer / Attorney / Advocate",
+      "Magistrate / Public Prosecutor",
+      "Legal Advisor / Compliance Officer",
+      "Government / Public Administrator"
+    ],
+    "courseInterests": [
+      "Human Rights & Law",
+      "Politics & Governance",
+      "Social Sciences",
+      "Communication"
+    ]
+  },
+  {
+    "name": "Bachelor of Theology",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Theology & Religion",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Theology",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Theology",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Counsellor / Therapist",
+      "Government / Public Administrator",
+      "Social Worker / Development Practitioner"
+    ],
+    "courseInterests": [
+      "Religion & Theology",
+      "Philosophy & Ethics",
+      "Community Service",
+      "Leadership & Management"
+    ]
+  },
+  {
+    "name": "Bachelor of Divinity",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Theology & Religion",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Divinity",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Divinity",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Counsellor / Therapist",
+      "Government / Public Administrator",
+      "Social Worker / Development Practitioner"
+    ],
+    "courseInterests": [
+      "Religion & Theology",
+      "Philosophy & Ethics",
+      "Community Service",
+      "Leadership & Management"
+    ]
+  },
+  {
+    "name": "Diploma in Theology",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "24",
+    "programType": "Undergraduate",
+    "NQFLevel": "6",
+    "qualificationType": "Diploma",
+    "varsity": "up",
+    "faculty": "Faculty of Theology & Religion",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "Diploma in Theology",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Diploma in Theology",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Counsellor / Therapist",
+      "Social Worker / Development Practitioner"
+    ],
+    "courseInterests": [
+      "Religion & Theology",
+      "Philosophy & Ethics",
+      "Community Service"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Agriculture in Agricultural Economics in Agribusiness Management",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "32",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Agriculture in Agricultural Economics in Agribusiness Management",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Agriculture in Agricultural Economics in Agribusiness Management",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Agriculture in Agricultural Economics in Agribusiness Management",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Agriculture in Agricultural Economics in Agribusiness Management",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Financial Analyst / Manager",
+      "Operations Manager",
+      "Policy Analyst / Researcher",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Economics & Finance",
+      "Environment & Sustainability",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Agriculture in Animal Science",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "32",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Agriculture in Animal Science",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Agriculture in Animal Science",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Agriculture in Animal Science",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Agriculture in Animal Science",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Biologist / Biochemist / Biotechnologist",
+      "Researcher / Research Mathematician",
+      "Environmental Manager / Analyst"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Nature & Outdoors",
+      "Research & Science",
+      "Environment & Sustainability"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Agriculture in Applied Plant and Soil Sciences",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "32",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Agriculture in Applied Plant and Soil Sciences",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Agriculture in Applied Plant and Soil Sciences",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Agriculture in Applied Plant and Soil Sciences",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Agriculture in Applied Plant and Soil Sciences",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Environmental Manager / Analyst",
+      "Researcher / Research Mathematician",
+      "Nature Conservationist / Ecologist",
+      "Teacher (Primary / Secondary / Subject-Specific)"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Environment & Sustainability",
+      "Nature & Outdoors",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Agriculture in Plant Pathology",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "32",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Agriculture in Plant Pathology",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Agriculture in Plant Pathology",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Agriculture in Plant Pathology",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Agriculture in Plant Pathology",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Environmental Manager / Analyst",
+      "Researcher / Research Mathematician",
+      "Laboratory Scientist"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Research & Science",
+      "Environment & Sustainability",
+      "Chemistry"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Food Management (Culinary Science)",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "32",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Food Management (Culinary Science)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Food Management (Culinary Science)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Food Management (Culinary Science)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Food Management (Culinary Science)",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Food Scientist / Technologist",
+      "Nutritionist / Dietitian",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Culinary Arts",
+      "Biology & Life Sciences",
+      "Chemistry",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Food Management (Nutritional Science)",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "32",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Food Management (Nutritional Science)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Food Management (Nutritional Science)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Food Management (Nutritional Science)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Food Management (Nutritional Science)",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Nutritionist / Dietitian",
+      "Food Scientist / Technologist",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Health & Wellness",
+      "Chemistry",
+      "Research & Science",
+      "Culinary Arts"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Food Science",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "32",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Food Science",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Food Science",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Food Science",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Food Science",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Food Scientist / Technologist",
+      "Laboratory Scientist",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Chemistry",
+      "Research & Science",
+      "Manufacturing & Production"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Biochemistry",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "32",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Biochemistry",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Biochemistry",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Biochemistry",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Biochemistry",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Biologist / Biochemist / Biotechnologist",
+      "Laboratory Scientist",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Chemistry",
+      "Research & Science",
+      "Medicine & Healthcare"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Biotechnology",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "32",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Biotechnology",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Biotechnology",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Biotechnology",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Biotechnology",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Biologist / Biochemist / Biotechnologist",
+      "Researcher / Research Mathematician",
+      "Laboratory Scientist"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Chemistry",
+      "Research & Science",
+      "Artificial Intelligence"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Ecology",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "32",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Ecology",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Ecology",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Ecology",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Ecology",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Nature Conservationist / Ecologist",
+      "Environmental Manager / Analyst",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Nature & Outdoors",
+      "Environment & Sustainability",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Entomology",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "32",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Entomology",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Entomology",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Entomology",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Entomology",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Nature Conservationist / Ecologist",
+      "Researcher / Research Mathematician",
+      "Laboratory Scientist"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Nature & Outdoors",
+      "Research & Science",
+      "Environment & Sustainability"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Genetics",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "32",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Genetics",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Genetics",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Genetics",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Genetics",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Geneticist / Microbiologist",
+      "Researcher / Research Mathematician",
+      "Laboratory Scientist"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Research & Science",
+      "Medicine & Healthcare",
+      "Chemistry"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Human Genetics",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "32",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Human Genetics",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Human Genetics",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Human Genetics",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Human Genetics",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Geneticist / Microbiologist",
+      "Researcher / Research Mathematician",
+      "Laboratory Scientist",
+      "Medical Doctor / Specialist"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Research & Science",
+      "Medicine & Healthcare"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Human Physiology",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "32",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Human Physiology",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Human Physiology",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Human Physiology",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Human Physiology",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Researcher / Research Mathematician",
+      "Laboratory Scientist",
+      "Sports Scientist / Coach / Manager",
+      "Physiotherapist / Biokineticist"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Research & Science",
+      "Health & Wellness",
+      "Sports & Recreation"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Human Physiology, Genetics and Psychology",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "32",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Human Physiology, Genetics and Psychology",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Human Physiology, Genetics and Psychology",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Human Physiology, Genetics and Psychology",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Human Physiology, Genetics and Psychology",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Researcher / Research Mathematician",
+      "Psychologist (Clinical / Educational / Industrial)",
+      "Laboratory Scientist"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Psychology & Mental Health",
+      "Research & Science",
+      "Health & Wellness"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Medical Sciences",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "32",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Medical Sciences",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Medical Sciences",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Medical Sciences",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Medical Sciences",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Researcher / Research Mathematician",
+      "Laboratory Scientist",
+      "Medical Doctor / Specialist"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Research & Science",
+      "Medicine & Healthcare",
+      "Chemistry"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Microbiology",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "32",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Microbiology",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Microbiology",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Microbiology",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Microbiology",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Geneticist / Microbiologist",
+      "Researcher / Research Mathematician",
+      "Laboratory Scientist"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Chemistry",
+      "Research & Science",
+      "Environment & Sustainability"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Plant Science",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "32",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Plant Science",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Plant Science",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Plant Science",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Plant Science",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Nature Conservationist / Ecologist",
+      "Researcher / Research Mathematician",
+      "Laboratory Scientist"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Nature & Outdoors",
+      "Environment & Sustainability",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Zoology",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "32",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Zoology",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Zoology",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Zoology",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Zoology",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Nature Conservationist / Ecologist",
+      "Environmental Manager / Analyst",
+      "Researcher / Research Mathematician",
+      "Laboratory Scientist"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Nature & Outdoors",
+      "Environment & Sustainability",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "Bachelor of Consumer Science specialising in Clothing Retail Management",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Consumer Science specialising in Clothing Retail Management",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Consumer Science specialising in Clothing Retail Management",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Consumer Science specialising in Clothing Retail Management",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Retail Manager",
+      "Fashion Designer / Stylist",
+      "Textile / Clothing Technologist",
+      "Marketing Manager / Strategist",
+      "Entrepreneur / Startup Founder"
+    ],
+    "courseInterests": [
+      "Fashion & Textiles",
+      "Business & Entrepreneurship",
+      "Visual Arts",
+      "Manufacturing & Production"
+    ]
+  },
+  {
+    "name": "Bachelor of Consumer Science specialising in Food Management",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Consumer Science specialising in Food Management",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Consumer Science specialising in Food Management",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Consumer Science specialising in Food Management",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Food Scientist / Technologist",
+      "Retail Manager",
+      "Marketing Manager / Strategist",
+      "Entrepreneur / Startup Founder"
+    ],
+    "courseInterests": [
+      "Culinary Arts",
+      "Business & Entrepreneurship",
+      "Food Sciences",
+      "Health & Wellness"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Actuarial and Financial Mathematics",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "36",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Actuarial and Financial Mathematics",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Actuarial and Financial Mathematics",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "80",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Actuarial and Financial Mathematics",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Actuary / Actuarial Analyst",
+      "Financial Analyst / Manager",
+      "Risk Manager",
+      "Investment Advisor / Stockbroker"
+    ],
+    "courseInterests": [
+      "Mathematics",
+      "Economics & Finance",
+      "Data & Analytics",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Mathematics",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "34",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Mathematics",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Mathematics",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Mathematics",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Researcher / Research Mathematician",
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Data Scientist / Analyst",
+      "Financial Analyst / Manager"
+    ],
+    "courseInterests": [
+      "Mathematics",
+      "Research & Science",
+      "Data & Analytics",
+      "Physics"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Applied Mathematics",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "34",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Applied Mathematics",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Applied Mathematics",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Applied Mathematics",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Researcher / Research Mathematician",
+      "Data Scientist / Analyst",
+      "Financial Analyst / Manager"
+    ],
+    "courseInterests": [
+      "Mathematics",
+      "Research & Science",
+      "Physics",
+      "Engineering & Technology"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Mathematical Statistics",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "34",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Mathematical Statistics",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Mathematical Statistics",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Mathematical Statistics",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Data Scientist / Analyst",
+      "Researcher / Research Mathematician",
+      "Financial Analyst / Manager",
+      "AI / Machine Learning Engineer"
+    ],
+    "courseInterests": [
+      "Mathematics",
+      "Data & Analytics",
+      "Research & Science",
+      "Artificial Intelligence"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Chemistry",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "34",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Chemistry",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Chemistry",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Chemistry",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Chemistry",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Chemist / Analytical Chemist",
+      "Laboratory Scientist",
+      "Researcher / Research Mathematician",
+      "Materials Scientist"
+    ],
+    "courseInterests": [
+      "Chemistry",
+      "Research & Science",
+      "Biology & Life Sciences",
+      "Manufacturing & Production"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Environmental and Engineering Geology",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "34",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Environmental and Engineering Geology",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Environmental and Engineering Geology",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Environmental and Engineering Geology",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Environmental and Engineering Geology",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Geologist / Geographer",
+      "Environmental Manager / Analyst",
+      "Civil / Structural Engineer"
+    ],
+    "courseInterests": [
+      "Environment & Sustainability",
+      "Nature & Outdoors",
+      "Research & Science",
+      "Engineering & Technology"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Geography",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "34",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Geography",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Geography",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Geography",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Geography",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Geologist / Geographer",
+      "Environmental Manager / Analyst",
+      "GIS Specialist / Geomatics Engineer",
+      "Urban / Town / Regional Planner"
+    ],
+    "courseInterests": [
+      "Environment & Sustainability",
+      "Nature & Outdoors",
+      "Urban Planning",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Geoinformatics",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "34",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Geoinformatics",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Geoinformatics",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Geoinformatics",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Geoinformatics",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "GIS Specialist / Geomatics Engineer",
+      "Mine Surveyor / Survey Technologist",
+      "Environmental Manager / Analyst",
+      "Urban / Town / Regional Planner"
+    ],
+    "courseInterests": [
+      "Research & Science",
+      "Data & Analytics",
+      "Environment & Sustainability",
+      "Engineering & Technology"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Geology",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "34",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Geology",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Geology",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Geology",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Geology",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Geologist / Geographer",
+      "Mining / Geotechnical Engineer",
+      "Researcher / Research Mathematician",
+      "Environmental Manager / Analyst"
+    ],
+    "courseInterests": [
+      "Nature & Outdoors",
+      "Research & Science",
+      "Environment & Sustainability",
+      "Engineering & Technology"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Meteorology",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "34",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Meteorology",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Meteorology",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Meteorology",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Meteorology",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Physicist / Astronomer",
+      "Researcher / Research Mathematician",
+      "Environmental Manager / Analyst"
+    ],
+    "courseInterests": [
+      "Physics",
+      "Research & Science",
+      "Environment & Sustainability",
+      "Astronomy"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Physics",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "34",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Physics",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Physics",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Physics",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Physics",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Physicist / Astronomer",
+      "Researcher / Research Mathematician",
+      "Energy Engineer"
+    ],
+    "courseInterests": [
+      "Physics",
+      "Research & Science",
+      "Mathematics",
+      "Astronomy",
+      "Engineering & Technology"
+    ]
+  },
+  {
+    "name": "Bachelor of Veterinary Science",
+    "description": "",
+    "yearOfStudy": "6",
+    "minimumAPS": "35",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Veterinary Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Veterinary Science",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Veterinary Science",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Veterinary Science",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Veterinary Science",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Biologist / Biochemist / Biotechnologist",
+      "Researcher / Research Mathematician",
+      "Laboratory Scientist"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Nature & Outdoors",
+      "Medicine & Healthcare",
+      "Research & Science",
+      "Environment & Sustainability"
+    ]
+  },
+  {
+    "name": "Bachelor of Veterinary Nursing",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "up",
+    "faculty": "Faculty of Veterinary Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Veterinary Nursing",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Veterinary Nursing",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Veterinary Nursing",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Veterinary Nursing",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Veterinary Nursing",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Biologist / Biochemist / Biotechnologist",
+      "Laboratory Scientist",
+      "Nature Conservationist / Ecologist"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Nature & Outdoors",
+      "Nursing & Caregiving",
+      "Health & Wellness"
+    ]
+  }
+]

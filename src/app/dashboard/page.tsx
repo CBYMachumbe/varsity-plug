@@ -28,7 +28,7 @@ export default function DashboardPage() {
     },
   );
 
-  console.log("qualifiedCourses", qualifiedCourses);
+  console.log("grades", learnerGrades);
 
   return (
     <div className="container mx-auto px-2 py-10">
@@ -59,10 +59,10 @@ export default function DashboardPage() {
             <ul className="space-y-2">
               {learnerGrades?.map((grade) => (
                 <li
-                  key={grade.subjectId}
-                  className="flex items-center justify-between"
+                  key={grade?.subjectId}
+                  className="jutify-between flex items-center"
                 >
-                  <span>{grade.subject.label}</span>
+                  <span>{grade.subject?.label}</span>
                   <Badge
                     className={
                       Number(grade.mark ?? 0) >= 80 ? "bg-primary/20" : ""

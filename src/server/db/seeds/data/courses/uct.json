@@ -1,0 +1,1560 @@
+[
+  {
+    "name": "Bachelor of Business Science (Actuarial Science & Quantitative Finance)",
+    "description": "Guaranteed admission FPS 500+; Maths 80%; English HL 50% / FAL 80%; NBT Upper Intermediate AL & QL",
+    "yearOfStudy": "4",
+    "minimumAPS": "500",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uct",
+    "faculty": "Faculty of Commerce",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "80",
+        "isRequired": true,
+        "courseName": "Bachelor of Business Science (Actuarial Science & Quantitative Finance)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Business Science (Actuarial Science & Quantitative Finance)",
+        "subject": "English HL",
+        "notes": "Home Language"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Business Science (Actuarial Science & Quantitative Finance)",
+        "subject": "English FAL",
+        "notes": "First Additional Language"
+      }
+    ],
+    "courseCareers": [
+      "Actuary / Actuarial Analyst",
+      "Risk Manager",
+      "Financial Analyst / Manager",
+      "Investment Advisor / Stockbroker",
+      "Data Scientist / Analyst"
+    ],
+    "courseInterests": [
+      "Mathematics",
+      "Economics & Finance",
+      "Data & Analytics",
+      "Research & Science",
+      "Business & Entrepreneurship"
+    ]
+  },
+  {
+    "name": "Bachelor of Business Science (Computer Science)",
+    "description": "Guaranteed admission FPS 435+; Maths 70%; English HL 50% / FAL 60%; NBT Upper Intermediate AL & QL",
+    "yearOfStudy": "4",
+    "minimumAPS": "435",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uct",
+    "faculty": "Faculty of Commerce",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "Bachelor of Business Science (Computer Science)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Business Science (Computer Science)",
+        "subject": "English HL",
+        "notes": "Home Language"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Business Science (Computer Science)",
+        "subject": "English FAL",
+        "notes": "First Additional Language"
+      }
+    ],
+    "courseCareers": [
+      "Software Developer / Engineer",
+      "Data Scientist / Analyst",
+      "AI / Machine Learning Engineer",
+      "IT Manager / Support Specialist",
+      "Computer Scientist / Programmer"
+    ],
+    "courseInterests": [
+      "Computer Programming",
+      "Data & Analytics",
+      "Artificial Intelligence",
+      "Engineering & Technology",
+      "Business & Entrepreneurship"
+    ]
+  },
+  {
+    "name": "Bachelor of Business Science (All Other Specialisations)",
+    "description": "Specialisations: Economics, Finance, Information Systems, Marketing, Organisational Psychology, Statistics & Data Science. Guaranteed admission FPS 435+; Maths 60%; English HL 50% / FAL 60%",
+    "yearOfStudy": "4",
+    "minimumAPS": "435",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uct",
+    "faculty": "Faculty of Commerce",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Business Science (All Other Specialisations)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Business Science (All Other Specialisations)",
+        "subject": "English HL",
+        "notes": "Home Language"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Business Science (All Other Specialisations)",
+        "subject": "English FAL",
+        "notes": "First Additional Language"
+      }
+    ],
+    "courseCareers": [
+      "Business Manager / Executive",
+      "Financial Analyst / Manager",
+      "Marketing Manager / Strategist",
+      "HR Manager / Consultant",
+      "Data Scientist / Analyst"
+    ],
+    "courseInterests": [
+      "Business & Entrepreneurship",
+      "Economics & Finance",
+      "Leadership & Management",
+      "Data & Analytics",
+      "Psychology & Mental Health"
+    ]
+  },
+  {
+    "name": "Bachelor of Commerce (Actuarial Science & Quantitative Finance)",
+    "description": "Guaranteed admission FPS 500+; Maths 80%; English HL 60% / FAL 80%; NBT Upper Intermediate AL & QL",
+    "yearOfStudy": "3",
+    "minimumAPS": "500",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uct",
+    "faculty": "Faculty of Commerce",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "80",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce (Actuarial Science & Quantitative Finance)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce (Actuarial Science & Quantitative Finance)",
+        "subject": "English HL",
+        "notes": "Home Language"
+      },
+      {
+        "minimumRequiredMark": "80",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce (Actuarial Science & Quantitative Finance)",
+        "subject": "English FAL",
+        "notes": "First Additional Language"
+      }
+    ],
+    "courseCareers": [
+      "Actuary / Actuarial Analyst",
+      "Risk Manager",
+      "Financial Analyst / Manager",
+      "Investment Advisor / Stockbroker",
+      "Data Scientist / Analyst"
+    ],
+    "courseInterests": [
+      "Mathematics",
+      "Economics & Finance",
+      "Data & Analytics",
+      "Research & Science",
+      "Business & Entrepreneurship"
+    ]
+  },
+  {
+    "name": "Bachelor of Commerce (Information Systems & Computer Science)",
+    "description": "Guaranteed admission FPS 435+; Maths 70%; English HL 50% / FAL 60%; NBT Upper Intermediate AL & QL",
+    "yearOfStudy": "3",
+    "minimumAPS": "435",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uct",
+    "faculty": "Faculty of Commerce",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce (Information Systems & Computer Science)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce (Information Systems & Computer Science)",
+        "subject": "English HL",
+        "notes": "Home Language"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce (Information Systems & Computer Science)",
+        "subject": "English FAL",
+        "notes": "First Additional Language"
+      }
+    ],
+    "courseCareers": [
+      "Software Developer / Engineer",
+      "IT Manager / Support Specialist",
+      "Data Scientist / Analyst",
+      "Computer Scientist / Programmer",
+      "Business Manager / Executive"
+    ],
+    "courseInterests": [
+      "Computer Programming",
+      "Data & Analytics",
+      "Engineering & Technology",
+      "Business & Entrepreneurship",
+      "Artificial Intelligence"
+    ]
+  },
+  {
+    "name": "Bachelor of Commerce (All Other Specialisations)",
+    "description": "Specialisations: Financial Accounting, Economics, Finance, Management Studies, Marketing, Organisational Psychology, Statistics & Data Science. Guaranteed admission FPS 435+; Maths 60%; English HL 50% / FAL 60%",
+    "yearOfStudy": "3",
+    "minimumAPS": "435",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uct",
+    "faculty": "Faculty of Commerce",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce (All Other Specialisations)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce (All Other Specialisations)",
+        "subject": "English HL",
+        "notes": "Home Language"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce (All Other Specialisations)",
+        "subject": "English FAL",
+        "notes": "First Additional Language"
+      }
+    ],
+    "courseCareers": [
+      "Accountant / Chartered Accountant",
+      "Financial Analyst / Manager",
+      "Marketing Manager / Strategist",
+      "Business Manager / Executive",
+      "HR Manager / Consultant"
+    ],
+    "courseInterests": [
+      "Business & Entrepreneurship",
+      "Economics & Finance",
+      "Leadership & Management",
+      "Data & Analytics",
+      "Communication"
+    ]
+  },
+  {
+    "name": "BSc (Engineering) in Civil Engineering",
+    "description": "Guaranteed admission FPS 500+; Maths 75%; Physical Sciences 70%",
+    "yearOfStudy": "4",
+    "minimumAPS": "500",
+    "programType": "Undergraduate",
+    "NQFLevel": "8",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uct",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "75",
+        "isRequired": true,
+        "courseName": "BSc (Engineering) in Civil Engineering",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "BSc (Engineering) in Civil Engineering",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc (Engineering) in Civil Engineering",
+        "subject": "English HL",
+        "notes": "Home Language"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BSc (Engineering) in Civil Engineering",
+        "subject": "English FAL",
+        "notes": "First Additional Language"
+      }
+    ],
+    "courseCareers": [
+      "Civil / Structural Engineer",
+      "Transport / Roads Engineer",
+      "Environmental Engineer",
+      "Urban / Town / Regional Planner",
+      "Project Manager"
+    ],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Mathematics",
+      "Construction & Building",
+      "Environment & Sustainability",
+      "Urban Planning"
+    ]
+  },
+  {
+    "name": "BSc (Engineering) in Electrical / Electrical & Computer / Mechatronics Engineering",
+    "description": "Guaranteed admission FPS 500+; Maths 80%; Physical Sciences 75%",
+    "yearOfStudy": "4",
+    "minimumAPS": "500",
+    "programType": "Undergraduate",
+    "NQFLevel": "8",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uct",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "80",
+        "isRequired": true,
+        "courseName": "BSc (Engineering) in Electrical / Electrical & Computer / Mechatronics Engineering",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "75",
+        "isRequired": true,
+        "courseName": "BSc (Engineering) in Electrical / Electrical & Computer / Mechatronics Engineering",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc (Engineering) in Electrical / Electrical & Computer / Mechatronics Engineering",
+        "subject": "English HL",
+        "notes": "Home Language"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BSc (Engineering) in Electrical / Electrical & Computer / Mechatronics Engineering",
+        "subject": "English FAL",
+        "notes": "First Additional Language"
+      }
+    ],
+    "courseCareers": [
+      "Electrical / Electronics Engineer",
+      "Robotics / Control Systems Engineer",
+      "Telecommunications Engineer",
+      "Software / Systems Engineer",
+      "Energy Engineer"
+    ],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Electronics",
+      "Mathematics",
+      "Computer Programming",
+      "Physics"
+    ]
+  },
+  {
+    "name": "BSc (Engineering) in Chemical Engineering",
+    "description": "Guaranteed admission FPS 500+; Maths 80%; Physical Sciences 70%",
+    "yearOfStudy": "4",
+    "minimumAPS": "500",
+    "programType": "Undergraduate",
+    "NQFLevel": "8",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uct",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "80",
+        "isRequired": true,
+        "courseName": "BSc (Engineering) in Chemical Engineering",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "BSc (Engineering) in Chemical Engineering",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc (Engineering) in Chemical Engineering",
+        "subject": "English HL",
+        "notes": "Home Language"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BSc (Engineering) in Chemical Engineering",
+        "subject": "English FAL",
+        "notes": "First Additional Language"
+      }
+    ],
+    "courseCareers": [
+      "Chemical Engineer",
+      "Environmental Engineer",
+      "Industrial / Manufacturing Engineer",
+      "Energy Engineer",
+      "Materials Scientist"
+    ],
+    "courseInterests": [
+      "Chemistry",
+      "Engineering & Technology",
+      "Mathematics",
+      "Environment & Sustainability",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "BSc (Engineering) in Mechanical / Mechanical & Mechatronic Engineering",
+    "description": "Guaranteed admission FPS 500+; Maths 80%; Physical Sciences 75%",
+    "yearOfStudy": "4",
+    "minimumAPS": "500",
+    "programType": "Undergraduate",
+    "NQFLevel": "8",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uct",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "80",
+        "isRequired": true,
+        "courseName": "BSc (Engineering) in Mechanical / Mechanical & Mechatronic Engineering",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "75",
+        "isRequired": true,
+        "courseName": "BSc (Engineering) in Mechanical / Mechanical & Mechatronic Engineering",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc (Engineering) in Mechanical / Mechanical & Mechatronic Engineering",
+        "subject": "English HL",
+        "notes": "Home Language"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BSc (Engineering) in Mechanical / Mechanical & Mechatronic Engineering",
+        "subject": "English FAL",
+        "notes": "First Additional Language"
+      }
+    ],
+    "courseCareers": [
+      "Mechanical Engineer",
+      "Robotics / Control Systems Engineer",
+      "Industrial / Manufacturing Engineer",
+      "Energy Engineer",
+      "Mining / Geotechnical Engineer"
+    ],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Mathematics",
+      "Physics",
+      "Manufacturing & Production",
+      "Electronics"
+    ]
+  },
+  {
+    "name": "BSc in Construction Studies",
+    "description": "Guaranteed admission FPS 450+; Maths 65%; Physical Sciences 60%",
+    "yearOfStudy": "3",
+    "minimumAPS": "450",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uct",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "65",
+        "isRequired": true,
+        "courseName": "BSc in Construction Studies",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc in Construction Studies",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc in Construction Studies",
+        "subject": "English HL",
+        "notes": "Home Language"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BSc in Construction Studies",
+        "subject": "English FAL",
+        "notes": "First Additional Language"
+      }
+    ],
+    "courseCareers": [
+      "Quantity Surveyor / Cost Estimator",
+      "Construction & Building",
+      "Project Manager",
+      "Civil / Structural Engineer",
+      "Facilities Manager"
+    ],
+    "courseInterests": [
+      "Construction & Building",
+      "Mathematics",
+      "Engineering & Technology",
+      "Business & Entrepreneurship",
+      "Leadership & Management"
+    ]
+  },
+  {
+    "name": "BSc in Property Studies",
+    "description": "Guaranteed admission FPS 450+; Maths 65%",
+    "yearOfStudy": "3",
+    "minimumAPS": "450",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uct",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "65",
+        "isRequired": true,
+        "courseName": "BSc in Property Studies",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc in Property Studies",
+        "subject": "English HL",
+        "notes": "Home Language"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BSc in Property Studies",
+        "subject": "English FAL",
+        "notes": "First Additional Language"
+      }
+    ],
+    "courseCareers": [
+      "Urban / Town / Regional Planner",
+      "Facilities Manager",
+      "Financial Analyst / Manager",
+      "Business Manager / Executive",
+      "Project Manager"
+    ],
+    "courseInterests": [
+      "Economics & Finance",
+      "Mathematics",
+      "Business & Entrepreneurship",
+      "Urban Planning",
+      "Leadership & Management"
+    ]
+  },
+  {
+    "name": "Bachelor of Architectural Studies",
+    "description": "Guaranteed admission FPS 450+; Maths 50%; English 50%; Architecture Portfolio Score 75%+",
+    "yearOfStudy": "3",
+    "minimumAPS": "450",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uct",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Architectural Studies",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Architectural Studies",
+        "subject": "English HL",
+        "notes": "Home Language"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Architectural Studies",
+        "subject": "English FAL",
+        "notes": "First Additional Language"
+      }
+    ],
+    "courseCareers": [
+      "Architect / Landscape Architect",
+      "Urban / Town / Regional Planner",
+      "Interior / Spatial Designer",
+      "Set / Exhibition Designer",
+      "Environmental Manager / Analyst"
+    ],
+    "courseInterests": [
+      "Arts & Crafts",
+      "Construction & Building",
+      "Visual Arts",
+      "Urban Planning",
+      "Environment & Sustainability"
+    ]
+  },
+  {
+    "name": "BSc in Geomatics",
+    "description": "Guaranteed admission FPS 450+; Maths 75%; Physical Sciences 70%",
+    "yearOfStudy": "4",
+    "minimumAPS": "450",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uct",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "75",
+        "isRequired": true,
+        "courseName": "BSc in Geomatics",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "BSc in Geomatics",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc in Geomatics",
+        "subject": "English HL",
+        "notes": "Home Language"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BSc in Geomatics",
+        "subject": "English FAL",
+        "notes": "First Additional Language"
+      }
+    ],
+    "courseCareers": [
+      "GIS Specialist / Geomatics Engineer",
+      "Mine Surveyor / Survey Technologist",
+      "Environmental Manager / Analyst",
+      "Urban / Town / Regional Planner",
+      "Civil / Structural Engineer"
+    ],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Mathematics",
+      "Environment & Sustainability",
+      "Urban Planning",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "Bachelor of Medicine and Bachelor of Surgery (MBChB)",
+    "description": "Guaranteed FPS 810+; Maths 70%; Physical Sciences 70%; English HL/FAL 65%; NBT Proficient AL, QL & Maths; Sub-min APS 450",
+    "yearOfStudy": "6",
+    "minimumAPS": "450",
+    "programType": "Undergraduate",
+    "NQFLevel": "8",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uct",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "Bachelor of Medicine and Bachelor of Surgery (MBChB)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "Bachelor of Medicine and Bachelor of Surgery (MBChB)",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "65",
+        "isRequired": true,
+        "courseName": "Bachelor of Medicine and Bachelor of Surgery (MBChB)",
+        "subject": "English HL",
+        "notes": "Home Language"
+      },
+      {
+        "minimumRequiredMark": "65",
+        "isRequired": true,
+        "courseName": "Bachelor of Medicine and Bachelor of Surgery (MBChB)",
+        "subject": "English FAL",
+        "notes": "First Additional Language"
+      }
+    ],
+    "courseCareers": [
+      "Medical Doctor / Specialist",
+      "Researcher / Research Mathematician",
+      "Public Health",
+      "Allied Health Practitioner (Chiropractor, Podiatrist, Homeopath, etc.)",
+      "Government / Public Administrator"
+    ],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Biology & Life Sciences",
+      "Chemistry",
+      "Research & Science",
+      "Public Health"
+    ]
+  },
+  {
+    "name": "BSc in Physiotherapy",
+    "description": "Guaranteed FPS 730+; Maths 60%; Physical Sciences/Life Sciences 65%; English 65%; NBT Intermediate AL, QL & Maths; Sub-min APS 360",
+    "yearOfStudy": "4",
+    "minimumAPS": "360",
+    "programType": "Undergraduate",
+    "NQFLevel": "8",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uct",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc in Physiotherapy",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "65",
+        "isRequired": false,
+        "courseName": "BSc in Physiotherapy",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "65",
+        "isRequired": false,
+        "courseName": "BSc in Physiotherapy",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "65",
+        "isRequired": true,
+        "courseName": "BSc in Physiotherapy",
+        "subject": "English HL",
+        "notes": "Home Language"
+      },
+      {
+        "minimumRequiredMark": "65",
+        "isRequired": true,
+        "courseName": "BSc in Physiotherapy",
+        "subject": "English FAL",
+        "notes": "First Additional Language"
+      }
+    ],
+    "courseCareers": [
+      "Physiotherapist / Biokineticist",
+      "Sports Scientist / Coach / Manager",
+      "Allied Health Practitioner (Chiropractor, Podiatrist, Homeopath, etc.)",
+      "Researcher / Research Mathematician",
+      "Health & Wellness"
+    ],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Health & Wellness",
+      "Sports & Recreation",
+      "Biology & Life Sciences",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "BSc in Occupational Therapy",
+    "description": "Guaranteed FPS 730+; Maths 60% (or ML 70%); Physical Sciences/Life Sciences 65%; English 65%; Sub-min APS 340",
+    "yearOfStudy": "4",
+    "minimumAPS": "340",
+    "programType": "Undergraduate",
+    "NQFLevel": "8",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uct",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BSc in Occupational Therapy",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "BSc in Occupational Therapy",
+        "subject": "Mathematical Literacy"
+      },
+      {
+        "minimumRequiredMark": "65",
+        "isRequired": false,
+        "courseName": "BSc in Occupational Therapy",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "65",
+        "isRequired": false,
+        "courseName": "BSc in Occupational Therapy",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "65",
+        "isRequired": true,
+        "courseName": "BSc in Occupational Therapy",
+        "subject": "English HL",
+        "notes": "Home Language"
+      },
+      {
+        "minimumRequiredMark": "65",
+        "isRequired": true,
+        "courseName": "BSc in Occupational Therapy",
+        "subject": "English FAL",
+        "notes": "First Additional Language"
+      }
+    ],
+    "courseCareers": [
+      "Occupational Therapist",
+      "Social Worker / Development Practitioner",
+      "Counsellor / Therapist",
+      "Welfare / Rehabilitation Officer",
+      "Allied Health Practitioner (Chiropractor, Podiatrist, Homeopath, etc.)"
+    ],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Health & Wellness",
+      "Psychology & Mental Health",
+      "Community Service",
+      "Biology & Life Sciences"
+    ]
+  },
+  {
+    "name": "BSc in Audiology",
+    "description": "Guaranteed FPS 720+; Maths 60% (or ML 70%); Physical Sciences/Life Sciences 65%; English 65%; Sub-min APS 340",
+    "yearOfStudy": "4",
+    "minimumAPS": "340",
+    "programType": "Undergraduate",
+    "NQFLevel": "8",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uct",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BSc in Audiology",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "BSc in Audiology",
+        "subject": "Mathematical Literacy"
+      },
+      {
+        "minimumRequiredMark": "65",
+        "isRequired": false,
+        "courseName": "BSc in Audiology",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "65",
+        "isRequired": false,
+        "courseName": "BSc in Audiology",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "65",
+        "isRequired": true,
+        "courseName": "BSc in Audiology",
+        "subject": "English HL",
+        "notes": "Home Language"
+      },
+      {
+        "minimumRequiredMark": "65",
+        "isRequired": true,
+        "courseName": "BSc in Audiology",
+        "subject": "English FAL",
+        "notes": "First Additional Language"
+      }
+    ],
+    "courseCareers": [
+      "Allied Health Practitioner (Chiropractor, Podiatrist, Homeopath, etc.)",
+      "Researcher / Research Mathematician",
+      "Social Worker / Development Practitioner",
+      "Health & Wellness",
+      "Nurse / Midwife"
+    ],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Health & Wellness",
+      "Biology & Life Sciences",
+      "Community Service",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "BSc in Speech-Language Pathology",
+    "description": "Guaranteed FPS 715+; Maths 60% (or ML 70%); Physical Sciences/Life Sciences 65%; English 65%; Sub-min APS 340",
+    "yearOfStudy": "4",
+    "minimumAPS": "340",
+    "programType": "Undergraduate",
+    "NQFLevel": "8",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uct",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BSc in Speech-Language Pathology",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "BSc in Speech-Language Pathology",
+        "subject": "Mathematical Literacy"
+      },
+      {
+        "minimumRequiredMark": "65",
+        "isRequired": false,
+        "courseName": "BSc in Speech-Language Pathology",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "65",
+        "isRequired": false,
+        "courseName": "BSc in Speech-Language Pathology",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "65",
+        "isRequired": true,
+        "courseName": "BSc in Speech-Language Pathology",
+        "subject": "English HL",
+        "notes": "Home Language"
+      },
+      {
+        "minimumRequiredMark": "65",
+        "isRequired": true,
+        "courseName": "BSc in Speech-Language Pathology",
+        "subject": "English FAL",
+        "notes": "First Additional Language"
+      }
+    ],
+    "courseCareers": [
+      "Allied Health Practitioner (Chiropractor, Podiatrist, Homeopath, etc.)",
+      "Counsellor / Therapist",
+      "Social Worker / Development Practitioner",
+      "Researcher / Research Mathematician",
+      "Teacher (Primary / Secondary / Subject-Specific)"
+    ],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Communication",
+      "Languages & Linguistics",
+      "Health & Wellness",
+      "Community Service"
+    ]
+  },
+  {
+    "name": "Higher Certificate in Disability Practice",
+    "description": "NBT Upper Intermediate to Proficient for AL & QL; NSC or approved HEQSF Level 4 qualification required",
+    "yearOfStudy": "1",
+    "minimumAPS": "",
+    "programType": "Undergraduate",
+    "NQFLevel": "5",
+    "qualificationType": "Higher Certificate",
+    "varsity": "uct",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Higher Certificate in Disability Practice",
+        "subject": "English HL",
+        "notes": "Home Language"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Higher Certificate in Disability Practice",
+        "subject": "English FAL",
+        "notes": "First Additional Language"
+      }
+    ],
+    "courseCareers": [
+      "Social Worker / Development Practitioner",
+      "Welfare / Rehabilitation Officer",
+      "Community Service",
+      "Counsellor / Therapist",
+      "Nurse / Midwife"
+    ],
+    "courseInterests": [
+      "Community Service",
+      "Health & Wellness",
+      "Medicine & Healthcare",
+      "Psychology & Mental Health",
+      "Nursing & Caregiving"
+    ]
+  },
+  {
+    "name": "Bachelor of Arts",
+    "description": "Guaranteed FPS 450+; NBT AL Proficient; English HL 50% / FAL 60%; Majors include: Languages, History, Linguistics, Film & Media, Art History, Philosophy, Psychology, Politics, African Studies, Sociology, etc.",
+    "yearOfStudy": "3",
+    "minimumAPS": "380",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uct",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts",
+        "subject": "English HL",
+        "notes": "Home Language"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts",
+        "subject": "English FAL",
+        "notes": "First Additional Language"
+      }
+    ],
+    "courseCareers": [
+      "Journalist / Editor / Content Creator",
+      "Public Relations Officer / Spokesperson",
+      "Psychologist (Clinical / Educational / Industrial)",
+      "Social Worker / Development Practitioner",
+      "Policy Analyst / Researcher"
+    ],
+    "courseInterests": [
+      "Communication",
+      "Languages & Linguistics",
+      "History & Heritage",
+      "Social Sciences",
+      "Creative Writing"
+    ]
+  },
+  {
+    "name": "Bachelor of Social Science",
+    "description": "Guaranteed FPS 450+; NBT AL Proficient; English HL 50% / FAL 60%; Majors include: African Studies, Anthropology, Economics, Gender Studies, Psychology, Sociology, Social Development, etc.",
+    "yearOfStudy": "3",
+    "minimumAPS": "380",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uct",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Social Science",
+        "subject": "English HL",
+        "notes": "Home Language"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Social Science",
+        "subject": "English FAL",
+        "notes": "First Additional Language"
+      }
+    ],
+    "courseCareers": [
+      "Social Worker / Development Practitioner",
+      "Policy Analyst / Researcher",
+      "Psychologist (Clinical / Educational / Industrial)",
+      "Government / Public Administrator",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Social Sciences",
+      "Psychology & Mental Health",
+      "Community Service",
+      "History & Heritage",
+      "Politics & Governance"
+    ]
+  },
+  {
+    "name": "Bachelor of Social Science in Philosophy, Politics and Economics",
+    "description": "Guaranteed FPS 450+; NBT AL Proficient; NBT QL Upper Intermediate; Maths 60%; English HL 50% / FAL 60%",
+    "yearOfStudy": "3",
+    "minimumAPS": "450",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uct",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Social Science in Philosophy, Politics and Economics",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Social Science in Philosophy, Politics and Economics",
+        "subject": "English HL",
+        "notes": "Home Language"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Social Science in Philosophy, Politics and Economics",
+        "subject": "English FAL",
+        "notes": "First Additional Language"
+      }
+    ],
+    "courseCareers": [
+      "Policy Analyst / Researcher",
+      "Government / Public Administrator",
+      "Lawyer / Attorney / Advocate",
+      "Financial Analyst / Manager",
+      "Business Manager / Executive"
+    ],
+    "courseInterests": [
+      "Politics & Governance",
+      "Philosophy & Ethics",
+      "Economics & Finance",
+      "Social Sciences",
+      "Leadership & Management"
+    ]
+  },
+  {
+    "name": "Bachelor of Social Work",
+    "description": "Guaranteed FPS 450+; NBT AL Proficient; English HL 50% / FAL 60%; Applicants may be required to attend admissions interview",
+    "yearOfStudy": "4",
+    "minimumAPS": "380",
+    "programType": "Undergraduate",
+    "NQFLevel": "8",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uct",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Social Work",
+        "subject": "English HL",
+        "notes": "Home Language"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Social Work",
+        "subject": "English FAL",
+        "notes": "First Additional Language"
+      }
+    ],
+    "courseCareers": [
+      "Social Worker / Development Practitioner",
+      "Welfare / Rehabilitation Officer",
+      "Counsellor / Therapist",
+      "Community Service",
+      "Government / Public Administrator"
+    ],
+    "courseInterests": [
+      "Community Service",
+      "Psychology & Mental Health",
+      "Social Sciences",
+      "Human Rights & Law",
+      "Health & Wellness"
+    ]
+  },
+  {
+    "name": "Bachelor of Arts in Fine Art",
+    "description": "FPS 380+; NBT AL Intermediate; English HL 50% / FAL 60%; Leading indicator: portfolio evaluation",
+    "yearOfStudy": "4",
+    "minimumAPS": "380",
+    "programType": "Undergraduate",
+    "NQFLevel": "8",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uct",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts in Fine Art",
+        "subject": "English HL",
+        "notes": "Home Language"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts in Fine Art",
+        "subject": "English FAL",
+        "notes": "First Additional Language"
+      }
+    ],
+    "courseCareers": [
+      "Graphic / Visual Designer",
+      "Set / Exhibition Designer",
+      "Motion Graphics / Multimedia Artist",
+      "UX / UI Designer",
+      "Journalist / Editor / Content Creator"
+    ],
+    "courseInterests": [
+      "Visual Arts",
+      "Arts & Crafts",
+      "Graphic Design",
+      "Creative Writing",
+      "Photography"
+    ]
+  },
+  {
+    "name": "Bachelor of Arts in Theatre & Performance",
+    "description": "FPS 380+; NBT AL Intermediate; English HL 50% / FAL 60%; Leading indicator: audition",
+    "yearOfStudy": "4",
+    "minimumAPS": "380",
+    "programType": "Undergraduate",
+    "NQFLevel": "8",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uct",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts in Theatre & Performance",
+        "subject": "English HL",
+        "notes": "Home Language"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts in Theatre & Performance",
+        "subject": "English FAL",
+        "notes": "First Additional Language"
+      }
+    ],
+    "courseCareers": [
+      "Set / Exhibition Designer",
+      "Journalist / Editor / Content Creator",
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Marketing Manager / Strategist",
+      "Media Planner / Liaison"
+    ],
+    "courseInterests": [
+      "Drama & Theatre",
+      "Visual Arts",
+      "Music",
+      "Creative Writing",
+      "Communication"
+    ]
+  },
+  {
+    "name": "Bachelor of Music",
+    "description": "FPS 380+; NBT AL Intermediate; NSC Music 60%; UNISA Music Theory Grade V; UNISA Practical Grade VII; Audition required",
+    "yearOfStudy": "4",
+    "minimumAPS": "380",
+    "programType": "Undergraduate",
+    "NQFLevel": "8",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uct",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Music",
+        "subject": "Music"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Music",
+        "subject": "English HL",
+        "notes": "Home Language"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Music",
+        "subject": "English FAL",
+        "notes": "First Additional Language"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Journalist / Editor / Content Creator",
+      "Media Planner / Liaison",
+      "Researcher / Research Mathematician",
+      "Set / Exhibition Designer"
+    ],
+    "courseInterests": [
+      "Music",
+      "Arts & Crafts",
+      "Drama & Theatre",
+      "Creative Writing",
+      "Education & Teaching"
+    ]
+  },
+  {
+    "name": "Diploma in Theatre & Performance",
+    "description": "NSC endorsed for diploma study; NBT AL Intermediate; English HL 50% / FAL 60%; Audition required",
+    "yearOfStudy": "3",
+    "minimumAPS": "",
+    "programType": "Undergraduate",
+    "NQFLevel": "6",
+    "qualificationType": "Diploma",
+    "varsity": "uct",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Diploma in Theatre & Performance",
+        "subject": "English HL",
+        "notes": "Home Language"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Diploma in Theatre & Performance",
+        "subject": "English FAL",
+        "notes": "First Additional Language"
+      }
+    ],
+    "courseCareers": [
+      "Set / Exhibition Designer",
+      "Drama & Theatre",
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Journalist / Editor / Content Creator",
+      "Media Planner / Liaison"
+    ],
+    "courseInterests": [
+      "Drama & Theatre",
+      "Music",
+      "Visual Arts",
+      "Communication",
+      "Arts & Crafts"
+    ]
+  },
+  {
+    "name": "Diploma in Music Performance",
+    "description": "NSC endorsed for diploma study; NBT AL Intermediate; English HL 50% / FAL 60%; Audition and music theory test required",
+    "yearOfStudy": "3",
+    "minimumAPS": "",
+    "programType": "Undergraduate",
+    "NQFLevel": "6",
+    "qualificationType": "Diploma",
+    "varsity": "uct",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Diploma in Music Performance",
+        "subject": "English HL",
+        "notes": "Home Language"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Diploma in Music Performance",
+        "subject": "English FAL",
+        "notes": "First Additional Language"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Journalist / Editor / Content Creator",
+      "Set / Exhibition Designer",
+      "Media Planner / Liaison",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Music",
+      "Arts & Crafts",
+      "Drama & Theatre",
+      "Education & Teaching",
+      "Creative Writing"
+    ]
+  },
+  {
+    "name": "Higher Certificate in Adult and Community Education and Training (ACET)",
+    "description": "NSC or Level 4 National Certificate (Vocational); at least 2 years practitioner experience preferred; NBT AL Upper Intermediate to Proficient",
+    "yearOfStudy": "1",
+    "minimumAPS": "",
+    "programType": "Undergraduate",
+    "NQFLevel": "5",
+    "qualificationType": "Higher Certificate",
+    "varsity": "uct",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Higher Certificate in Adult and Community Education and Training (ACET)",
+        "subject": "English HL",
+        "notes": "Home Language"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Higher Certificate in Adult and Community Education and Training (ACET)",
+        "subject": "English FAL",
+        "notes": "First Additional Language"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Community Service",
+      "Education Specialist / School Principal",
+      "Social Worker / Development Practitioner",
+      "Trainer / Coach / Tutor"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Community Service",
+      "Social Sciences",
+      "Communication",
+      "Leadership & Management"
+    ]
+  },
+  {
+    "name": "Bachelor of Laws (LLB) \u2013 Undergraduate (4-year)",
+    "description": "Guaranteed FPS 500+; NBT Proficient AL; NBT Intermediate QL; English HL 50% / FAL 60%; Maximum 10 international applicants",
+    "yearOfStudy": "4",
+    "minimumAPS": "470",
+    "programType": "Undergraduate",
+    "NQFLevel": "8",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uct",
+    "faculty": "Faculty of Law",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Laws (LLB) \u2013 Undergraduate (4-year)",
+        "subject": "English HL",
+        "notes": "Home Language"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Laws (LLB) \u2013 Undergraduate (4-year)",
+        "subject": "English FAL",
+        "notes": "First Additional Language"
+      }
+    ],
+    "courseCareers": [
+      "Lawyer / Attorney / Advocate",
+      "Magistrate / Public Prosecutor",
+      "Legal Advisor / Compliance Officer",
+      "Government / Public Administrator",
+      "Policy Analyst / Researcher"
+    ],
+    "courseInterests": [
+      "Human Rights & Law",
+      "Politics & Governance",
+      "Communication",
+      "Philosophy & Ethics",
+      "Leadership & Management"
+    ]
+  },
+  {
+    "name": "Bachelor of Science",
+    "description": "Guaranteed admission FPS 660+; Maths 70%; Physical Sciences 60%; NBT in Maths, AL & QL required (used for placement not admission). Majors: Applied Mathematics, Applied Statistics, Archaeology, Artificial Intelligence, Astrophysics, Biochemistry, Biology, Chemistry, Computer Science, Environmental & Geographical Science, Genetics, Geology, Human Anatomy & Physiology, Marine Biology, Mathematics, Mathematical Statistics, Ocean & Atmosphere Science, Physics, Quantitative Biology, Statistics & Data Science",
+    "yearOfStudy": "3",
+    "minimumAPS": "550",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uct",
+    "faculty": "Faculty of Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "Bachelor of Science",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science",
+        "subject": "English HL",
+        "notes": "Home Language"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Science",
+        "subject": "English FAL",
+        "notes": "First Additional Language"
+      }
+    ],
+    "courseCareers": [
+      "Biologist / Biochemist / Biotechnologist",
+      "Chemist / Analytical Chemist",
+      "Physicist / Astronomer",
+      "Environmental / Ecological Scientist",
+      "Data Scientist / Analyst"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Chemistry",
+      "Physics",
+      "Mathematics",
+      "Research & Science"
+    ]
+  }
+]

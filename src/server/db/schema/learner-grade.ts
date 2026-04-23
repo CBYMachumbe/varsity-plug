@@ -6,7 +6,7 @@ import grades from "./grade";
 import subject from "./subjects";
 
 const learnerGrades = createTable(
-  "learner-grade",
+  "learner_grade",
   {
     leanerId: varchar("learner_id", { length: 255 })
       .notNull()

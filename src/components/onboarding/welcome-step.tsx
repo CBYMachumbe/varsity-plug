@@ -2,6 +2,7 @@
 
 import { GraduationCap, Sparkles, MapPin, Briefcase } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { DialogTitle } from "../ui/dialog";
 
 interface WelcomeStepProps {
   onNext: () => void;
@@ -14,9 +15,9 @@ export function WelcomeStep({ onNext }: WelcomeStepProps) {
         <GraduationCap className="h-10 w-10 text-primary" />
       </div>
 
-      <h1 className="mb-3 text-balance text-3xl font-bold tracking-tight text-foreground md:text-4xl">
+      <DialogTitle className="mb-3 text-balance text-3xl font-bold tracking-tight text-foreground md:text-4xl">
         Find Your Perfect Course
-      </h1>
+      </DialogTitle>
       <p className="mb-10 max-w-md text-pretty text-base leading-relaxed text-muted-foreground md:text-lg">
         Answer a few quick questions and we will match you with university and
         college courses tailored just for you.

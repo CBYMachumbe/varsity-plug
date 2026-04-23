@@ -113,6 +113,20 @@
       "when": 1775552346255,
       "tag": "0015_mean_korg",
       "breakpoints": true
+    },
+    {
+      "idx": 16,
+      "version": "5",
+      "when": 1776945366057,
+      "tag": "0016_safe_jazinda",
+      "breakpoints": true
+    },
+    {
+      "idx": 17,
+      "version": "5",
+      "when": 1776949586720,
+      "tag": "0017_purple_firestar",
+      "breakpoints": true
     }
   ]
 }

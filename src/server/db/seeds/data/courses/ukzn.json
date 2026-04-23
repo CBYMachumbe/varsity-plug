@@ -1,0 +1,4844 @@
+[
+  {
+    "name": "Bachelor of Science in Engineering: Agricultural",
+    "description": "Mathematics and Physical Science minimum 65% (Level 5); at least two subjects from designated list",
+    "yearOfStudy": "4",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Engineering: Agricultural",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "65",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Engineering: Agricultural",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "65",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Engineering: Agricultural",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Engineering: Agricultural",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Civil / Structural Engineer",
+      "Environmental Engineer",
+      "Mechanical Engineer",
+      "Food Scientist / Technologist",
+      "Environmental Manager / Analyst"
+    ],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Environment & Sustainability",
+      "Biology & Life Sciences",
+      "Research & Science",
+      "Nature & Outdoors"
+    ],
+    "qualificationCode": "KN-P-BEA",
+    "campus": "Pietermaritzburg"
+  },
+  {
+    "name": "Bachelor of Science in Engineering: Chemical",
+    "description": "Mathematics and Physical Science minimum 65% (Level 5); at least two subjects from designated list",
+    "yearOfStudy": "4",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Engineering: Chemical",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "65",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Engineering: Chemical",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "65",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Engineering: Chemical",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Engineering: Chemical",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Chemical Engineer",
+      "Industrial / Manufacturing Engineer",
+      "Laboratory Scientist",
+      "Environmental Engineer",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Chemistry",
+      "Engineering & Technology",
+      "Research & Science",
+      "Manufacturing & Production",
+      "Environment & Sustainability"
+    ],
+    "qualificationCode": "KN-H-BEC",
+    "campus": "Howard College"
+  },
+  {
+    "name": "Bachelor of Science in Engineering: Civil (Howard College)",
+    "description": "Mathematics and Physical Science minimum 65% (Level 5); at least two subjects from designated list",
+    "yearOfStudy": "4",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Engineering: Civil (Howard College)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "65",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Engineering: Civil (Howard College)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "65",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Engineering: Civil (Howard College)",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Engineering: Civil (Howard College)",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Civil / Structural Engineer",
+      "Transport / Roads Engineer",
+      "Urban / Town / Regional Planner",
+      "Quantity Surveyor / Cost Estimator",
+      "Environmental Engineer"
+    ],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Construction & Building",
+      "Urban Planning",
+      "Mathematics",
+      "Environment & Sustainability"
+    ],
+    "qualificationCode": "KN-H-BEV",
+    "campus": "Howard College"
+  },
+  {
+    "name": "Bachelor of Science in Engineering: Civil (Pietermaritzburg)",
+    "description": "Mathematics and Physical Science minimum 65% (Level 5); at least two subjects from designated list",
+    "yearOfStudy": "4",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Engineering: Civil (Pietermaritzburg)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "65",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Engineering: Civil (Pietermaritzburg)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "65",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Engineering: Civil (Pietermaritzburg)",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Engineering: Civil (Pietermaritzburg)",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Civil / Structural Engineer",
+      "Transport / Roads Engineer",
+      "Urban / Town / Regional Planner",
+      "Quantity Surveyor / Cost Estimator",
+      "Environmental Engineer"
+    ],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Construction & Building",
+      "Urban Planning",
+      "Mathematics",
+      "Environment & Sustainability"
+    ],
+    "qualificationCode": "KN-P-BEV",
+    "campus": "Pietermaritzburg"
+  },
+  {
+    "name": "Bachelor of Science in Engineering: Computer (Howard College)",
+    "description": "APS range 48-33. Mathematics and Physical Science minimum 65% (Level 5); at least two subjects from designated list",
+    "yearOfStudy": "4",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Engineering: Computer (Howard College)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "65",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Engineering: Computer (Howard College)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "65",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Engineering: Computer (Howard College)",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Engineering: Computer (Howard College)",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Software Developer / Engineer",
+      "Computer Scientist / Programmer",
+      "Robotics / Control Systems Engineer",
+      "Telecommunications Engineer",
+      "AI / Machine Learning Engineer"
+    ],
+    "courseInterests": [
+      "Computer Programming",
+      "Engineering & Technology",
+      "Electronics",
+      "Artificial Intelligence",
+      "Data & Analytics"
+    ],
+    "qualificationCode": "KN-H-BEK",
+    "campus": "Howard College"
+  },
+  {
+    "name": "Bachelor of Science in Engineering: Computer (Pietermaritzburg)",
+    "description": "APS range 48-33. Mathematics and Physical Science minimum 65% (Level 5); at least two subjects from designated list",
+    "yearOfStudy": "4",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Engineering: Computer (Pietermaritzburg)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "65",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Engineering: Computer (Pietermaritzburg)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "65",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Engineering: Computer (Pietermaritzburg)",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Engineering: Computer (Pietermaritzburg)",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Software Developer / Engineer",
+      "Computer Scientist / Programmer",
+      "Robotics / Control Systems Engineer",
+      "Telecommunications Engineer",
+      "AI / Machine Learning Engineer"
+    ],
+    "courseInterests": [
+      "Computer Programming",
+      "Engineering & Technology",
+      "Electronics",
+      "Artificial Intelligence",
+      "Data & Analytics"
+    ],
+    "qualificationCode": "KN-P-BEK",
+    "campus": "Pietermaritzburg"
+  },
+  {
+    "name": "Bachelor of Science in Engineering: Electrical (Howard College)",
+    "description": "Mathematics and Physical Science minimum 65% (Level 5); at least two subjects from designated list",
+    "yearOfStudy": "4",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Engineering: Electrical (Howard College)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "65",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Engineering: Electrical (Howard College)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "65",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Engineering: Electrical (Howard College)",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Engineering: Electrical (Howard College)",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Electrical / Electronics Engineer",
+      "Energy Engineer",
+      "Telecommunications Engineer",
+      "Robotics / Control Systems Engineer",
+      "Industrial / Manufacturing Engineer"
+    ],
+    "courseInterests": [
+      "Electronics",
+      "Engineering & Technology",
+      "Physics",
+      "Mathematics",
+      "Manufacturing & Production"
+    ],
+    "qualificationCode": "KN-H-BEE",
+    "campus": "Howard College"
+  },
+  {
+    "name": "Bachelor of Science in Engineering: Electrical (Pietermaritzburg)",
+    "description": "Mathematics and Physical Science minimum 65% (Level 5); at least two subjects from designated list",
+    "yearOfStudy": "4",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Engineering: Electrical (Pietermaritzburg)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "65",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Engineering: Electrical (Pietermaritzburg)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "65",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Engineering: Electrical (Pietermaritzburg)",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Engineering: Electrical (Pietermaritzburg)",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Electrical / Electronics Engineer",
+      "Energy Engineer",
+      "Telecommunications Engineer",
+      "Robotics / Control Systems Engineer",
+      "Industrial / Manufacturing Engineer"
+    ],
+    "courseInterests": [
+      "Electronics",
+      "Engineering & Technology",
+      "Physics",
+      "Mathematics",
+      "Manufacturing & Production"
+    ],
+    "qualificationCode": "KN-P-BEE",
+    "campus": "Pietermaritzburg"
+  },
+  {
+    "name": "Bachelor of Science in Engineering: Electronic (Howard College)",
+    "description": "Mathematics and Physical Science minimum 65% (Level 5); at least two subjects from designated list",
+    "yearOfStudy": "4",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Engineering: Electronic (Howard College)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "65",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Engineering: Electronic (Howard College)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "65",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Engineering: Electronic (Howard College)",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Engineering: Electronic (Howard College)",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Electrical / Electronics Engineer",
+      "Telecommunications Engineer",
+      "Software / Systems Engineer",
+      "Robotics / Control Systems Engineer",
+      "AI / Machine Learning Engineer"
+    ],
+    "courseInterests": [
+      "Electronics",
+      "Engineering & Technology",
+      "Physics",
+      "Computer Programming",
+      "Digital Media"
+    ],
+    "qualificationCode": "KN-H-BEF",
+    "campus": "Howard College"
+  },
+  {
+    "name": "Bachelor of Science in Engineering: Electronic (Pietermaritzburg)",
+    "description": "Mathematics and Physical Science minimum 65% (Level 5); at least two subjects from designated list",
+    "yearOfStudy": "4",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Engineering: Electronic (Pietermaritzburg)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "65",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Engineering: Electronic (Pietermaritzburg)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "65",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Engineering: Electronic (Pietermaritzburg)",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Engineering: Electronic (Pietermaritzburg)",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Electrical / Electronics Engineer",
+      "Telecommunications Engineer",
+      "Software / Systems Engineer",
+      "Robotics / Control Systems Engineer",
+      "AI / Machine Learning Engineer"
+    ],
+    "courseInterests": [
+      "Electronics",
+      "Engineering & Technology",
+      "Physics",
+      "Computer Programming",
+      "Digital Media"
+    ],
+    "qualificationCode": "KN-P-BEF",
+    "campus": "Pietermaritzburg"
+  },
+  {
+    "name": "Bachelor of Science in Engineering: Mechanical (Howard College)",
+    "description": "Mathematics and Physical Science minimum 65% (Level 5); at least two subjects from designated list",
+    "yearOfStudy": "4",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Engineering: Mechanical (Howard College)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "65",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Engineering: Mechanical (Howard College)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "65",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Engineering: Mechanical (Howard College)",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Engineering: Mechanical (Howard College)",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Mechanical Engineer",
+      "Industrial / Manufacturing Engineer",
+      "Energy Engineer",
+      "Robotics / Control Systems Engineer",
+      "Mining / Geotechnical Engineer"
+    ],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Manufacturing & Production",
+      "Physics",
+      "Mathematics",
+      "Construction & Building"
+    ],
+    "qualificationCode": "KN-H-BEM",
+    "campus": "Howard College"
+  },
+  {
+    "name": "Bachelor of Science in Engineering: Mechanical (Pietermaritzburg)",
+    "description": "Mathematics and Physical Science minimum 65% (Level 5); at least two subjects from designated list",
+    "yearOfStudy": "4",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Engineering: Mechanical (Pietermaritzburg)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "65",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Engineering: Mechanical (Pietermaritzburg)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "65",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Engineering: Mechanical (Pietermaritzburg)",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Engineering: Mechanical (Pietermaritzburg)",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Mechanical Engineer",
+      "Industrial / Manufacturing Engineer",
+      "Energy Engineer",
+      "Robotics / Control Systems Engineer",
+      "Mining / Geotechnical Engineer"
+    ],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Manufacturing & Production",
+      "Physics",
+      "Mathematics",
+      "Construction & Building"
+    ],
+    "qualificationCode": "KN-P-BEM",
+    "campus": "Pietermaritzburg"
+  },
+  {
+    "name": "Bachelor of Science in Land Surveying",
+    "description": "Mathematics and Physical Science minimum 65% (Level 5); at least two subjects from designated list",
+    "yearOfStudy": "4",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Land Surveying",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "65",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Land Surveying",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "65",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Land Surveying",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Land Surveying",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "GIS Specialist / Geomatics Engineer",
+      "Mine Surveyor / Survey Technologist",
+      "Civil / Structural Engineer",
+      "Urban / Town / Regional Planner",
+      "Environmental Manager / Analyst"
+    ],
+    "courseInterests": [
+      "Mathematics",
+      "Engineering & Technology",
+      "Geography & Geomatics",
+      "Urban Planning",
+      "Research & Science"
+    ],
+    "qualificationCode": "KN-H-BSL",
+    "campus": "Howard College"
+  },
+  {
+    "name": "Bachelor of Science in Agriculture: Agricultural Economics",
+    "description": "English, LO, Mathematics and Agricultural Science OR Economics OR Life Sciences OR Physical Science Level 4",
+    "yearOfStudy": "4",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Agriculture, Land & Environmental Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Agriculture: Agricultural Economics",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Agriculture: Agricultural Economics",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Agriculture: Agricultural Economics",
+        "subject": "Agricultural Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Agriculture: Agricultural Economics",
+        "subject": "Economics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Agriculture: Agricultural Economics",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Agriculture: Agricultural Economics",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Agriculture: Agricultural Economics",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Financial Analyst / Manager",
+      "Policy Analyst / Researcher",
+      "Government / Public Administrator",
+      "Business Manager / Executive",
+      "Entrepreneur / Startup Founder"
+    ],
+    "courseInterests": [
+      "Economics & Finance",
+      "Biology & Life Sciences",
+      "Environment & Sustainability",
+      "Business & Entrepreneurship",
+      "Research & Science"
+    ],
+    "qualificationCode": "KN-P-SAE",
+    "campus": "Pietermaritzburg"
+  },
+  {
+    "name": "Bachelor of Agricultural Management",
+    "description": "English, LO, Mathematics and Agricultural Science OR Economics OR Life Sciences OR Physical Science Level 4",
+    "yearOfStudy": "3",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Agriculture, Land & Environmental Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Agricultural Management",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Agricultural Management",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Agricultural Management",
+        "subject": "Agricultural Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Agricultural Management",
+        "subject": "Economics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Agricultural Management",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Agricultural Management",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Agricultural Management",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Business Manager / Executive",
+      "Operations Manager",
+      "Project Manager",
+      "Entrepreneur / Startup Founder",
+      "Policy Analyst / Researcher"
+    ],
+    "courseInterests": [
+      "Business & Entrepreneurship",
+      "Economics & Finance",
+      "Biology & Life Sciences",
+      "Leadership & Management",
+      "Environment & Sustainability"
+    ],
+    "qualificationCode": "KN-P-BAQ",
+    "campus": "Pietermaritzburg"
+  },
+  {
+    "name": "Bachelor of Science in Agriculture: Agricultural Plant Sciences",
+    "description": "Mathematics, English, LO and Agricultural Science OR Life Sciences OR Physical Science Level 4",
+    "yearOfStudy": "4",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Agriculture, Land & Environmental Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Agriculture: Agricultural Plant Sciences",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Agriculture: Agricultural Plant Sciences",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Agriculture: Agricultural Plant Sciences",
+        "subject": "Agricultural Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Agriculture: Agricultural Plant Sciences",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Agriculture: Agricultural Plant Sciences",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Agriculture: Agricultural Plant Sciences",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Biologist / Biochemist / Biotechnologist",
+      "Environmental / Ecological Scientist",
+      "Food Scientist / Technologist",
+      "Laboratory Scientist",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Environment & Sustainability",
+      "Research & Science",
+      "Nature & Outdoors",
+      "Chemistry"
+    ],
+    "qualificationCode": "KN-P-SAP",
+    "campus": "Pietermaritzburg"
+  },
+  {
+    "name": "Bachelor of Science in Agriculture: Agribusiness",
+    "description": "Mathematics, English, LO and Agricultural Science OR Life Sciences OR Physical Science Level 4",
+    "yearOfStudy": "4",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Agriculture, Land & Environmental Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Agriculture: Agribusiness",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Agriculture: Agribusiness",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Agriculture: Agribusiness",
+        "subject": "Agricultural Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Agriculture: Agribusiness",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Agriculture: Agribusiness",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Agriculture: Agribusiness",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Business Manager / Executive",
+      "Entrepreneur / Startup Founder",
+      "Operations Manager",
+      "Financial Analyst / Manager",
+      "Project Manager"
+    ],
+    "courseInterests": [
+      "Business & Entrepreneurship",
+      "Economics & Finance",
+      "Biology & Life Sciences",
+      "Leadership & Management",
+      "Environment & Sustainability"
+    ],
+    "qualificationCode": "KN-P-BSB",
+    "campus": "Pietermaritzburg"
+  },
+  {
+    "name": "Bachelor of Science in Agriculture: Plant Pathology",
+    "description": "Mathematics, English, LO and Agricultural Science OR Life Sciences OR Physical Science Level 4",
+    "yearOfStudy": "4",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Agriculture, Land & Environmental Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Agriculture: Plant Pathology",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Agriculture: Plant Pathology",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Agriculture: Plant Pathology",
+        "subject": "Agricultural Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Agriculture: Plant Pathology",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Agriculture: Plant Pathology",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Agriculture: Plant Pathology",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Biologist / Biochemist / Biotechnologist",
+      "Environmental / Ecological Scientist",
+      "Laboratory Scientist",
+      "Researcher / Research Mathematician",
+      "Food Scientist / Technologist"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Research & Science",
+      "Chemistry",
+      "Environment & Sustainability",
+      "Nature & Outdoors"
+    ],
+    "qualificationCode": "KN-P-BSP",
+    "campus": "Pietermaritzburg"
+  },
+  {
+    "name": "Bachelor of Science in Agriculture: Soil Science",
+    "description": "Mathematics, English, LO and Agricultural Science OR Life Sciences OR Physical Science Level 4",
+    "yearOfStudy": "4",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Agriculture, Land & Environmental Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Agriculture: Soil Science",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Agriculture: Soil Science",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Agriculture: Soil Science",
+        "subject": "Agricultural Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Agriculture: Soil Science",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Agriculture: Soil Science",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Agriculture: Soil Science",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Environmental / Ecological Scientist",
+      "Environmental Manager / Analyst",
+      "Geologist / Geographer",
+      "Researcher / Research Mathematician",
+      "Nature Conservationist / Ecologist"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Environment & Sustainability",
+      "Research & Science",
+      "Chemistry",
+      "Nature & Outdoors"
+    ],
+    "qualificationCode": "KN-P-BS1",
+    "campus": "Pietermaritzburg"
+  },
+  {
+    "name": "Bachelor of Science in Agriculture: Animal and Poultry Science",
+    "description": "Mathematics, English, LO and Agricultural Science OR Life Sciences OR Physical Science Level 4",
+    "yearOfStudy": "4",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Agriculture, Land & Environmental Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Agriculture: Animal and Poultry Science",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Agriculture: Animal and Poultry Science",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Agriculture: Animal and Poultry Science",
+        "subject": "Agricultural Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Agriculture: Animal and Poultry Science",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science in Agriculture: Animal and Poultry Science",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Agriculture: Animal and Poultry Science",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Biologist / Biochemist / Biotechnologist",
+      "Food Scientist / Technologist",
+      "Laboratory Scientist",
+      "Researcher / Research Mathematician",
+      "Nature Conservationist / Ecologist"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Nature & Outdoors",
+      "Research & Science",
+      "Environment & Sustainability",
+      "Health & Wellness"
+    ],
+    "qualificationCode": "KN-P-SAA",
+    "campus": "Pietermaritzburg"
+  },
+  {
+    "name": "Bachelor of Science Stream: Life and Earth Sciences (Pietermaritzburg)",
+    "description": "APS range 48-30. Mathematics Level 5, English & LO Level 4, Agricultural Science OR Life Science OR Physical Science Level 4",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science Stream: Life and Earth Sciences (Pietermaritzburg)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science Stream: Life and Earth Sciences (Pietermaritzburg)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science Stream: Life and Earth Sciences (Pietermaritzburg)",
+        "subject": "Agricultural Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science Stream: Life and Earth Sciences (Pietermaritzburg)",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science Stream: Life and Earth Sciences (Pietermaritzburg)",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science Stream: Life and Earth Sciences (Pietermaritzburg)",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Biologist / Biochemist / Biotechnologist",
+      "Environmental / Ecological Scientist",
+      "Geologist / Geographer",
+      "Laboratory Scientist",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Environment & Sustainability",
+      "Research & Science",
+      "Nature & Outdoors",
+      "Chemistry"
+    ],
+    "qualificationCode": "KN-P-BS2",
+    "campus": "Pietermaritzburg"
+  },
+  {
+    "name": "Bachelor of Science Stream: Life and Earth Sciences (Westville)",
+    "description": "APS range 48-30. Mathematics Level 5, English & LO Level 4, Agricultural Science OR Life Science OR Physical Science Level 4",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science Stream: Life and Earth Sciences (Westville)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science Stream: Life and Earth Sciences (Westville)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science Stream: Life and Earth Sciences (Westville)",
+        "subject": "Agricultural Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science Stream: Life and Earth Sciences (Westville)",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science Stream: Life and Earth Sciences (Westville)",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science Stream: Life and Earth Sciences (Westville)",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Biologist / Biochemist / Biotechnologist",
+      "Environmental / Ecological Scientist",
+      "Geologist / Geographer",
+      "Laboratory Scientist",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Environment & Sustainability",
+      "Research & Science",
+      "Nature & Outdoors",
+      "Chemistry"
+    ],
+    "qualificationCode": "KN-W-BS2",
+    "campus": "Westville"
+  },
+  {
+    "name": "Bachelor of Science Stream: Mathematics (Pietermaritzburg)",
+    "description": "APS range 48-30. Mathematics Level 5, English & LO Level 4, Agricultural Science OR Life Science OR Physical Science Level 4",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science Stream: Mathematics (Pietermaritzburg)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science Stream: Mathematics (Pietermaritzburg)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science Stream: Mathematics (Pietermaritzburg)",
+        "subject": "Agricultural Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science Stream: Mathematics (Pietermaritzburg)",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science Stream: Mathematics (Pietermaritzburg)",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science Stream: Mathematics (Pietermaritzburg)",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Researcher / Research Mathematician",
+      "Data Scientist / Analyst",
+      "Actuary / Actuarial Analyst",
+      "Physicist / Astronomer",
+      "Computer Scientist / Programmer"
+    ],
+    "courseInterests": [
+      "Mathematics",
+      "Physics",
+      "Research & Science",
+      "Data & Analytics",
+      "Computer Programming"
+    ],
+    "qualificationCode": "KN-P-BS3",
+    "campus": "Pietermaritzburg"
+  },
+  {
+    "name": "Bachelor of Science Stream: Mathematics (Westville)",
+    "description": "APS range 48-30. Mathematics Level 5, English & LO Level 4, Agricultural Science OR Life Science OR Physical Science Level 4",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science Stream: Mathematics (Westville)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science Stream: Mathematics (Westville)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science Stream: Mathematics (Westville)",
+        "subject": "Agricultural Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science Stream: Mathematics (Westville)",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science Stream: Mathematics (Westville)",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science Stream: Mathematics (Westville)",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Researcher / Research Mathematician",
+      "Data Scientist / Analyst",
+      "Actuary / Actuarial Analyst",
+      "Physicist / Astronomer",
+      "Computer Scientist / Programmer"
+    ],
+    "courseInterests": [
+      "Mathematics",
+      "Physics",
+      "Research & Science",
+      "Data & Analytics",
+      "Computer Programming"
+    ],
+    "qualificationCode": "KN-W-BS3",
+    "campus": "Westville"
+  },
+  {
+    "name": "Bachelor of Science: Geographic Information Systems and Earth Observation",
+    "description": "APS range 48-30. Mathematics Level 5, English & LO Level 4, Agricultural Science OR Life Science OR Physical Science Level 4",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science: Geographic Information Systems and Earth Observation",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science: Geographic Information Systems and Earth Observation",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science: Geographic Information Systems and Earth Observation",
+        "subject": "Agricultural Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science: Geographic Information Systems and Earth Observation",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science: Geographic Information Systems and Earth Observation",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science: Geographic Information Systems and Earth Observation",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "GIS Specialist / Geomatics Engineer",
+      "Environmental Manager / Analyst",
+      "Geologist / Geographer",
+      "Urban / Town / Regional Planner",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Environment & Sustainability",
+      "Research & Science",
+      "Urban Planning",
+      "Nature & Outdoors",
+      "Data & Analytics"
+    ],
+    "qualificationCode": "KN-P-GEO",
+    "campus": "Pietermaritzburg"
+  },
+  {
+    "name": "Bachelor of Science: Applied Chemistry",
+    "description": "APS range 48-28. Mathematics, English, LO and Agricultural Science OR Life Science OR Physical Science Level 4",
+    "yearOfStudy": "3",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science: Applied Chemistry",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science: Applied Chemistry",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science: Applied Chemistry",
+        "subject": "Agricultural Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science: Applied Chemistry",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science: Applied Chemistry",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science: Applied Chemistry",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Chemist / Analytical Chemist",
+      "Laboratory Scientist",
+      "Chemical Engineer",
+      "Food Scientist / Technologist",
+      "Materials Scientist"
+    ],
+    "courseInterests": [
+      "Chemistry",
+      "Research & Science",
+      "Manufacturing & Production",
+      "Health & Wellness",
+      "Biology & Life Sciences"
+    ],
+    "qualificationCode": "KN-W-BSR",
+    "campus": "Westville"
+  },
+  {
+    "name": "Bachelor of Science: Chemistry and Chemical Technology",
+    "description": "English, LO, Mathematics and Agricultural Science OR Life Science OR Physical Science Level 4",
+    "yearOfStudy": "3",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science: Chemistry and Chemical Technology",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science: Chemistry and Chemical Technology",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science: Chemistry and Chemical Technology",
+        "subject": "Agricultural Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science: Chemistry and Chemical Technology",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science: Chemistry and Chemical Technology",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science: Chemistry and Chemical Technology",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Chemist / Analytical Chemist",
+      "Laboratory Scientist",
+      "Chemical Engineer",
+      "Materials Scientist",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Chemistry",
+      "Research & Science",
+      "Physics",
+      "Manufacturing & Production",
+      "Environment & Sustainability"
+    ],
+    "qualificationCode": "KN-P-SIK",
+    "campus": "Pietermaritzburg"
+  },
+  {
+    "name": "Bachelor of Science: Computer Science and Information Technology (Pietermaritzburg)",
+    "description": "APS range 48-30. Mathematics Level 5, English & LO Level 4, Agricultural Science OR Life Science OR Physical Science Level 4",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Computer Science & Information Technology",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science: Computer Science and Information Technology (Pietermaritzburg)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science: Computer Science and Information Technology (Pietermaritzburg)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science: Computer Science and Information Technology (Pietermaritzburg)",
+        "subject": "Agricultural Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science: Computer Science and Information Technology (Pietermaritzburg)",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science: Computer Science and Information Technology (Pietermaritzburg)",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science: Computer Science and Information Technology (Pietermaritzburg)",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Software Developer / Engineer",
+      "Computer Scientist / Programmer",
+      "Data Scientist / Analyst",
+      "IT Manager / Support Specialist",
+      "Cybersecurity Analyst"
+    ],
+    "courseInterests": [
+      "Computer Programming",
+      "Data & Analytics",
+      "Artificial Intelligence",
+      "Engineering & Technology",
+      "Mathematics"
+    ],
+    "qualificationCode": "KN-P-BSU",
+    "campus": "Pietermaritzburg"
+  },
+  {
+    "name": "Bachelor of Science: Computer Science and Information Technology (Westville)",
+    "description": "APS range 48-30. Mathematics Level 5, English & LO Level 4, Agricultural Science OR Life Science OR Physical Science Level 4",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Computer Science & Information Technology",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science: Computer Science and Information Technology (Westville)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science: Computer Science and Information Technology (Westville)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science: Computer Science and Information Technology (Westville)",
+        "subject": "Agricultural Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science: Computer Science and Information Technology (Westville)",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science: Computer Science and Information Technology (Westville)",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science: Computer Science and Information Technology (Westville)",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Software Developer / Engineer",
+      "Computer Scientist / Programmer",
+      "Data Scientist / Analyst",
+      "IT Manager / Support Specialist",
+      "Cybersecurity Analyst"
+    ],
+    "courseInterests": [
+      "Computer Programming",
+      "Data & Analytics",
+      "Artificial Intelligence",
+      "Engineering & Technology",
+      "Mathematics"
+    ],
+    "qualificationCode": "KN-W-BSU",
+    "campus": "Westville"
+  },
+  {
+    "name": "Bachelor of Science: Crop and Horticultural Science",
+    "description": "English, LO Level 4, Mathematics Level 4, Agricultural Science OR Life Science OR Physical Science Level 4",
+    "yearOfStudy": "3",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Agriculture, Land & Environmental Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science: Crop and Horticultural Science",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science: Crop and Horticultural Science",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science: Crop and Horticultural Science",
+        "subject": "Agricultural Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science: Crop and Horticultural Science",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science: Crop and Horticultural Science",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science: Crop and Horticultural Science",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Biologist / Biochemist / Biotechnologist",
+      "Food Scientist / Technologist",
+      "Environmental / Ecological Scientist",
+      "Researcher / Research Mathematician",
+      "Nature Conservationist / Ecologist"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Nature & Outdoors",
+      "Research & Science",
+      "Environment & Sustainability",
+      "Food & Nutrition"
+    ],
+    "qualificationCode": "KN-P-SIH",
+    "campus": "Pietermaritzburg"
+  },
+  {
+    "name": "Bachelor of Science: Environmental Science (Pietermaritzburg)",
+    "description": "English, LO Level 4, Mathematics Level 4, Agricultural Science OR Life Science OR Physical Science Level 4",
+    "yearOfStudy": "3",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science: Environmental Science (Pietermaritzburg)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science: Environmental Science (Pietermaritzburg)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science: Environmental Science (Pietermaritzburg)",
+        "subject": "Agricultural Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science: Environmental Science (Pietermaritzburg)",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science: Environmental Science (Pietermaritzburg)",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science: Environmental Science (Pietermaritzburg)",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Environmental / Ecological Scientist",
+      "Environmental Manager / Analyst",
+      "Nature Conservationist / Ecologist",
+      "Waste & Water Resource Manager",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Environment & Sustainability",
+      "Biology & Life Sciences",
+      "Research & Science",
+      "Nature & Outdoors",
+      "Geography & Geomatics"
+    ],
+    "qualificationCode": "KN-P-BSS",
+    "campus": "Pietermaritzburg"
+  },
+  {
+    "name": "Bachelor of Science: Environmental Science (Westville)",
+    "description": "English, LO Level 4, Mathematics Level 4, Agricultural Science OR Life Science OR Physical Science Level 4",
+    "yearOfStudy": "3",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science: Environmental Science (Westville)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science: Environmental Science (Westville)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science: Environmental Science (Westville)",
+        "subject": "Agricultural Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science: Environmental Science (Westville)",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science: Environmental Science (Westville)",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science: Environmental Science (Westville)",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Environmental / Ecological Scientist",
+      "Environmental Manager / Analyst",
+      "Nature Conservationist / Ecologist",
+      "Waste & Water Resource Manager",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Environment & Sustainability",
+      "Biology & Life Sciences",
+      "Research & Science",
+      "Nature & Outdoors",
+      "Geography & Geomatics"
+    ],
+    "qualificationCode": "KN-W-BSS",
+    "campus": "Westville"
+  },
+  {
+    "name": "Bachelor of Science: Environmental and Earth Science",
+    "description": "English, LO Level 4, Mathematics Level 4, Agricultural Science OR Life Science OR Physical Science Level 4",
+    "yearOfStudy": "3",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science: Environmental and Earth Science",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science: Environmental and Earth Science",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science: Environmental and Earth Science",
+        "subject": "Agricultural Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science: Environmental and Earth Science",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science: Environmental and Earth Science",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science: Environmental and Earth Science",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Geologist / Geographer",
+      "Environmental / Ecological Scientist",
+      "Environmental Manager / Analyst",
+      "GIS Specialist / Geomatics Engineer",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Environment & Sustainability",
+      "Research & Science",
+      "Nature & Outdoors",
+      "Physics",
+      "Geography & Geomatics"
+    ],
+    "qualificationCode": "KN-P-EES",
+    "campus": "Pietermaritzburg"
+  },
+  {
+    "name": "Bachelor of Science: Geological Science",
+    "description": "English, LO Level 4, Mathematics Level 4, Agricultural Science OR Life Science OR Physical Science Level 4",
+    "yearOfStudy": "3",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science: Geological Science",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science: Geological Science",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science: Geological Science",
+        "subject": "Agricultural Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science: Geological Science",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science: Geological Science",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science: Geological Science",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Geologist / Geographer",
+      "Mining / Geotechnical Engineer",
+      "Environmental / Ecological Scientist",
+      "GIS Specialist / Geomatics Engineer",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Research & Science",
+      "Nature & Outdoors",
+      "Environment & Sustainability",
+      "Physics",
+      "Geography & Geomatics"
+    ],
+    "qualificationCode": "KN-W-BSG",
+    "campus": "Westville"
+  },
+  {
+    "name": "Bachelor of Science: Marine Biology",
+    "description": "English, LO Level 4, Mathematics Level 4, Agricultural Science OR Life Science OR Physical Science Level 4",
+    "yearOfStudy": "3",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science: Marine Biology",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science: Marine Biology",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science: Marine Biology",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Science: Marine Biology",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science: Marine Biology",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Biologist / Biochemist / Biotechnologist",
+      "Environmental / Ecological Scientist",
+      "Nature Conservationist / Ecologist",
+      "Researcher / Research Mathematician",
+      "Laboratory Scientist"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Nature & Outdoors",
+      "Environment & Sustainability",
+      "Research & Science",
+      "Geography & Geomatics"
+    ],
+    "qualificationCode": "KN-W-BSM",
+    "campus": "Westville"
+  },
+  {
+    "name": "Bachelor of Science: Augmented Programme (Pietermaritzburg)",
+    "description": "Extended programme. APS range 48-26. English & LO Level 4, Mathematics & Agricultural Science OR Life Science OR Physical Science Level 3. Quintile 1-2 schools only.",
+    "yearOfStudy": "4",
+    "minimumAPS": "26",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science: Augmented Programme (Pietermaritzburg)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "Bachelor of Science: Augmented Programme (Pietermaritzburg)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Bachelor of Science: Augmented Programme (Pietermaritzburg)",
+        "subject": "Agricultural Sciences"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Bachelor of Science: Augmented Programme (Pietermaritzburg)",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Bachelor of Science: Augmented Programme (Pietermaritzburg)",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science: Augmented Programme (Pietermaritzburg)",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Biologist / Biochemist / Biotechnologist",
+      "Environmental / Ecological Scientist",
+      "Laboratory Scientist",
+      "Researcher / Research Mathematician",
+      "Nature Conservationist / Ecologist"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Environment & Sustainability",
+      "Research & Science",
+      "Nature & Outdoors",
+      "Chemistry"
+    ],
+    "qualificationCode": "KN-P-BS4",
+    "campus": "Pietermaritzburg"
+  },
+  {
+    "name": "Bachelor of Science: Augmented Programme (Westville)",
+    "description": "Extended programme. APS range 48-26. English & LO Level 4, Mathematics & Agricultural Science OR Life Science OR Physical Science Level 3. Quintile 1-2 schools only.",
+    "yearOfStudy": "4",
+    "minimumAPS": "26",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science: Augmented Programme (Westville)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "Bachelor of Science: Augmented Programme (Westville)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Bachelor of Science: Augmented Programme (Westville)",
+        "subject": "Agricultural Sciences"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Bachelor of Science: Augmented Programme (Westville)",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Bachelor of Science: Augmented Programme (Westville)",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science: Augmented Programme (Westville)",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Biologist / Biochemist / Biotechnologist",
+      "Environmental / Ecological Scientist",
+      "Laboratory Scientist",
+      "Researcher / Research Mathematician",
+      "Nature Conservationist / Ecologist"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Environment & Sustainability",
+      "Research & Science",
+      "Nature & Outdoors",
+      "Chemistry"
+    ],
+    "qualificationCode": "KN-W-BS4",
+    "campus": "Westville"
+  },
+  {
+    "name": "Bachelor of Science in Engineering: Access Programme",
+    "description": "Access programme. APS 28. English and LO Level 4, Mathematics and Physical Science Level 4. Quintile 1-2 schools. Aptitude testing may apply.",
+    "yearOfStudy": "1",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "5",
+    "qualificationType": "Access Programme",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Engineering: Access Programme",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Engineering: Access Programme",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Engineering: Access Programme",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Engineering: Access Programme",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Civil / Structural Engineer",
+      "Mechanical Engineer",
+      "Electrical / Electronics Engineer",
+      "Chemical Engineer",
+      "Software Developer / Engineer"
+    ],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Mathematics",
+      "Physics",
+      "Construction & Building",
+      "Manufacturing & Production"
+    ],
+    "qualificationCode": "KN-H-UNT",
+    "campus": "Howard College"
+  },
+  {
+    "name": "Bachelor of Audiology",
+    "description": "APS range 48-30. English & LO Level 4, Mathematics and Life Sciences OR Physical Sciences Level 3. Choices 1 to 3 only.",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Audiology",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "Bachelor of Audiology",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Bachelor of Audiology",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Bachelor of Audiology",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Audiology",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Allied Health Practitioner (Chiropractor, Podiatrist, Homeopath, etc.)",
+      "Medical Doctor / Specialist",
+      "Laboratory Scientist",
+      "Researcher / Research Mathematician",
+      "Nurse / Midwife"
+    ],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Biology & Life Sciences",
+      "Health & Wellness",
+      "Research & Science",
+      "Community Service"
+    ],
+    "qualificationCode": "KN-W-BPA",
+    "campus": "Westville"
+  },
+  {
+    "name": "Bachelor of Speech-Language Therapy",
+    "description": "APS range 48-30. English & LO Level 4, Mathematics and Life Sciences OR Physical Sciences Level 3. Choices 1 to 3 only.",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Speech-Language Therapy",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "Bachelor of Speech-Language Therapy",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Bachelor of Speech-Language Therapy",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Bachelor of Speech-Language Therapy",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Speech-Language Therapy",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Allied Health Practitioner (Chiropractor, Podiatrist, Homeopath, etc.)",
+      "Counsellor / Therapist",
+      "Researcher / Research Mathematician",
+      "Nurse / Midwife",
+      "Social Worker / Development Practitioner"
+    ],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Health & Wellness",
+      "Community Service",
+      "Psychology & Mental Health",
+      "Languages & Linguistics"
+    ],
+    "qualificationCode": "KN-W-BPB",
+    "campus": "Westville"
+  },
+  {
+    "name": "Bachelor of Dental Therapy",
+    "description": "APS range 48-30. English & LO Level 4, Life Sciences and Mathematics Level 3. Choices 1 to 3 only.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Dental Therapy",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "Bachelor of Dental Therapy",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "Bachelor of Dental Therapy",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Dental Therapy",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Dentist / Oral Health Specialist",
+      "Allied Health Practitioner (Chiropractor, Podiatrist, Homeopath, etc.)",
+      "Medical Doctor / Specialist",
+      "Researcher / Research Mathematician",
+      "Nurse / Midwife"
+    ],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Biology & Life Sciences",
+      "Health & Wellness",
+      "Community Service",
+      "Research & Science"
+    ],
+    "qualificationCode": "KN-W-BDT",
+    "campus": "Westville"
+  },
+  {
+    "name": "Bachelor of Medical Science: Anatomy",
+    "description": "APS range 48-30. English, LO Level 4, Life Sciences, Mathematics and Physical Science Level 4. Choice 1, 2 and 3 prioritised.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Medical Science: Anatomy",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Medical Science: Anatomy",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Medical Science: Anatomy",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Medical Science: Anatomy",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Medical Science: Anatomy",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Medical Doctor / Specialist",
+      "Researcher / Research Mathematician",
+      "Laboratory Scientist",
+      "Pharmacist",
+      "Biologist / Biochemist / Biotechnologist"
+    ],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Biology & Life Sciences",
+      "Research & Science",
+      "Health & Wellness",
+      "Chemistry"
+    ],
+    "qualificationCode": "KN-W-MBS",
+    "campus": "Westville"
+  },
+  {
+    "name": "Bachelor of Medical Science: Physiology",
+    "description": "APS range 48-30. English, LO Level 4, Life Sciences, Mathematics and Physical Science Level 4. Choice 1, 2 and 3 prioritised.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Medical Science: Physiology",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Medical Science: Physiology",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Medical Science: Physiology",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Medical Science: Physiology",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Medical Science: Physiology",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Medical Doctor / Specialist",
+      "Researcher / Research Mathematician",
+      "Laboratory Scientist",
+      "Biologist / Biochemist / Biotechnologist",
+      "Pharmacist"
+    ],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Biology & Life Sciences",
+      "Research & Science",
+      "Health & Wellness",
+      "Chemistry"
+    ],
+    "qualificationCode": "KN-W-SBF",
+    "campus": "Westville"
+  },
+  {
+    "name": "Bachelor of Occupational Therapy",
+    "description": "APS range 48-30. English & LO Level 4, Mathematics Level 3, Life Sciences OR Physical Sciences Level 3. Choices 1 to 3 only.",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Occupational Therapy",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "Bachelor of Occupational Therapy",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Bachelor of Occupational Therapy",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Bachelor of Occupational Therapy",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Occupational Therapy",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Occupational Therapist",
+      "Allied Health Practitioner (Chiropractor, Podiatrist, Homeopath, etc.)",
+      "Social Worker / Development Practitioner",
+      "Counsellor / Therapist",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Health & Wellness",
+      "Community Service",
+      "Psychology & Mental Health",
+      "Biology & Life Sciences"
+    ],
+    "qualificationCode": "KN-W-BOT",
+    "campus": "Westville"
+  },
+  {
+    "name": "Bachelor of Optometry",
+    "description": "APS range 48-33. English, LO, Mathematics and Life Sciences OR Physical Sciences Level 4. Choices 1 to 3 only.",
+    "yearOfStudy": "4",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Optometry",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Optometry",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Optometry",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Optometry",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Optometry",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Optometrist",
+      "Allied Health Practitioner (Chiropractor, Podiatrist, Homeopath, etc.)",
+      "Researcher / Research Mathematician",
+      "Medical Doctor / Specialist",
+      "Nurse / Midwife"
+    ],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Biology & Life Sciences",
+      "Health & Wellness",
+      "Research & Science",
+      "Physics"
+    ],
+    "qualificationCode": "KN-W-BOP",
+    "campus": "Westville"
+  },
+  {
+    "name": "Bachelor of Oral Hygiene",
+    "description": "APS range 48-30. English & LO Level 4, Life Sciences and Mathematics Level 3. Choices 1 to 3 only.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Oral Hygiene",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "Bachelor of Oral Hygiene",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "Bachelor of Oral Hygiene",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Oral Hygiene",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Dentist / Oral Health Specialist",
+      "Allied Health Practitioner (Chiropractor, Podiatrist, Homeopath, etc.)",
+      "Nurse / Midwife",
+      "Social Worker / Development Practitioner",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Health & Wellness",
+      "Community Service",
+      "Biology & Life Sciences",
+      "Research & Science"
+    ],
+    "qualificationCode": "KN-W-BON",
+    "campus": "Westville"
+  },
+  {
+    "name": "Bachelor of Pharmacy",
+    "description": "APS range 48-33. English, Life Sciences, LO, Mathematics and Physical Sciences Level 4. Choices 1 to 3 only.",
+    "yearOfStudy": "4",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Pharmacy",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Pharmacy",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Pharmacy",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Pharmacy",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Pharmacy",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Pharmacy",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Pharmacist",
+      "Laboratory Scientist",
+      "Researcher / Research Mathematician",
+      "Medical Doctor / Specialist",
+      "Chemist / Analytical Chemist"
+    ],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Chemistry",
+      "Biology & Life Sciences",
+      "Health & Wellness",
+      "Research & Science"
+    ],
+    "qualificationCode": "KN-W-BPR",
+    "campus": "Westville"
+  },
+  {
+    "name": "Bachelor of Physiotherapy",
+    "description": "APS range 48-30. English, LO, Mathematics, Life Sciences and Physical Sciences Level 4. Choices 1 to 3 only.",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Physiotherapy",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Physiotherapy",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Physiotherapy",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Physiotherapy",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Physiotherapy",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Physiotherapist / Biokineticist",
+      "Sports Scientist / Coach / Manager",
+      "Allied Health Practitioner (Chiropractor, Podiatrist, Homeopath, etc.)",
+      "Researcher / Research Mathematician",
+      "Occupational Therapist"
+    ],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Sports & Recreation",
+      "Health & Wellness",
+      "Biology & Life Sciences",
+      "Research & Science"
+    ],
+    "qualificationCode": "KN-W-BPH",
+    "campus": "Westville"
+  },
+  {
+    "name": "Bachelor of Sport Science",
+    "description": "APS range 48-30. English & LO Level 4, Mathematics OR Mathematical Literacy Level 3.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Sport Science",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Bachelor of Sport Science",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Bachelor of Sport Science",
+        "subject": "Mathematical Literacy"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Sport Science",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Sports Scientist / Coach / Manager",
+      "Physiotherapist / Biokineticist",
+      "Allied Health Practitioner (Chiropractor, Podiatrist, Homeopath, etc.)",
+      "Tourism Manager / Consultant",
+      "Trainer / Coach / Tutor"
+    ],
+    "courseInterests": [
+      "Sports & Recreation",
+      "Health & Wellness",
+      "Biology & Life Sciences",
+      "Community Service",
+      "Medicine & Healthcare"
+    ],
+    "qualificationCode": "KN-W-BRT",
+    "campus": "Westville"
+  },
+  {
+    "name": "Bachelor of Nursing",
+    "description": "APS 30. English & LO Level 4, Mathematics/Mathematical Literacy Level 3, Life Sciences Level 4. First choice applications only.",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Nursing",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Bachelor of Nursing",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Bachelor of Nursing",
+        "subject": "Mathematical Literacy"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Nursing",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Nursing",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Nurse / Midwife",
+      "Allied Health Practitioner (Chiropractor, Podiatrist, Homeopath, etc.)",
+      "Social Worker / Development Practitioner",
+      "Researcher / Research Mathematician",
+      "Counsellor / Therapist"
+    ],
+    "courseInterests": [
+      "Nursing & Caregiving",
+      "Medicine & Healthcare",
+      "Biology & Life Sciences",
+      "Community Service",
+      "Health & Wellness"
+    ],
+    "qualificationCode": "KN-H-BN1",
+    "campus": "Howard College"
+  },
+  {
+    "name": "Bachelor of Medicine and Bachelor of Surgery (MBChB)",
+    "description": "English, Life Sciences, Mathematics and Physical Sciences minimum 65% (Level 5), LO Level 4. 65% aggregate required. No late applications.",
+    "yearOfStudy": "6",
+    "minimumAPS": "N/A",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Medicine and Bachelor of Surgery (MBChB)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "65",
+        "isRequired": true,
+        "courseName": "Bachelor of Medicine and Bachelor of Surgery (MBChB)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "65",
+        "isRequired": true,
+        "courseName": "Bachelor of Medicine and Bachelor of Surgery (MBChB)",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "65",
+        "isRequired": true,
+        "courseName": "Bachelor of Medicine and Bachelor of Surgery (MBChB)",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Medicine and Bachelor of Surgery (MBChB)",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Medical Doctor / Specialist",
+      "Researcher / Research Mathematician",
+      "Pharmacist",
+      "Public Health Officer",
+      "Biologist / Biochemist / Biotechnologist"
+    ],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Biology & Life Sciences",
+      "Research & Science",
+      "Health & Wellness",
+      "Public Health"
+    ],
+    "qualificationCode": "KN-M-MBC",
+    "campus": "Nelson R Mandela School of Medicine"
+  },
+  {
+    "name": "Bachelor of Education: Foundation Phase",
+    "description": "APS range 48-28. English & LO Level 4, isiZulu Level 4, Mathematical Literacy Level 4 (50-59%) OR Mathematics Level 3 (40-49%)",
+    "yearOfStudy": "4",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Education: Foundation Phase",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Education: Foundation Phase",
+        "subject": "isiZulu HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Education: Foundation Phase",
+        "subject": "Mathematical Literacy"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Bachelor of Education: Foundation Phase",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Education: Foundation Phase",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Early Childhood Educator",
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Curriculum Developer",
+      "Education Specialist / School Principal",
+      "Trainer / Coach / Tutor"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Community Service",
+      "Languages & Linguistics",
+      "Psychology & Mental Health",
+      "Social Sciences"
+    ],
+    "qualificationCode": "KN-E-BFP",
+    "campus": "Edgewood"
+  },
+  {
+    "name": "Bachelor of Education: Intermediate Phase",
+    "description": "APS range 48-28. English & LO Level 4, Level 5 in any two of Mathematics, Mathematical Literacy, Technology, Life Sciences, Physical Sciences",
+    "yearOfStudy": "4",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Education: Intermediate Phase",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Education: Intermediate Phase",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Education: Intermediate Phase",
+        "subject": "Mathematical Literacy"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Education: Intermediate Phase",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Education: Intermediate Phase",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Education: Intermediate Phase",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Curriculum Developer",
+      "Education Specialist / School Principal",
+      "Trainer / Coach / Tutor",
+      "Early Childhood Educator"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Community Service",
+      "Languages & Linguistics",
+      "Research & Science",
+      "Social Sciences"
+    ],
+    "qualificationCode": "KN-E-BIP",
+    "campus": "Edgewood"
+  },
+  {
+    "name": "Bachelor of Education: Senior Phase and Further Education and Training",
+    "description": "APS range 48-28. English & LO Level 4, Level 5 in any two NSC subjects pertaining to the package selected",
+    "yearOfStudy": "4",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Education: Senior Phase and Further Education and Training",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Education: Senior Phase and Further Education and Training",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Education Specialist / School Principal",
+      "Curriculum Developer",
+      "Trainer / Coach / Tutor",
+      "Counsellor / Therapist"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Community Service",
+      "Leadership & Management",
+      "Social Sciences",
+      "Research & Science"
+    ],
+    "qualificationCode": "KN-E-BSN/FET",
+    "campus": "Edgewood"
+  },
+  {
+    "name": "Bachelor of Arts: General Studies (Howard College)",
+    "description": "APS range 48-28. English & LO Level 4 and one of various subjects at Level 5. Auditions required for music programmes.",
+    "yearOfStudy": "3",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts: General Studies (Howard College)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts: General Studies (Howard College)",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Journalist / Editor / Content Creator",
+      "Social Worker / Development Practitioner",
+      "Policy Analyst / Researcher",
+      "Translator / Interpreter / Linguist",
+      "Government / Public Administrator"
+    ],
+    "courseInterests": [
+      "Social Sciences",
+      "Communication",
+      "Languages & Linguistics",
+      "History & Heritage",
+      "Philosophy & Ethics"
+    ],
+    "qualificationCode": "KN-H-BA2",
+    "campus": "Howard College"
+  },
+  {
+    "name": "Bachelor of Arts: General Studies (Pietermaritzburg)",
+    "description": "APS range 48-28. English & LO Level 4 and one of various subjects at Level 5.",
+    "yearOfStudy": "3",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts: General Studies (Pietermaritzburg)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts: General Studies (Pietermaritzburg)",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Journalist / Editor / Content Creator",
+      "Social Worker / Development Practitioner",
+      "Policy Analyst / Researcher",
+      "Translator / Interpreter / Linguist",
+      "Government / Public Administrator"
+    ],
+    "courseInterests": [
+      "Social Sciences",
+      "Communication",
+      "Languages & Linguistics",
+      "History & Heritage",
+      "Philosophy & Ethics"
+    ],
+    "qualificationCode": "KN-P-BA2",
+    "campus": "Pietermaritzburg"
+  },
+  {
+    "name": "Bachelor of Arts: Cultural and Heritage Tourism",
+    "description": "APS range 48-28. English & LO Level 4 and one of various subjects at Level 5.",
+    "yearOfStudy": "3",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts: Cultural and Heritage Tourism",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts: Cultural and Heritage Tourism",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Tourism Manager / Consultant",
+      "Travel Agent / Tour Operator",
+      "Hospitality / Hotel Manager",
+      "Event Manager",
+      "Journalist / Editor / Content Creator"
+    ],
+    "courseInterests": [
+      "Hospitality & Tourism",
+      "History & Heritage",
+      "Communication",
+      "Social Sciences",
+      "Arts & Crafts"
+    ],
+    "qualificationCode": "KN-H-ABT",
+    "campus": "Howard College"
+  },
+  {
+    "name": "Bachelor of Arts in Music",
+    "description": "APS 28. English and LO Level 4. Auditions required.",
+    "yearOfStudy": "3",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts in Music",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts in Music",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Journalist / Editor / Content Creator",
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Graphic / Visual Designer",
+      "Set / Exhibition Designer",
+      "Translator / Interpreter / Linguist"
+    ],
+    "courseInterests": [
+      "Music",
+      "Arts & Crafts",
+      "Creative Writing",
+      "Drama & Theatre",
+      "Education & Teaching"
+    ],
+    "qualificationCode": "KN-H-BAM",
+    "campus": "Howard College"
+  },
+  {
+    "name": "Bachelor of Arts in Music Foundation",
+    "description": "APS 22. English and LO Level 4. Auditions required. Extended foundation programme for students with no previous formal musical training.",
+    "yearOfStudy": "4",
+    "minimumAPS": "22",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts in Music Foundation",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts in Music Foundation",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Journalist / Editor / Content Creator",
+      "Set / Exhibition Designer",
+      "Event Manager",
+      "Trainer / Coach / Tutor"
+    ],
+    "courseInterests": [
+      "Music",
+      "Arts & Crafts",
+      "Creative Writing",
+      "Education & Teaching",
+      "Drama & Theatre"
+    ],
+    "qualificationCode": "KN-H-BMX",
+    "campus": "Howard College"
+  },
+  {
+    "name": "Bachelor of Social Science: General Studies (Howard College)",
+    "description": "APS range 48-28. English & LO Level 4 and one of various subjects at Level 5. Auditions for music programmes.",
+    "yearOfStudy": "3",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Social Science: General Studies (Howard College)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Social Science: General Studies (Howard College)",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Social Worker / Development Practitioner",
+      "Policy Analyst / Researcher",
+      "Government / Public Administrator",
+      "Journalist / Editor / Content Creator",
+      "Counsellor / Therapist"
+    ],
+    "courseInterests": [
+      "Social Sciences",
+      "Community Service",
+      "Politics & Governance",
+      "Psychology & Mental Health",
+      "Communication"
+    ],
+    "qualificationCode": "KN-H-SO2",
+    "campus": "Howard College"
+  },
+  {
+    "name": "Bachelor of Social Science: General Studies (Pietermaritzburg)",
+    "description": "APS range 48-28. English & LO Level 4 and one of various subjects at Level 5.",
+    "yearOfStudy": "3",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Social Science: General Studies (Pietermaritzburg)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Social Science: General Studies (Pietermaritzburg)",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Social Worker / Development Practitioner",
+      "Policy Analyst / Researcher",
+      "Government / Public Administrator",
+      "Journalist / Editor / Content Creator",
+      "Counsellor / Therapist"
+    ],
+    "courseInterests": [
+      "Social Sciences",
+      "Community Service",
+      "Politics & Governance",
+      "Psychology & Mental Health",
+      "Communication"
+    ],
+    "qualificationCode": "KN-P-SO2",
+    "campus": "Pietermaritzburg"
+  },
+  {
+    "name": "Bachelor of Social Science: Geography and Environmental Management (Howard College)",
+    "description": "APS range 48-28. English & LO Level 4 and one of various subjects at Level 5.",
+    "yearOfStudy": "3",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Social Science: Geography and Environmental Management (Howard College)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Social Science: Geography and Environmental Management (Howard College)",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Environmental Manager / Analyst",
+      "Urban / Town / Regional Planner",
+      "GIS Specialist / Geomatics Engineer",
+      "Environmental / Ecological Scientist",
+      "Waste & Water Resource Manager"
+    ],
+    "courseInterests": [
+      "Environment & Sustainability",
+      "Urban Planning",
+      "Social Sciences",
+      "Geography & Geomatics",
+      "Research & Science"
+    ],
+    "qualificationCode": "KN-H-SGE",
+    "campus": "Howard College"
+  },
+  {
+    "name": "Bachelor of Social Science: Geography and Environmental Management (Pietermaritzburg)",
+    "description": "APS range 48-28. English & LO Level 4 and one of various subjects at Level 5.",
+    "yearOfStudy": "3",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Social Science: Geography and Environmental Management (Pietermaritzburg)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Social Science: Geography and Environmental Management (Pietermaritzburg)",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Environmental Manager / Analyst",
+      "Urban / Town / Regional Planner",
+      "GIS Specialist / Geomatics Engineer",
+      "Environmental / Ecological Scientist",
+      "Waste & Water Resource Manager"
+    ],
+    "courseInterests": [
+      "Environment & Sustainability",
+      "Urban Planning",
+      "Social Sciences",
+      "Geography & Geomatics",
+      "Research & Science"
+    ],
+    "qualificationCode": "KN-P-SGE",
+    "campus": "Pietermaritzburg"
+  },
+  {
+    "name": "Bachelor of Social Science: Housing",
+    "description": "APS range 48-28. English and Mathematics Level 4.",
+    "yearOfStudy": "3",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Social Science: Housing",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Social Science: Housing",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Urban / Town / Regional Planner",
+      "Architect / Landscape Architect",
+      "Project Manager",
+      "Government / Public Administrator",
+      "Social Worker / Development Practitioner"
+    ],
+    "courseInterests": [
+      "Urban Planning",
+      "Construction & Building",
+      "Social Sciences",
+      "Community Service",
+      "Economics & Finance"
+    ],
+    "qualificationCode": "KN-H-SOR",
+    "campus": "Howard College"
+  },
+  {
+    "name": "Bachelor of Architectural Studies",
+    "description": "APS range 48-30. Mathematics Level 5, English & LO Level 4 and one of various subjects Level 5. Portfolio of creative work, essay and questionnaire required.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Architecture & Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Architectural Studies",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Architectural Studies",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Architectural Studies",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Architect / Landscape Architect",
+      "Urban / Town / Regional Planner",
+      "Interior / Spatial Designer",
+      "Set / Exhibition Designer",
+      "Quantity Surveyor / Cost Estimator"
+    ],
+    "courseInterests": [
+      "Construction & Building",
+      "Graphic Design",
+      "Visual Arts",
+      "Urban Planning",
+      "Arts & Crafts"
+    ],
+    "qualificationCode": "KN-H-BAR",
+    "campus": "Howard College"
+  },
+  {
+    "name": "Bachelor of Social Work",
+    "description": "APS range 48-28. English & LO Level 4 and one of various subjects Level 5.",
+    "yearOfStudy": "4",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Social Work",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Social Work",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Social Worker / Development Practitioner",
+      "Counsellor / Therapist",
+      "Welfare / Rehabilitation Officer",
+      "Policy Analyst / Researcher",
+      "Community Development Officer"
+    ],
+    "courseInterests": [
+      "Community Service",
+      "Social Sciences",
+      "Psychology & Mental Health",
+      "Human Rights & Law",
+      "Leadership & Management"
+    ],
+    "qualificationCode": "KN-H-BSX",
+    "campus": "Howard College"
+  },
+  {
+    "name": "Bachelor of Arts: Philosophy, Politics and Law (Howard College)",
+    "description": "APS range 48-30. English & LO Level 4 and one of various subjects Level 5. APS 30 required to register for law modules.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts: Philosophy, Politics and Law (Howard College)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts: Philosophy, Politics and Law (Howard College)",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Lawyer / Attorney / Advocate",
+      "Policy Analyst / Researcher",
+      "Government / Public Administrator",
+      "Journalist / Editor / Content Creator",
+      "Magistrate / Public Prosecutor"
+    ],
+    "courseInterests": [
+      "Human Rights & Law",
+      "Philosophy & Ethics",
+      "Politics & Governance",
+      "Social Sciences",
+      "Communication"
+    ],
+    "qualificationCode": "KN-H-ABP",
+    "campus": "Howard College"
+  },
+  {
+    "name": "Bachelor of Arts: Philosophy, Politics and Law (Pietermaritzburg)",
+    "description": "APS range 48-30. English & LO Level 4 and one of various subjects Level 5. APS 30 required to register for law modules.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts: Philosophy, Politics and Law (Pietermaritzburg)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts: Philosophy, Politics and Law (Pietermaritzburg)",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Lawyer / Attorney / Advocate",
+      "Policy Analyst / Researcher",
+      "Government / Public Administrator",
+      "Journalist / Editor / Content Creator",
+      "Magistrate / Public Prosecutor"
+    ],
+    "courseInterests": [
+      "Human Rights & Law",
+      "Philosophy & Ethics",
+      "Politics & Governance",
+      "Social Sciences",
+      "Communication"
+    ],
+    "qualificationCode": "KN-P-ABP",
+    "campus": "Pietermaritzburg"
+  },
+  {
+    "name": "Bachelor of Arts: International Studies",
+    "description": "APS range 48-28. English & LO Level 4 and one of various subjects Level 5.",
+    "yearOfStudy": "3",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts: International Studies",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts: International Studies",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Foreign Service Officer",
+      "Policy Analyst / Researcher",
+      "Journalist / Editor / Content Creator",
+      "Government / Public Administrator",
+      "Translator / Interpreter / Linguist"
+    ],
+    "courseInterests": [
+      "Politics & Governance",
+      "Communication",
+      "Social Sciences",
+      "Languages & Linguistics",
+      "History & Heritage"
+    ],
+    "qualificationCode": "KN-P-ABI",
+    "campus": "Pietermaritzburg"
+  },
+  {
+    "name": "Bachelor of Arts: Visual Art",
+    "description": "APS range 48-28. English & LO Level 4 and one of various subjects Level 5.",
+    "yearOfStudy": "3",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts: Visual Art",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts: Visual Art",
+        "subject": "Life Orientation"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Arts: Visual Art",
+        "subject": "Visual Arts"
+      }
+    ],
+    "courseCareers": [
+      "Graphic / Visual Designer",
+      "Industrial / Product Designer",
+      "Interior / Spatial Designer",
+      "Set / Exhibition Designer",
+      "Teacher (Primary / Secondary / Subject-Specific)"
+    ],
+    "courseInterests": [
+      "Visual Arts",
+      "Arts & Crafts",
+      "Graphic Design",
+      "Photography",
+      "Creative Writing"
+    ],
+    "qualificationCode": "KN-P-AAV",
+    "campus": "Pietermaritzburg"
+  },
+  {
+    "name": "Bachelor of Social Science: Government, Business and Ethics",
+    "description": "APS range 48-28. English & LO Level 4 and one of various subjects Level 5.",
+    "yearOfStudy": "3",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Social Science: Government, Business and Ethics",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Social Science: Government, Business and Ethics",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Government / Public Administrator",
+      "Business Manager / Executive",
+      "Policy Analyst / Researcher",
+      "Entrepreneur / Startup Founder",
+      "Legal Advisor / Compliance Officer"
+    ],
+    "courseInterests": [
+      "Politics & Governance",
+      "Business & Entrepreneurship",
+      "Philosophy & Ethics",
+      "Leadership & Management",
+      "Social Sciences"
+    ],
+    "qualificationCode": "KN-P-SOG",
+    "campus": "Pietermaritzburg"
+  },
+  {
+    "name": "Bachelor of Theology",
+    "description": "APS range 48-28. English & LO Level 4 and one of various subjects Level 5.",
+    "yearOfStudy": "3",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Theology & Religion",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Theology",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Theology",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Government / Public Administrator",
+      "Counsellor / Therapist",
+      "Policy Analyst / Researcher",
+      "Social Worker / Development Practitioner",
+      "Teacher (Primary / Secondary / Subject-Specific)"
+    ],
+    "courseInterests": [
+      "Religion & Theology",
+      "Philosophy & Ethics",
+      "Social Sciences",
+      "History & Heritage",
+      "Community Service"
+    ],
+    "qualificationCode": "KN-P-BTH",
+    "campus": "Pietermaritzburg"
+  },
+  {
+    "name": "Humanities Extended Curriculum (Howard College)",
+    "description": "APS range 20-27. English & LO Level 4. Extended curriculum. Quintile 1-2 schools only.",
+    "yearOfStudy": "4",
+    "minimumAPS": "20",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Humanities Extended Curriculum (Howard College)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Humanities Extended Curriculum (Howard College)",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Social Worker / Development Practitioner",
+      "Policy Analyst / Researcher",
+      "Journalist / Editor / Content Creator",
+      "Government / Public Administrator",
+      "Counsellor / Therapist"
+    ],
+    "courseInterests": [
+      "Social Sciences",
+      "Community Service",
+      "Communication",
+      "Languages & Linguistics",
+      "History & Heritage"
+    ],
+    "qualificationCode": "KN-H-SO4",
+    "campus": "Howard College"
+  },
+  {
+    "name": "Humanities Extended Curriculum (Pietermaritzburg)",
+    "description": "APS range 20-27. English & LO Level 4. Extended curriculum. Quintile 1-2 schools only.",
+    "yearOfStudy": "4",
+    "minimumAPS": "20",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Humanities Extended Curriculum (Pietermaritzburg)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Humanities Extended Curriculum (Pietermaritzburg)",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Social Worker / Development Practitioner",
+      "Policy Analyst / Researcher",
+      "Journalist / Editor / Content Creator",
+      "Government / Public Administrator",
+      "Counsellor / Therapist"
+    ],
+    "courseInterests": [
+      "Social Sciences",
+      "Community Service",
+      "Communication",
+      "Languages & Linguistics",
+      "History & Heritage"
+    ],
+    "qualificationCode": "KN-P-SO4",
+    "campus": "Pietermaritzburg"
+  },
+  {
+    "name": "Bachelor of Laws (LLB) Full-time: Howard College",
+    "description": "APS range 48-32. English Home Language Level 5 OR First Additional Language Level 6, Mathematics Level 3 OR Mathematical Literacy Level 5, LO Level 4.",
+    "yearOfStudy": "4",
+    "minimumAPS": "32",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Law",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Laws (LLB) Full-time: Howard College",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "Bachelor of Laws (LLB) Full-time: Howard College",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Bachelor of Laws (LLB) Full-time: Howard College",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Laws (LLB) Full-time: Howard College",
+        "subject": "Mathematical Literacy"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Laws (LLB) Full-time: Howard College",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Lawyer / Attorney / Advocate",
+      "Magistrate / Public Prosecutor",
+      "Legal Advisor / Compliance Officer",
+      "Labour Relations Officer",
+      "Government / Public Administrator"
+    ],
+    "courseInterests": [
+      "Human Rights & Law",
+      "Politics & Governance",
+      "Philosophy & Ethics",
+      "Communication",
+      "Social Sciences"
+    ],
+    "qualificationCode": "KN-H-BL1",
+    "campus": "Howard College"
+  },
+  {
+    "name": "Bachelor of Laws (LLB) Full-time: Pietermaritzburg",
+    "description": "APS range 48-32. English Home Language Level 5 OR First Additional Language Level 6, Mathematics Level 3 OR Mathematical Literacy Level 5, LO Level 4.",
+    "yearOfStudy": "4",
+    "minimumAPS": "32",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Law",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Laws (LLB) Full-time: Pietermaritzburg",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "Bachelor of Laws (LLB) Full-time: Pietermaritzburg",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Bachelor of Laws (LLB) Full-time: Pietermaritzburg",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Laws (LLB) Full-time: Pietermaritzburg",
+        "subject": "Mathematical Literacy"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Laws (LLB) Full-time: Pietermaritzburg",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Lawyer / Attorney / Advocate",
+      "Magistrate / Public Prosecutor",
+      "Legal Advisor / Compliance Officer",
+      "Labour Relations Officer",
+      "Government / Public Administrator"
+    ],
+    "courseInterests": [
+      "Human Rights & Law",
+      "Politics & Governance",
+      "Philosophy & Ethics",
+      "Communication",
+      "Social Sciences"
+    ],
+    "qualificationCode": "KN-P-BL1",
+    "campus": "Pietermaritzburg"
+  },
+  {
+    "name": "Bachelor of Laws (LLB) Part-time",
+    "description": "APS range 48-32. Part-time (6 years). English HL Level 5 OR FAL Level 6, Mathematics Level 3 OR Mathematical Literacy Level 5, LO Level 4.",
+    "yearOfStudy": "6",
+    "minimumAPS": "32",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Law",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Laws (LLB) Part-time",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "Bachelor of Laws (LLB) Part-time",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Bachelor of Laws (LLB) Part-time",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Laws (LLB) Part-time",
+        "subject": "Mathematical Literacy"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Laws (LLB) Part-time",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Lawyer / Attorney / Advocate",
+      "Magistrate / Public Prosecutor",
+      "Legal Advisor / Compliance Officer",
+      "Government / Public Administrator",
+      "Labour Relations Officer"
+    ],
+    "courseInterests": [
+      "Human Rights & Law",
+      "Politics & Governance",
+      "Philosophy & Ethics",
+      "Leadership & Management",
+      "Communication"
+    ],
+    "qualificationCode": "KN-H-BLZ",
+    "campus": "Howard College"
+  },
+  {
+    "name": "Bachelor of Administration",
+    "description": "APS range 48-28. English & LO Level 4, Mathematics Level 3.",
+    "yearOfStudy": "3",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Business & Management Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Administration",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "Bachelor of Administration",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Administration",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Government / Public Administrator",
+      "HR Manager / Consultant",
+      "Operations Manager",
+      "Business Manager / Executive",
+      "Policy Analyst / Researcher"
+    ],
+    "courseInterests": [
+      "Leadership & Management",
+      "Business & Entrepreneurship",
+      "Politics & Governance",
+      "Social Sciences",
+      "Economics & Finance"
+    ],
+    "qualificationCode": "KN-W-BAD",
+    "campus": "Westville"
+  },
+  {
+    "name": "Bachelor of Business Administration (Pietermaritzburg)",
+    "description": "APS range 48-26. English & LO Level 4, Mathematics Level 3. Evening lectures only.",
+    "yearOfStudy": "3",
+    "minimumAPS": "26",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Business & Management Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Business Administration (Pietermaritzburg)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "Bachelor of Business Administration (Pietermaritzburg)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Business Administration (Pietermaritzburg)",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Business Manager / Executive",
+      "Entrepreneur / Startup Founder",
+      "Operations Manager",
+      "Marketing Manager / Strategist",
+      "HR Manager / Consultant"
+    ],
+    "courseInterests": [
+      "Business & Entrepreneurship",
+      "Leadership & Management",
+      "Economics & Finance",
+      "Marketing",
+      "Entrepreneurship"
+    ],
+    "qualificationCode": "KN-P-BBA",
+    "campus": "Pietermaritzburg"
+  },
+  {
+    "name": "Bachelor of Business Administration (Westville)",
+    "description": "APS range 48-26. English & LO Level 4, Mathematics Level 3. Evening lectures only.",
+    "yearOfStudy": "3",
+    "minimumAPS": "26",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Business & Management Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Business Administration (Westville)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "Bachelor of Business Administration (Westville)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Business Administration (Westville)",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Business Manager / Executive",
+      "Entrepreneur / Startup Founder",
+      "Operations Manager",
+      "Marketing Manager / Strategist",
+      "HR Manager / Consultant"
+    ],
+    "courseInterests": [
+      "Business & Entrepreneurship",
+      "Leadership & Management",
+      "Economics & Finance",
+      "Marketing",
+      "Entrepreneurship"
+    ],
+    "qualificationCode": "KN-W-BBA",
+    "campus": "Westville"
+  },
+  {
+    "name": "Bachelor of Business Science in Finance",
+    "description": "APS range 48-33. Mathematics Level 6, English & LO Level 4.",
+    "yearOfStudy": "4",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Business & Management Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Business Science in Finance",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "Bachelor of Business Science in Finance",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Business Science in Finance",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Financial Analyst / Manager",
+      "Actuary / Actuarial Analyst",
+      "Investment Advisor / Stockbroker",
+      "Risk Manager",
+      "Accountant / Chartered Accountant"
+    ],
+    "courseInterests": [
+      "Economics & Finance",
+      "Mathematics",
+      "Business & Entrepreneurship",
+      "Data & Analytics",
+      "Leadership & Management"
+    ],
+    "qualificationCode": "KN-W-B5F",
+    "campus": "Westville"
+  },
+  {
+    "name": "Bachelor of Business Science in Investment Science",
+    "description": "APS range 48-33. Mathematics Level 6, English & LO Level 4.",
+    "yearOfStudy": "4",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Business & Management Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Business Science in Investment Science",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "Bachelor of Business Science in Investment Science",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Business Science in Investment Science",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Investment Advisor / Stockbroker",
+      "Financial Analyst / Manager",
+      "Actuary / Actuarial Analyst",
+      "Risk Manager",
+      "Data Scientist / Analyst"
+    ],
+    "courseInterests": [
+      "Economics & Finance",
+      "Mathematics",
+      "Data & Analytics",
+      "Business & Entrepreneurship",
+      "Research & Science"
+    ],
+    "qualificationCode": "KN-W-B5I",
+    "campus": "Westville"
+  },
+  {
+    "name": "Bachelor of Commerce: General (Pietermaritzburg)",
+    "description": "APS range 48-30. English, LO Level 4, Mathematics Level 4.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Business & Management Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce: General (Pietermaritzburg)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce: General (Pietermaritzburg)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce: General (Pietermaritzburg)",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Accountant / Chartered Accountant",
+      "Financial Analyst / Manager",
+      "Business Manager / Executive",
+      "Marketing Manager / Strategist",
+      "Entrepreneur / Startup Founder"
+    ],
+    "courseInterests": [
+      "Economics & Finance",
+      "Business & Entrepreneurship",
+      "Leadership & Management",
+      "Data & Analytics",
+      "Mathematics"
+    ],
+    "qualificationCode": "KN-P-BC1",
+    "campus": "Pietermaritzburg"
+  },
+  {
+    "name": "Bachelor of Commerce: General (Westville)",
+    "description": "APS range 48-30. English, LO Level 4, Mathematics Level 4.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Business & Management Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce: General (Westville)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce: General (Westville)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce: General (Westville)",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Accountant / Chartered Accountant",
+      "Financial Analyst / Manager",
+      "Business Manager / Executive",
+      "Marketing Manager / Strategist",
+      "Entrepreneur / Startup Founder"
+    ],
+    "courseInterests": [
+      "Economics & Finance",
+      "Business & Entrepreneurship",
+      "Leadership & Management",
+      "Data & Analytics",
+      "Mathematics"
+    ],
+    "qualificationCode": "KN-W-BC1",
+    "campus": "Westville"
+  },
+  {
+    "name": "Bachelor of Commerce: Accounting (Pietermaritzburg)",
+    "description": "APS range 48-32. Mathematics Level 5, English & LO Level 4.",
+    "yearOfStudy": "3",
+    "minimumAPS": "32",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Business & Management Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce: Accounting (Pietermaritzburg)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce: Accounting (Pietermaritzburg)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce: Accounting (Pietermaritzburg)",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Accountant / Chartered Accountant",
+      "Auditor",
+      "Tax Consultant",
+      "Financial Analyst / Manager",
+      "Risk Manager"
+    ],
+    "courseInterests": [
+      "Economics & Finance",
+      "Mathematics",
+      "Business & Entrepreneurship",
+      "Data & Analytics",
+      "Leadership & Management"
+    ],
+    "qualificationCode": "KN-P-BCN",
+    "campus": "Pietermaritzburg"
+  },
+  {
+    "name": "Bachelor of Commerce: Accounting (Westville)",
+    "description": "APS range 48-32. Mathematics Level 5, English & LO Level 4.",
+    "yearOfStudy": "3",
+    "minimumAPS": "32",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Business & Management Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce: Accounting (Westville)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce: Accounting (Westville)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce: Accounting (Westville)",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Accountant / Chartered Accountant",
+      "Auditor",
+      "Tax Consultant",
+      "Financial Analyst / Manager",
+      "Risk Manager"
+    ],
+    "courseInterests": [
+      "Economics & Finance",
+      "Mathematics",
+      "Business & Entrepreneurship",
+      "Data & Analytics",
+      "Leadership & Management"
+    ],
+    "qualificationCode": "KN-W-BCN",
+    "campus": "Westville"
+  },
+  {
+    "name": "Bachelor of Commerce: General Extended Curriculum (Pietermaritzburg)",
+    "description": "APS range 48-26. Extended programme over 4 years. Mathematics Level 3, English & LO Level 4. Quintile 1-3 schools preferred.",
+    "yearOfStudy": "4",
+    "minimumAPS": "26",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Business & Management Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce: General Extended Curriculum (Pietermaritzburg)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce: General Extended Curriculum (Pietermaritzburg)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce: General Extended Curriculum (Pietermaritzburg)",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Accountant / Chartered Accountant",
+      "Financial Analyst / Manager",
+      "Business Manager / Executive",
+      "Marketing Manager / Strategist",
+      "Entrepreneur / Startup Founder"
+    ],
+    "courseInterests": [
+      "Economics & Finance",
+      "Business & Entrepreneurship",
+      "Leadership & Management",
+      "Data & Analytics",
+      "Mathematics"
+    ],
+    "qualificationCode": "KN-P-BCG",
+    "campus": "Pietermaritzburg"
+  },
+  {
+    "name": "Bachelor of Commerce: General Extended Curriculum (Westville)",
+    "description": "APS range 48-26. Extended programme over 4 years. Mathematics Level 3, English & LO Level 4. Quintile 1-3 schools preferred.",
+    "yearOfStudy": "4",
+    "minimumAPS": "26",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Business & Management Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce: General Extended Curriculum (Westville)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce: General Extended Curriculum (Westville)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce: General Extended Curriculum (Westville)",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Accountant / Chartered Accountant",
+      "Financial Analyst / Manager",
+      "Business Manager / Executive",
+      "Marketing Manager / Strategist",
+      "Entrepreneur / Startup Founder"
+    ],
+    "courseInterests": [
+      "Economics & Finance",
+      "Business & Entrepreneurship",
+      "Leadership & Management",
+      "Data & Analytics",
+      "Mathematics"
+    ],
+    "qualificationCode": "KN-W-BCG",
+    "campus": "Westville"
+  },
+  {
+    "name": "Bachelor of Commerce: Accounting Extended Curriculum (Pietermaritzburg)",
+    "description": "APS range 48-28. Extended programme over 4 years. Mathematics Level 4, English & LO Level 4. Quintile 1-3 schools preferred.",
+    "yearOfStudy": "4",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Business & Management Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce: Accounting Extended Curriculum (Pietermaritzburg)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce: Accounting Extended Curriculum (Pietermaritzburg)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce: Accounting Extended Curriculum (Pietermaritzburg)",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Accountant / Chartered Accountant",
+      "Auditor",
+      "Tax Consultant",
+      "Financial Analyst / Manager",
+      "Risk Manager"
+    ],
+    "courseInterests": [
+      "Economics & Finance",
+      "Mathematics",
+      "Business & Entrepreneurship",
+      "Data & Analytics",
+      "Leadership & Management"
+    ],
+    "qualificationCode": "KN-P-BCO",
+    "campus": "Pietermaritzburg"
+  },
+  {
+    "name": "Bachelor of Commerce: Accounting Extended Curriculum (Westville)",
+    "description": "APS range 48-28. Extended programme over 4 years. Mathematics Level 4, English & LO Level 4. Quintile 1-3 schools preferred.",
+    "yearOfStudy": "4",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ukzn",
+    "faculty": "Faculty of Business & Management Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce: Accounting Extended Curriculum (Westville)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce: Accounting Extended Curriculum (Westville)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce: Accounting Extended Curriculum (Westville)",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Accountant / Chartered Accountant",
+      "Auditor",
+      "Tax Consultant",
+      "Financial Analyst / Manager",
+      "Risk Manager"
+    ],
+    "courseInterests": [
+      "Economics & Finance",
+      "Mathematics",
+      "Business & Entrepreneurship",
+      "Data & Analytics",
+      "Leadership & Management"
+    ],
+    "qualificationCode": "KN-W-BCO",
+    "campus": "Westville"
+  }
+]

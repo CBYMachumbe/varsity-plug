@@ -1,0 +1,2907 @@
+[
+  {
+    "name": "Higher Certificate in Physical Sciences",
+    "description": "Higher Certificate in Physical Sciences offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "1",
+    "minimumAPS": "18",
+    "programType": "Undergraduate",
+    "NQFLevel": "5",
+    "qualificationType": "Higher Certificate",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "90101",
+    "notes": "",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "30",
+        "isRequired": "Yes",
+        "courseName": "Higher Certificate in Physical Sciences",
+        "subject": "English HL",
+        "notes": "HL or FAL required"
+      },
+      {
+        "minimumRequiredMark": "30",
+        "isRequired": "Yes",
+        "courseName": "Higher Certificate in Physical Sciences",
+        "subject": "English FAL",
+        "notes": "HL or FAL required"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Higher Certificate in Physical Sciences",
+        "subject": "Mathematics",
+        "notes": ""
+      }
+    ],
+    "courseCareers": [
+      "Researcher / Research Mathematician",
+      "Laboratory Scientist",
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Chemist / Analytical Chemist",
+      "Physicist / Astronomer"
+    ],
+    "courseInterests": [
+      "Physics",
+      "Chemistry",
+      "Research & Science",
+      "Mathematics"
+    ]
+  },
+  {
+    "name": "Higher Certificate in Mathematics and Statistics",
+    "description": "Higher Certificate in Mathematics and Statistics offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "1",
+    "minimumAPS": "18",
+    "programType": "Undergraduate",
+    "NQFLevel": "5",
+    "qualificationType": "Higher Certificate",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "90129",
+    "notes": "",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "30",
+        "isRequired": "Yes",
+        "courseName": "Higher Certificate in Mathematics and Statistics",
+        "subject": "English HL",
+        "notes": "HL or FAL required"
+      },
+      {
+        "minimumRequiredMark": "30",
+        "isRequired": "Yes",
+        "courseName": "Higher Certificate in Mathematics and Statistics",
+        "subject": "English FAL",
+        "notes": "HL or FAL required"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Higher Certificate in Mathematics and Statistics",
+        "subject": "Mathematics",
+        "notes": ""
+      }
+    ],
+    "courseCareers": [
+      "Researcher / Research Mathematician",
+      "Data Scientist / Analyst",
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Actuary / Actuarial Analyst"
+    ],
+    "courseInterests": ["Mathematics", "Data & Analytics", "Research & Science"]
+  },
+  {
+    "name": "Diploma in Chemical Engineering",
+    "description": "Diploma in Chemical Engineering offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "3",
+    "minimumAPS": "18",
+    "programType": "Undergraduate",
+    "NQFLevel": "6",
+    "qualificationType": "Diploma",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "90130",
+    "notes": "",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Diploma in Chemical Engineering",
+        "subject": "English HL",
+        "notes": "HL or FAL required; rating 4 required"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Diploma in Chemical Engineering",
+        "subject": "English FAL",
+        "notes": "HL or FAL required; rating 4 required"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Diploma in Chemical Engineering",
+        "subject": "Mathematics",
+        "notes": "Rating 4 required; Technical Mathematics accepted"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Diploma in Chemical Engineering",
+        "subject": "Physical Sciences",
+        "notes": "Rating 4 required; Technical Science accepted"
+      }
+    ],
+    "courseCareers": [
+      "Chemical Engineer",
+      "Environmental Engineer",
+      "Industrial / Manufacturing Engineer",
+      "Materials Scientist"
+    ],
+    "courseInterests": [
+      "Chemistry",
+      "Engineering & Technology",
+      "Manufacturing & Production",
+      "Environment & Sustainability"
+    ]
+  },
+  {
+    "name": "Diploma in Civil Engineering",
+    "description": "Diploma in Civil Engineering offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "3",
+    "minimumAPS": "18",
+    "programType": "Undergraduate",
+    "NQFLevel": "6",
+    "qualificationType": "Diploma",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "90137",
+    "notes": "",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Diploma in Civil Engineering",
+        "subject": "English HL",
+        "notes": "HL or FAL required; rating 4 required"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Diploma in Civil Engineering",
+        "subject": "English FAL",
+        "notes": "HL or FAL required; rating 4 required"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Diploma in Civil Engineering",
+        "subject": "Mathematics",
+        "notes": "Rating 4 required; Technical Mathematics accepted"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Diploma in Civil Engineering",
+        "subject": "Physical Sciences",
+        "notes": "Rating 4 required; Technical Science accepted"
+      }
+    ],
+    "courseCareers": [
+      "Civil / Structural Engineer",
+      "Transport / Roads Engineer",
+      "Urban / Town / Regional Planner",
+      "Quantity Surveyor / Cost Estimator"
+    ],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Construction & Building",
+      "Urban Planning",
+      "Mathematics"
+    ]
+  },
+  {
+    "name": "Diploma in Electrical Engineering",
+    "description": "Diploma in Electrical Engineering offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "3",
+    "minimumAPS": "18",
+    "programType": "Undergraduate",
+    "NQFLevel": "6",
+    "qualificationType": "Diploma",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "90138",
+    "notes": "",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Diploma in Electrical Engineering",
+        "subject": "English HL",
+        "notes": "HL or FAL required; rating 4 required"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Diploma in Electrical Engineering",
+        "subject": "English FAL",
+        "notes": "HL or FAL required; rating 4 required"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Diploma in Electrical Engineering",
+        "subject": "Mathematics",
+        "notes": "Rating 4 required; Technical Mathematics accepted"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Diploma in Electrical Engineering",
+        "subject": "Physical Sciences",
+        "notes": "Rating 4 required; Technical Science accepted"
+      }
+    ],
+    "courseCareers": [
+      "Electrical / Electronics Engineer",
+      "Energy Engineer",
+      "Telecommunications Engineer",
+      "Robotics / Control Systems Engineer"
+    ],
+    "courseInterests": [
+      "Electronics",
+      "Engineering & Technology",
+      "Physics",
+      "Energy"
+    ]
+  },
+  {
+    "name": "Diploma in Industrial Engineering",
+    "description": "Diploma in Industrial Engineering offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "3",
+    "minimumAPS": "18",
+    "programType": "Undergraduate",
+    "NQFLevel": "6",
+    "qualificationType": "Diploma",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "90136",
+    "notes": "",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Diploma in Industrial Engineering",
+        "subject": "English HL",
+        "notes": "HL or FAL required; rating 4 required"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Diploma in Industrial Engineering",
+        "subject": "English FAL",
+        "notes": "HL or FAL required; rating 4 required"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Diploma in Industrial Engineering",
+        "subject": "Mathematics",
+        "notes": "Rating 4 required; Technical Mathematics accepted"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Diploma in Industrial Engineering",
+        "subject": "Physical Sciences",
+        "notes": "Rating 4 required; Technical Science accepted"
+      }
+    ],
+    "courseCareers": [
+      "Industrial / Manufacturing Engineer",
+      "Operations Manager",
+      "Project Manager",
+      "Robotics / Control Systems Engineer"
+    ],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Manufacturing & Production",
+      "Leadership & Management"
+    ]
+  },
+  {
+    "name": "Diploma in Information Technology",
+    "description": "Diploma in Information Technology offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "3",
+    "minimumAPS": "18",
+    "programType": "Undergraduate",
+    "NQFLevel": "6",
+    "qualificationType": "Diploma",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "98806",
+    "notes": "",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": "Yes",
+        "courseName": "Diploma in Information Technology",
+        "subject": "English HL",
+        "notes": "HL or FAL required"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": "Yes",
+        "courseName": "Diploma in Information Technology",
+        "subject": "English FAL",
+        "notes": "HL or FAL required"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": "Yes",
+        "courseName": "Diploma in Information Technology",
+        "subject": "Mathematics",
+        "notes": ""
+      }
+    ],
+    "courseCareers": [
+      "Software Developer / Engineer",
+      "IT Manager / Support Specialist",
+      "Database Administrator",
+      "Web Developer / Designer",
+      "Cybersecurity Analyst"
+    ],
+    "courseInterests": [
+      "Computer Programming",
+      "Engineering & Technology",
+      "Data & Analytics",
+      "Artificial Intelligence"
+    ]
+  },
+  {
+    "name": "Diploma in Mechanical Engineering",
+    "description": "Diploma in Mechanical Engineering offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "3",
+    "minimumAPS": "18",
+    "programType": "Undergraduate",
+    "NQFLevel": "6",
+    "qualificationType": "Diploma",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "90132",
+    "notes": "",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Diploma in Mechanical Engineering",
+        "subject": "English HL",
+        "notes": "HL or FAL required; rating 4 required"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Diploma in Mechanical Engineering",
+        "subject": "English FAL",
+        "notes": "HL or FAL required; rating 4 required"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Diploma in Mechanical Engineering",
+        "subject": "Mathematics",
+        "notes": "Rating 4 required; Technical Mathematics accepted"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Diploma in Mechanical Engineering",
+        "subject": "Physical Sciences",
+        "notes": "Rating 4 required; Technical Science accepted"
+      }
+    ],
+    "courseCareers": [
+      "Mechanical Engineer",
+      "Industrial / Manufacturing Engineer",
+      "Energy Engineer",
+      "Robotics / Control Systems Engineer"
+    ],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Manufacturing & Production",
+      "Physics",
+      "Mathematics"
+    ]
+  },
+  {
+    "name": "Diploma in Mining Engineering",
+    "description": "Diploma in Mining Engineering offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "3",
+    "minimumAPS": "18",
+    "programType": "Undergraduate",
+    "NQFLevel": "6",
+    "qualificationType": "Diploma",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "90140",
+    "notes": "",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Diploma in Mining Engineering",
+        "subject": "English HL",
+        "notes": "HL or FAL required; rating 4 required"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Diploma in Mining Engineering",
+        "subject": "English FAL",
+        "notes": "HL or FAL required; rating 4 required"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Diploma in Mining Engineering",
+        "subject": "Mathematics",
+        "notes": "Rating 4 required; Technical Mathematics accepted"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Diploma in Mining Engineering",
+        "subject": "Physical Sciences",
+        "notes": "Rating 4 required; Technical Science accepted"
+      }
+    ],
+    "courseCareers": [
+      "Mining / Geotechnical Engineer",
+      "Mine Surveyor / Survey Technologist",
+      "Environmental Manager / Analyst",
+      "GIS Specialist / Geomatics Engineer"
+    ],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Environment & Sustainability",
+      "Nature & Outdoors",
+      "Mathematics"
+    ]
+  },
+  {
+    "name": "Diploma in Pulp and Paper Technology",
+    "description": "Diploma in Pulp and Paper Technology offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "3",
+    "minimumAPS": "18",
+    "programType": "Undergraduate",
+    "NQFLevel": "6",
+    "qualificationType": "Diploma",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "90141",
+    "notes": "",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Diploma in Pulp and Paper Technology",
+        "subject": "English HL",
+        "notes": "HL or FAL required; rating 4 required"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Diploma in Pulp and Paper Technology",
+        "subject": "English FAL",
+        "notes": "HL or FAL required; rating 4 required"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Diploma in Pulp and Paper Technology",
+        "subject": "Mathematics",
+        "notes": "Rating 4 required; Technical Mathematics accepted"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Diploma in Pulp and Paper Technology",
+        "subject": "Physical Sciences",
+        "notes": "Rating 4 required; Technical Science accepted"
+      }
+    ],
+    "courseCareers": [
+      "Chemical Engineer",
+      "Materials Scientist",
+      "Industrial / Manufacturing Engineer",
+      "Environmental Engineer"
+    ],
+    "courseInterests": [
+      "Chemistry",
+      "Engineering & Technology",
+      "Manufacturing & Production",
+      "Environment & Sustainability"
+    ]
+  },
+  {
+    "name": "Advanced Diploma in Chemical Engineering",
+    "description": "Advanced Diploma in Chemical Engineering offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "1",
+    "minimumAPS": "",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Advanced Diploma",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "90128",
+    "notes": "Requires NQF Level 6 National Diploma or 360-credit Diploma in relevant field",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Chemical Engineer",
+      "Environmental Engineer",
+      "Materials Scientist",
+      "Industrial / Manufacturing Engineer"
+    ],
+    "courseInterests": [
+      "Chemistry",
+      "Engineering & Technology",
+      "Manufacturing & Production",
+      "Environment & Sustainability"
+    ]
+  },
+  {
+    "name": "Advanced Diploma in Electrical Engineering in Power Engineering",
+    "description": "Advanced Diploma in Electrical Engineering in Power Engineering offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "1",
+    "minimumAPS": "",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Advanced Diploma",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "90126",
+    "notes": "Requires NQF Level 6 National Diploma or 360-credit Diploma in relevant field",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Electrical / Electronics Engineer",
+      "Energy Engineer",
+      "Robotics / Control Systems Engineer",
+      "Telecommunications Engineer"
+    ],
+    "courseInterests": [
+      "Electronics",
+      "Engineering & Technology",
+      "Physics",
+      "Energy"
+    ]
+  },
+  {
+    "name": "Advanced Diploma in Electrical Engineering in Telecommunications",
+    "description": "Advanced Diploma in Electrical Engineering in Telecommunications offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "1",
+    "minimumAPS": "",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Advanced Diploma",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "90127",
+    "notes": "Requires NQF Level 6 National Diploma or 360-credit Diploma in relevant field",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Telecommunications Engineer",
+      "Electrical / Electronics Engineer",
+      "IT Manager / Support Specialist",
+      "Software / Systems Engineer"
+    ],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Electronics",
+      "Physics",
+      "Media"
+    ]
+  },
+  {
+    "name": "Advanced Diploma in Engineering Technology in Civil Engineering",
+    "description": "Advanced Diploma in Engineering Technology in Civil Engineering offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "1",
+    "minimumAPS": "",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Advanced Diploma",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "90142",
+    "notes": "Requires NQF Level 6 National Diploma or 360-credit Diploma in relevant field",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Civil / Structural Engineer",
+      "Transport / Roads Engineer",
+      "Quantity Surveyor / Cost Estimator",
+      "Urban / Town / Regional Planner"
+    ],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Construction & Building",
+      "Urban Planning"
+    ]
+  },
+  {
+    "name": "Advanced Diploma in Industrial Engineering",
+    "description": "Advanced Diploma in Industrial Engineering offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "1",
+    "minimumAPS": "",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Advanced Diploma",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "90134",
+    "notes": "Requires NQF Level 6 National Diploma or 360-credit Diploma in relevant field",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Industrial / Manufacturing Engineer",
+      "Operations Manager",
+      "Project Manager",
+      "Robotics / Control Systems Engineer"
+    ],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Manufacturing & Production",
+      "Leadership & Management"
+    ]
+  },
+  {
+    "name": "Advanced Diploma in Information Resource Management",
+    "description": "Advanced Diploma in Information Resource Management offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "1",
+    "minimumAPS": "",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Advanced Diploma",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "90007",
+    "notes": "Requires appropriate Diploma/National Diploma/Bachelor's in IT or ICT at NQF Level 6, or 60% of completed coursework",
+    "courseSubjects": [],
+    "courseCareers": [
+      "IT Manager / Support Specialist",
+      "Database Administrator",
+      "Data Scientist / Analyst",
+      "IT Manager / Support Specialist"
+    ],
+    "courseInterests": [
+      "Data & Analytics",
+      "Engineering & Technology",
+      "Computer Programming"
+    ]
+  },
+  {
+    "name": "Advanced Diploma in Mechanical Engineering",
+    "description": "Advanced Diploma in Mechanical Engineering offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "1",
+    "minimumAPS": "",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Advanced Diploma",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "90133",
+    "notes": "Requires NQF Level 6 National Diploma or 360-credit Diploma in relevant field",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Mechanical Engineer",
+      "Industrial / Manufacturing Engineer",
+      "Energy Engineer",
+      "Robotics / Control Systems Engineer"
+    ],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Manufacturing & Production",
+      "Physics"
+    ]
+  },
+  {
+    "name": "Advanced Diploma in Mining Engineering",
+    "description": "Advanced Diploma in Mining Engineering offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "1",
+    "minimumAPS": "",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Advanced Diploma",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "90131",
+    "notes": "Requires NQF Level 6 National Diploma or 360-credit Diploma in relevant field",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Mining / Geotechnical Engineer",
+      "Mine Surveyor / Survey Technologist",
+      "Environmental Manager / Analyst",
+      "GIS Specialist / Geomatics Engineer"
+    ],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Nature & Outdoors",
+      "Environment & Sustainability"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Applied Mathematics and Computer Science",
+    "description": "Bachelor of Science in Applied Mathematics and Computer Science offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "3",
+    "minimumAPS": "",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "98801-AMC",
+    "notes": "",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science in Applied Mathematics and Computer Science",
+        "subject": "English HL",
+        "notes": "HL or FAL required"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science in Applied Mathematics and Computer Science",
+        "subject": "English FAL",
+        "notes": "HL or FAL required"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science in Applied Mathematics and Computer Science",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": "No",
+        "courseName": "Bachelor of Science in Applied Mathematics and Computer Science",
+        "subject": "Physical Sciences",
+        "notes": "Recommended for science streams"
+      }
+    ],
+    "courseCareers": [
+      "Software Developer / Engineer",
+      "AI / Machine Learning Engineer",
+      "Data Scientist / Analyst",
+      "Researcher / Research Mathematician",
+      "Computer Scientist / Programmer"
+    ],
+    "courseInterests": [
+      "Mathematics",
+      "Computer Programming",
+      "Artificial Intelligence",
+      "Data & Analytics",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Applied Mathematics and Physics",
+    "description": "Bachelor of Science in Applied Mathematics and Physics offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "3",
+    "minimumAPS": "",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "98801-AMP",
+    "notes": "",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science in Applied Mathematics and Physics",
+        "subject": "English HL",
+        "notes": "HL or FAL required"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science in Applied Mathematics and Physics",
+        "subject": "English FAL",
+        "notes": "HL or FAL required"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science in Applied Mathematics and Physics",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": "No",
+        "courseName": "Bachelor of Science in Applied Mathematics and Physics",
+        "subject": "Physical Sciences",
+        "notes": "Recommended for science streams"
+      }
+    ],
+    "courseCareers": [
+      "Physicist / Astronomer",
+      "Researcher / Research Mathematician",
+      "Energy Engineer",
+      "Data Scientist / Analyst"
+    ],
+    "courseInterests": [
+      "Physics",
+      "Mathematics",
+      "Research & Science",
+      "Astronomy"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Applied Mathematics and Statistics",
+    "description": "Bachelor of Science in Applied Mathematics and Statistics offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "3",
+    "minimumAPS": "",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "98801-AMS",
+    "notes": "",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science in Applied Mathematics and Statistics",
+        "subject": "English HL",
+        "notes": "HL or FAL required"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science in Applied Mathematics and Statistics",
+        "subject": "English FAL",
+        "notes": "HL or FAL required"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science in Applied Mathematics and Statistics",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": "No",
+        "courseName": "Bachelor of Science in Applied Mathematics and Statistics",
+        "subject": "Physical Sciences",
+        "notes": "Recommended for science streams"
+      }
+    ],
+    "courseCareers": [
+      "Actuary / Actuarial Analyst",
+      "Data Scientist / Analyst",
+      "Researcher / Research Mathematician",
+      "Financial Analyst / Manager"
+    ],
+    "courseInterests": [
+      "Mathematics",
+      "Data & Analytics",
+      "Research & Science",
+      "Economics & Finance"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Chemistry and Applied Mathematics",
+    "description": "Bachelor of Science in Chemistry and Applied Mathematics offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "3",
+    "minimumAPS": "",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "98801-CAM",
+    "notes": "",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science in Chemistry and Applied Mathematics",
+        "subject": "English HL",
+        "notes": "HL or FAL required"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science in Chemistry and Applied Mathematics",
+        "subject": "English FAL",
+        "notes": "HL or FAL required"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science in Chemistry and Applied Mathematics",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": "No",
+        "courseName": "Bachelor of Science in Chemistry and Applied Mathematics",
+        "subject": "Physical Sciences",
+        "notes": "Recommended for science streams"
+      }
+    ],
+    "courseCareers": [
+      "Chemist / Analytical Chemist",
+      "Researcher / Research Mathematician",
+      "Laboratory Scientist",
+      "Materials Scientist"
+    ],
+    "courseInterests": [
+      "Chemistry",
+      "Mathematics",
+      "Research & Science",
+      "Biology & Life Sciences"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Chemistry and Computer Science",
+    "description": "Bachelor of Science in Chemistry and Computer Science offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "3",
+    "minimumAPS": "",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "98801-CCS",
+    "notes": "",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science in Chemistry and Computer Science",
+        "subject": "English HL",
+        "notes": "HL or FAL required"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science in Chemistry and Computer Science",
+        "subject": "English FAL",
+        "notes": "HL or FAL required"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science in Chemistry and Computer Science",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": "No",
+        "courseName": "Bachelor of Science in Chemistry and Computer Science",
+        "subject": "Physical Sciences",
+        "notes": "Recommended for science streams"
+      }
+    ],
+    "courseCareers": [
+      "Software Developer / Engineer",
+      "Chemist / Analytical Chemist",
+      "Data Scientist / Analyst",
+      "Laboratory Scientist"
+    ],
+    "courseInterests": [
+      "Chemistry",
+      "Computer Programming",
+      "Data & Analytics",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Chemistry and Information Systems",
+    "description": "Bachelor of Science in Chemistry and Information Systems offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "3",
+    "minimumAPS": "",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "98801-CIS",
+    "notes": "",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science in Chemistry and Information Systems",
+        "subject": "English HL",
+        "notes": "HL or FAL required"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science in Chemistry and Information Systems",
+        "subject": "English FAL",
+        "notes": "HL or FAL required"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science in Chemistry and Information Systems",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": "No",
+        "courseName": "Bachelor of Science in Chemistry and Information Systems",
+        "subject": "Physical Sciences",
+        "notes": "Recommended for science streams"
+      }
+    ],
+    "courseCareers": [
+      "Chemist / Analytical Chemist",
+      "IT Manager / Support Specialist",
+      "Database Administrator",
+      "Data Scientist / Analyst"
+    ],
+    "courseInterests": [
+      "Chemistry",
+      "Data & Analytics",
+      "Computer Programming",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Chemistry and Physics",
+    "description": "Bachelor of Science in Chemistry and Physics offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "3",
+    "minimumAPS": "",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "98801-CAP",
+    "notes": "",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science in Chemistry and Physics",
+        "subject": "English HL",
+        "notes": "HL or FAL required"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science in Chemistry and Physics",
+        "subject": "English FAL",
+        "notes": "HL or FAL required"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science in Chemistry and Physics",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": "No",
+        "courseName": "Bachelor of Science in Chemistry and Physics",
+        "subject": "Physical Sciences",
+        "notes": "Recommended for science streams"
+      }
+    ],
+    "courseCareers": [
+      "Chemist / Analytical Chemist",
+      "Physicist / Astronomer",
+      "Laboratory Scientist",
+      "Researcher / Research Mathematician",
+      "Materials Scientist"
+    ],
+    "courseInterests": [
+      "Chemistry",
+      "Physics",
+      "Research & Science",
+      "Mathematics"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Chemistry and Statistics",
+    "description": "Bachelor of Science in Chemistry and Statistics offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "3",
+    "minimumAPS": "",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "98801-CAS",
+    "notes": "",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science in Chemistry and Statistics",
+        "subject": "English HL",
+        "notes": "HL or FAL required"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science in Chemistry and Statistics",
+        "subject": "English FAL",
+        "notes": "HL or FAL required"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science in Chemistry and Statistics",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": "No",
+        "courseName": "Bachelor of Science in Chemistry and Statistics",
+        "subject": "Physical Sciences",
+        "notes": "Recommended for science streams"
+      }
+    ],
+    "courseCareers": [
+      "Chemist / Analytical Chemist",
+      "Actuary / Actuarial Analyst",
+      "Data Scientist / Analyst",
+      "Laboratory Scientist"
+    ],
+    "courseInterests": [
+      "Chemistry",
+      "Mathematics",
+      "Data & Analytics",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "Bachelor of Science General",
+    "description": "Bachelor of Science General offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "3",
+    "minimumAPS": "",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "98801-GEN",
+    "notes": "",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science General",
+        "subject": "English HL",
+        "notes": "HL or FAL required"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science General",
+        "subject": "English FAL",
+        "notes": "HL or FAL required"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science General",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": "No",
+        "courseName": "Bachelor of Science General",
+        "subject": "Physical Sciences",
+        "notes": "Recommended for science streams"
+      }
+    ],
+    "courseCareers": [
+      "Researcher / Research Mathematician",
+      "Laboratory Scientist",
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Environmental / Ecological Scientist"
+    ],
+    "courseInterests": [
+      "Research & Science",
+      "Biology & Life Sciences",
+      "Chemistry",
+      "Mathematics",
+      "Environment & Sustainability"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Mathematics and Applied Mathematics",
+    "description": "Bachelor of Science in Mathematics and Applied Mathematics offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "3",
+    "minimumAPS": "",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "98801-MAM",
+    "notes": "",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science in Mathematics and Applied Mathematics",
+        "subject": "English HL",
+        "notes": "HL or FAL required"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science in Mathematics and Applied Mathematics",
+        "subject": "English FAL",
+        "notes": "HL or FAL required"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science in Mathematics and Applied Mathematics",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": "No",
+        "courseName": "Bachelor of Science in Mathematics and Applied Mathematics",
+        "subject": "Physical Sciences",
+        "notes": "Recommended for science streams"
+      }
+    ],
+    "courseCareers": [
+      "Researcher / Research Mathematician",
+      "Data Scientist / Analyst",
+      "Actuary / Actuarial Analyst",
+      "Teacher (Primary / Secondary / Subject-Specific)"
+    ],
+    "courseInterests": ["Mathematics", "Data & Analytics", "Research & Science"]
+  },
+  {
+    "name": "Bachelor of Science in Mathematics and Chemistry",
+    "description": "Bachelor of Science in Mathematics and Chemistry offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "3",
+    "minimumAPS": "",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "98801-MAC",
+    "notes": "",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science in Mathematics and Chemistry",
+        "subject": "English HL",
+        "notes": "HL or FAL required"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science in Mathematics and Chemistry",
+        "subject": "English FAL",
+        "notes": "HL or FAL required"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science in Mathematics and Chemistry",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": "No",
+        "courseName": "Bachelor of Science in Mathematics and Chemistry",
+        "subject": "Physical Sciences",
+        "notes": "Recommended for science streams"
+      }
+    ],
+    "courseCareers": [
+      "Researcher / Research Mathematician",
+      "Chemist / Analytical Chemist",
+      "Laboratory Scientist",
+      "Teacher (Primary / Secondary / Subject-Specific)"
+    ],
+    "courseInterests": ["Mathematics", "Chemistry", "Research & Science"]
+  },
+  {
+    "name": "Bachelor of Science in Mathematics and Computer Science",
+    "description": "Bachelor of Science in Mathematics and Computer Science offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "3",
+    "minimumAPS": "",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "98801-MCS",
+    "notes": "",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science in Mathematics and Computer Science",
+        "subject": "English HL",
+        "notes": "HL or FAL required"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science in Mathematics and Computer Science",
+        "subject": "English FAL",
+        "notes": "HL or FAL required"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science in Mathematics and Computer Science",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": "No",
+        "courseName": "Bachelor of Science in Mathematics and Computer Science",
+        "subject": "Physical Sciences",
+        "notes": "Recommended for science streams"
+      }
+    ],
+    "courseCareers": [
+      "Software Developer / Engineer",
+      "Data Scientist / Analyst",
+      "Computer Scientist / Programmer",
+      "Researcher / Research Mathematician",
+      "AI / Machine Learning Engineer"
+    ],
+    "courseInterests": [
+      "Mathematics",
+      "Computer Programming",
+      "Artificial Intelligence",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Mathematics and Information Systems",
+    "description": "Bachelor of Science in Mathematics and Information Systems offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "3",
+    "minimumAPS": "",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "98801-MIS",
+    "notes": "",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science in Mathematics and Information Systems",
+        "subject": "English HL",
+        "notes": "HL or FAL required"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science in Mathematics and Information Systems",
+        "subject": "English FAL",
+        "notes": "HL or FAL required"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science in Mathematics and Information Systems",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": "No",
+        "courseName": "Bachelor of Science in Mathematics and Information Systems",
+        "subject": "Physical Sciences",
+        "notes": "Recommended for science streams"
+      }
+    ],
+    "courseCareers": [
+      "Data Scientist / Analyst",
+      "Database Administrator",
+      "IT Manager / Support Specialist",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Mathematics",
+      "Data & Analytics",
+      "Computer Programming"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Mathematics and Physics",
+    "description": "Bachelor of Science in Mathematics and Physics offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "3",
+    "minimumAPS": "",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "98801-MAP",
+    "notes": "",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science in Mathematics and Physics",
+        "subject": "English HL",
+        "notes": "HL or FAL required"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science in Mathematics and Physics",
+        "subject": "English FAL",
+        "notes": "HL or FAL required"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science in Mathematics and Physics",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": "No",
+        "courseName": "Bachelor of Science in Mathematics and Physics",
+        "subject": "Physical Sciences",
+        "notes": "Recommended for science streams"
+      }
+    ],
+    "courseCareers": [
+      "Physicist / Astronomer",
+      "Researcher / Research Mathematician",
+      "Energy Engineer",
+      "Teacher (Primary / Secondary / Subject-Specific)"
+    ],
+    "courseInterests": [
+      "Physics",
+      "Mathematics",
+      "Research & Science",
+      "Astronomy"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Mathematics and Statistics",
+    "description": "Bachelor of Science in Mathematics and Statistics offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "3",
+    "minimumAPS": "",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "98801-MAS",
+    "notes": "",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science in Mathematics and Statistics",
+        "subject": "English HL",
+        "notes": "HL or FAL required"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science in Mathematics and Statistics",
+        "subject": "English FAL",
+        "notes": "HL or FAL required"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science in Mathematics and Statistics",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": "No",
+        "courseName": "Bachelor of Science in Mathematics and Statistics",
+        "subject": "Physical Sciences",
+        "notes": "Recommended for science streams"
+      }
+    ],
+    "courseCareers": [
+      "Actuary / Actuarial Analyst",
+      "Data Scientist / Analyst",
+      "Researcher / Research Mathematician",
+      "Financial Analyst / Manager"
+    ],
+    "courseInterests": [
+      "Mathematics",
+      "Data & Analytics",
+      "Economics & Finance",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Statistics and Physics",
+    "description": "Bachelor of Science in Statistics and Physics offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "3",
+    "minimumAPS": "",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "98801-STP",
+    "notes": "",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science in Statistics and Physics",
+        "subject": "English HL",
+        "notes": "HL or FAL required"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science in Statistics and Physics",
+        "subject": "English FAL",
+        "notes": "HL or FAL required"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science in Statistics and Physics",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": "No",
+        "courseName": "Bachelor of Science in Statistics and Physics",
+        "subject": "Physical Sciences",
+        "notes": "Recommended for science streams"
+      }
+    ],
+    "courseCareers": [
+      "Physicist / Astronomer",
+      "Actuary / Actuarial Analyst",
+      "Data Scientist / Analyst",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Physics",
+      "Mathematics",
+      "Data & Analytics",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Computing",
+    "description": "Bachelor of Science in Computing offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "3",
+    "minimumAPS": "",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "98906",
+    "notes": "",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science in Computing",
+        "subject": "English HL",
+        "notes": "HL or FAL required"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science in Computing",
+        "subject": "English FAL",
+        "notes": "HL or FAL required"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science in Computing",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": "No",
+        "courseName": "Bachelor of Science in Computing",
+        "subject": "Physical Sciences",
+        "notes": "Recommended for science streams"
+      }
+    ],
+    "courseCareers": [
+      "Software Developer / Engineer",
+      "Computer Scientist / Programmer",
+      "AI / Machine Learning Engineer",
+      "Data Scientist / Analyst",
+      "Cybersecurity Analyst"
+    ],
+    "courseInterests": [
+      "Computer Programming",
+      "Artificial Intelligence",
+      "Data & Analytics",
+      "Engineering & Technology"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Informatics",
+    "description": "Bachelor of Science in Informatics offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "3",
+    "minimumAPS": "",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "98907",
+    "notes": "",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science in Informatics",
+        "subject": "English HL",
+        "notes": "HL or FAL required"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science in Informatics",
+        "subject": "English FAL",
+        "notes": "HL or FAL required"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": "Yes",
+        "courseName": "Bachelor of Science in Informatics",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": "No",
+        "courseName": "Bachelor of Science in Informatics",
+        "subject": "Physical Sciences",
+        "notes": "Recommended for science streams"
+      }
+    ],
+    "courseCareers": [
+      "Data Scientist / Analyst",
+      "IT Manager / Support Specialist",
+      "Software Developer / Engineer",
+      "Database Administrator",
+      "AI / Machine Learning Engineer"
+    ],
+    "courseInterests": [
+      "Data & Analytics",
+      "Computer Programming",
+      "Artificial Intelligence",
+      "Engineering & Technology"
+    ]
+  },
+  {
+    "name": "Postgraduate Diploma in Information Resource Management",
+    "description": "Postgraduate Diploma in Information Resource Management offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "1",
+    "minimumAPS": "",
+    "programType": "Postgraduate",
+    "NQFLevel": "8",
+    "qualificationType": "Postgraduate Diploma",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "90069",
+    "notes": "Requires appropriate NQF 7 qualification with minimum 60% for major(s)",
+    "courseSubjects": [],
+    "courseCareers": [
+      "IT Manager / Support Specialist",
+      "Database Administrator",
+      "Data Scientist / Analyst"
+    ],
+    "courseInterests": [
+      "Data & Analytics",
+      "Computer Programming",
+      "Leadership & Management"
+    ]
+  },
+  {
+    "name": "Bachelor of Commerce Honours in Business Informatics",
+    "description": "Bachelor of Commerce Honours in Business Informatics offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "1",
+    "minimumAPS": "",
+    "programType": "Postgraduate",
+    "NQFLevel": "8",
+    "qualificationType": "Honours Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "98450",
+    "notes": "Requires appropriate NQF 7 qualification with minimum 60% for major(s)",
+    "courseSubjects": [],
+    "courseCareers": [
+      "IT Manager / Support Specialist",
+      "Data Scientist / Analyst",
+      "Business Manager / Executive"
+    ],
+    "courseInterests": [
+      "Data & Analytics",
+      "Business & Entrepreneurship",
+      "Computer Programming"
+    ]
+  },
+  {
+    "name": "Bachelor of Engineering Technology Honours in Chemical Engineering",
+    "description": "Bachelor of Engineering Technology Honours in Chemical Engineering offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "1",
+    "minimumAPS": "",
+    "programType": "Postgraduate",
+    "NQFLevel": "8",
+    "qualificationType": "Honours Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "90155",
+    "notes": "Requires appropriate NQF 7 qualification with minimum 60% for major(s)",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Chemical Engineer",
+      "Environmental Engineer",
+      "Materials Scientist"
+    ],
+    "courseInterests": [
+      "Chemistry",
+      "Engineering & Technology",
+      "Manufacturing & Production"
+    ]
+  },
+  {
+    "name": "Bachelor of Engineering Technology Honours in Electronic Engineering",
+    "description": "Bachelor of Engineering Technology Honours in Electronic Engineering offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "1",
+    "minimumAPS": "",
+    "programType": "Postgraduate",
+    "NQFLevel": "8",
+    "qualificationType": "Honours Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "90156",
+    "notes": "Requires appropriate NQF 7 qualification with minimum 60% for major(s)",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Electrical / Electronics Engineer",
+      "Robotics / Control Systems Engineer",
+      "Telecommunications Engineer"
+    ],
+    "courseInterests": ["Electronics", "Engineering & Technology", "Physics"]
+  },
+  {
+    "name": "Bachelor of Engineering Technology Honours in Industrial Engineering",
+    "description": "Bachelor of Engineering Technology Honours in Industrial Engineering offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "1",
+    "minimumAPS": "",
+    "programType": "Postgraduate",
+    "NQFLevel": "8",
+    "qualificationType": "Honours Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "90154",
+    "notes": "Requires appropriate NQF 7 qualification with minimum 60% for major(s)",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Industrial / Manufacturing Engineer",
+      "Operations Manager",
+      "Project Manager"
+    ],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Manufacturing & Production",
+      "Leadership & Management"
+    ]
+  },
+  {
+    "name": "Bachelor of Engineering Technology Honours in Mechanical Engineering",
+    "description": "Bachelor of Engineering Technology Honours in Mechanical Engineering offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "1",
+    "minimumAPS": "",
+    "programType": "Postgraduate",
+    "NQFLevel": "8",
+    "qualificationType": "Honours Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "90151",
+    "notes": "Requires appropriate NQF 7 qualification with minimum 60% for major(s)",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Mechanical Engineer",
+      "Energy Engineer",
+      "Industrial / Manufacturing Engineer"
+    ],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Manufacturing & Production",
+      "Physics"
+    ]
+  },
+  {
+    "name": "Bachelor of Engineering Technology Honours in Power Engineering",
+    "description": "Bachelor of Engineering Technology Honours in Power Engineering offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "1",
+    "minimumAPS": "",
+    "programType": "Postgraduate",
+    "NQFLevel": "8",
+    "qualificationType": "Honours Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "90153",
+    "notes": "Requires appropriate NQF 7 qualification with minimum 60% for major(s)",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Energy Engineer",
+      "Electrical / Electronics Engineer",
+      "Robotics / Control Systems Engineer"
+    ],
+    "courseInterests": ["Electronics", "Engineering & Technology", "Physics"]
+  },
+  {
+    "name": "Bachelor of Engineering Technology Honours in Structural Engineering",
+    "description": "Bachelor of Engineering Technology Honours in Structural Engineering offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "1",
+    "minimumAPS": "",
+    "programType": "Postgraduate",
+    "NQFLevel": "8",
+    "qualificationType": "Honours Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "90152",
+    "notes": "Requires appropriate NQF 7 qualification with minimum 60% for major(s)",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Civil / Structural Engineer",
+      "Quantity Surveyor / Cost Estimator",
+      "Transport / Roads Engineer"
+    ],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Construction & Building",
+      "Urban Planning"
+    ]
+  },
+  {
+    "name": "Bachelor of Engineering Technology Honours in Water Engineering",
+    "description": "Bachelor of Engineering Technology Honours in Water Engineering offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "1",
+    "minimumAPS": "",
+    "programType": "Postgraduate",
+    "NQFLevel": "8",
+    "qualificationType": "Honours Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "90150",
+    "notes": "Requires appropriate NQF 7 qualification with minimum 60% for major(s)",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Civil / Structural Engineer",
+      "Waste & Water Resource Manager",
+      "Environmental Engineer"
+    ],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Environment & Sustainability",
+      "Construction & Building"
+    ]
+  },
+  {
+    "name": "Bachelor of Science Honours in Applied Mathematics",
+    "description": "Bachelor of Science Honours in Applied Mathematics offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "1",
+    "minimumAPS": "",
+    "programType": "Postgraduate",
+    "NQFLevel": "8",
+    "qualificationType": "Honours Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "98921",
+    "notes": "Requires appropriate NQF 7 qualification with minimum 60% for major(s)",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Researcher / Research Mathematician",
+      "Data Scientist / Analyst",
+      "Actuary / Actuarial Analyst"
+    ],
+    "courseInterests": ["Mathematics", "Data & Analytics", "Research & Science"]
+  },
+  {
+    "name": "Bachelor of Science Honours in Astronomy",
+    "description": "Bachelor of Science Honours in Astronomy offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "1",
+    "minimumAPS": "",
+    "programType": "Postgraduate",
+    "NQFLevel": "8",
+    "qualificationType": "Honours Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "98920",
+    "notes": "Requires appropriate NQF 7 qualification with minimum 60% for major(s)",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Physicist / Astronomer",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": ["Astronomy", "Physics", "Research & Science"]
+  },
+  {
+    "name": "Bachelor of Science Honours in Chemistry",
+    "description": "Bachelor of Science Honours in Chemistry offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "1",
+    "minimumAPS": "",
+    "programType": "Postgraduate",
+    "NQFLevel": "8",
+    "qualificationType": "Honours Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "98919",
+    "notes": "Requires appropriate NQF 7 qualification with minimum 60% for major(s)",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Chemist / Analytical Chemist",
+      "Laboratory Scientist",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Chemistry",
+      "Research & Science",
+      "Biology & Life Sciences"
+    ]
+  },
+  {
+    "name": "Bachelor of Science Honours in Computing",
+    "description": "Bachelor of Science Honours in Computing offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "1",
+    "minimumAPS": "",
+    "programType": "Postgraduate",
+    "NQFLevel": "8",
+    "qualificationType": "Honours Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "98908",
+    "notes": "Requires appropriate NQF 7 qualification with minimum 60% for major(s)",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Software Developer / Engineer",
+      "Computer Scientist / Programmer",
+      "AI / Machine Learning Engineer",
+      "Data Scientist / Analyst"
+    ],
+    "courseInterests": [
+      "Computer Programming",
+      "Artificial Intelligence",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "name": "Bachelor of Science Honours in Mathematics",
+    "description": "Bachelor of Science Honours in Mathematics offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "1",
+    "minimumAPS": "",
+    "programType": "Postgraduate",
+    "NQFLevel": "8",
+    "qualificationType": "Honours Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "98923",
+    "notes": "Requires appropriate NQF 7 qualification with minimum 60% for major(s)",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Researcher / Research Mathematician",
+      "Data Scientist / Analyst",
+      "Teacher (Primary / Secondary / Subject-Specific)"
+    ],
+    "courseInterests": [
+      "Mathematics",
+      "Research & Science",
+      "Education & Teaching"
+    ]
+  },
+  {
+    "name": "Bachelor of Science Honours in Physics",
+    "description": "Bachelor of Science Honours in Physics offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "1",
+    "minimumAPS": "",
+    "programType": "Postgraduate",
+    "NQFLevel": "8",
+    "qualificationType": "Honours Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "98918",
+    "notes": "Requires appropriate NQF 7 qualification with minimum 60% for major(s)",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Physicist / Astronomer",
+      "Researcher / Research Mathematician",
+      "Energy Engineer"
+    ],
+    "courseInterests": ["Physics", "Research & Science", "Astronomy"]
+  },
+  {
+    "name": "Bachelor of Science Honours in Statistics",
+    "description": "Bachelor of Science Honours in Statistics offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "1",
+    "minimumAPS": "",
+    "programType": "Postgraduate",
+    "NQFLevel": "8",
+    "qualificationType": "Honours Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "98922",
+    "notes": "Requires appropriate NQF 7 qualification with minimum 60% for major(s)",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Actuary / Actuarial Analyst",
+      "Data Scientist / Analyst",
+      "Researcher / Research Mathematician",
+      "Financial Analyst / Manager"
+    ],
+    "courseInterests": [
+      "Mathematics",
+      "Data & Analytics",
+      "Economics & Finance"
+    ]
+  },
+  {
+    "name": "Master of Engineering",
+    "description": "Master of Engineering offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "2",
+    "minimumAPS": "",
+    "programType": "Postgraduate",
+    "NQFLevel": "9",
+    "qualificationType": "Master's Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "90121",
+    "notes": "Requires Honours/PGDip/4-year BSc with avg 60%; supervisor availability required",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Mechanical Engineer",
+      "Civil / Structural Engineer",
+      "Electrical / Electronics Engineer",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Research & Science",
+      "Manufacturing & Production"
+    ]
+  },
+  {
+    "name": "Master of Science in Applied Mathematics",
+    "description": "Master of Science in Applied Mathematics offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "2",
+    "minimumAPS": "",
+    "programType": "Postgraduate",
+    "NQFLevel": "9",
+    "qualificationType": "Master's Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "98971",
+    "notes": "Requires Honours/PGDip/4-year BSc with avg 60%; supervisor availability required",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Researcher / Research Mathematician",
+      "Data Scientist / Analyst",
+      "Actuary / Actuarial Analyst"
+    ],
+    "courseInterests": ["Mathematics", "Research & Science", "Data & Analytics"]
+  },
+  {
+    "name": "Master of Science in Astronomy",
+    "description": "Master of Science in Astronomy offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "2",
+    "minimumAPS": "",
+    "programType": "Postgraduate",
+    "NQFLevel": "9",
+    "qualificationType": "Master's Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "98973",
+    "notes": "Requires Honours/PGDip/4-year BSc with avg 60%; supervisor availability required",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Physicist / Astronomer",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": ["Astronomy", "Physics", "Research & Science"]
+  },
+  {
+    "name": "Master of Science in Chemistry",
+    "description": "Master of Science in Chemistry offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "2",
+    "minimumAPS": "",
+    "programType": "Postgraduate",
+    "NQFLevel": "9",
+    "qualificationType": "Master's Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "98975",
+    "notes": "Requires Honours/PGDip/4-year BSc with avg 60%; supervisor availability required",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Chemist / Analytical Chemist",
+      "Laboratory Scientist",
+      "Researcher / Research Mathematician",
+      "Materials Scientist"
+    ],
+    "courseInterests": [
+      "Chemistry",
+      "Research & Science",
+      "Biology & Life Sciences"
+    ]
+  },
+  {
+    "name": "Master of Science in Computing",
+    "description": "Master of Science in Computing offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "2",
+    "minimumAPS": "",
+    "programType": "Postgraduate",
+    "NQFLevel": "9",
+    "qualificationType": "Master's Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "98961",
+    "notes": "Requires Honours/PGDip/4-year BSc with avg 60%; supervisor availability required",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Software Developer / Engineer",
+      "Computer Scientist / Programmer",
+      "AI / Machine Learning Engineer",
+      "Data Scientist / Analyst"
+    ],
+    "courseInterests": [
+      "Computer Programming",
+      "Artificial Intelligence",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "Master of Science in Information Technology Management",
+    "description": "Master of Science in Information Technology Management offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "2",
+    "minimumAPS": "",
+    "programType": "Postgraduate",
+    "NQFLevel": "9",
+    "qualificationType": "Master's Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "90157",
+    "notes": "Requires Honours/PGDip/4-year BSc with avg 60%; supervisor availability required",
+    "courseSubjects": [],
+    "courseCareers": [
+      "IT Manager / Support Specialist",
+      "Data Scientist / Analyst",
+      "Business Manager / Executive"
+    ],
+    "courseInterests": [
+      "Data & Analytics",
+      "Leadership & Management",
+      "Computer Programming"
+    ]
+  },
+  {
+    "name": "Master of Science in Mathematics",
+    "description": "Master of Science in Mathematics offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "2",
+    "minimumAPS": "",
+    "programType": "Postgraduate",
+    "NQFLevel": "9",
+    "qualificationType": "Master's Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "98977",
+    "notes": "Requires Honours/PGDip/4-year BSc with avg 60%; supervisor availability required",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Researcher / Research Mathematician",
+      "Data Scientist / Analyst",
+      "Teacher (Primary / Secondary / Subject-Specific)"
+    ],
+    "courseInterests": [
+      "Mathematics",
+      "Research & Science",
+      "Education & Teaching"
+    ]
+  },
+  {
+    "name": "Master of Science in Physics",
+    "description": "Master of Science in Physics offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "2",
+    "minimumAPS": "",
+    "programType": "Postgraduate",
+    "NQFLevel": "9",
+    "qualificationType": "Master's Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "98980",
+    "notes": "Requires Honours/PGDip/4-year BSc with avg 60%; supervisor availability required",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Physicist / Astronomer",
+      "Energy Engineer",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": ["Physics", "Research & Science", "Astronomy"]
+  },
+  {
+    "name": "Master of Science in Statistics",
+    "description": "Master of Science in Statistics offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "2",
+    "minimumAPS": "",
+    "programType": "Postgraduate",
+    "NQFLevel": "9",
+    "qualificationType": "Master's Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "98982",
+    "notes": "Requires Honours/PGDip/4-year BSc with avg 60%; supervisor availability required",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Actuary / Actuarial Analyst",
+      "Data Scientist / Analyst",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Mathematics",
+      "Data & Analytics",
+      "Economics & Finance"
+    ]
+  },
+  {
+    "name": "Master of Science in Chemistry Education",
+    "description": "Master of Science in Chemistry Education offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "2",
+    "minimumAPS": "",
+    "programType": "Postgraduate",
+    "NQFLevel": "9",
+    "qualificationType": "Master's Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "98963",
+    "notes": "Requires Honours/PGDip/4-year BSc with avg 60%; supervisor availability required",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Curriculum Developer",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Chemistry",
+      "Education & Teaching",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "Master of Science in Computing Education",
+    "description": "Master of Science in Computing Education offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "2",
+    "minimumAPS": "",
+    "programType": "Postgraduate",
+    "NQFLevel": "9",
+    "qualificationType": "Master's Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "98964",
+    "notes": "Requires Honours/PGDip/4-year BSc with avg 60%; supervisor availability required",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Curriculum Developer",
+      "Software Developer / Engineer"
+    ],
+    "courseInterests": [
+      "Computer Programming",
+      "Education & Teaching",
+      "Artificial Intelligence"
+    ]
+  },
+  {
+    "name": "Master of Science in Life Science Education",
+    "description": "Master of Science in Life Science Education offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "2",
+    "minimumAPS": "",
+    "programType": "Postgraduate",
+    "NQFLevel": "9",
+    "qualificationType": "Master's Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "98965",
+    "notes": "Requires Honours/PGDip/4-year BSc with avg 60%; supervisor availability required",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Curriculum Developer",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Education & Teaching",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "Master of Science in Mathematics Education",
+    "description": "Master of Science in Mathematics Education offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "2",
+    "minimumAPS": "",
+    "programType": "Postgraduate",
+    "NQFLevel": "9",
+    "qualificationType": "Master's Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "98966",
+    "notes": "Requires Honours/PGDip/4-year BSc with avg 60%; supervisor availability required",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Curriculum Developer",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Mathematics",
+      "Education & Teaching",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "Master of Science in Physics Education",
+    "description": "Master of Science in Physics Education offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "2",
+    "minimumAPS": "",
+    "programType": "Postgraduate",
+    "NQFLevel": "9",
+    "qualificationType": "Master's Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "98967",
+    "notes": "Requires Honours/PGDip/4-year BSc with avg 60%; supervisor availability required",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Curriculum Developer",
+      "Physicist / Astronomer"
+    ],
+    "courseInterests": ["Physics", "Education & Teaching", "Research & Science"]
+  },
+  {
+    "name": "Master of Science in Science Education",
+    "description": "Master of Science in Science Education offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "2",
+    "minimumAPS": "",
+    "programType": "Postgraduate",
+    "NQFLevel": "9",
+    "qualificationType": "Master's Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "98968",
+    "notes": "Requires Honours/PGDip/4-year BSc with avg 60%; supervisor availability required",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Curriculum Developer",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Research & Science",
+      "Education & Teaching",
+      "Biology & Life Sciences"
+    ]
+  },
+  {
+    "name": "Master of Science in Statistics Education",
+    "description": "Master of Science in Statistics Education offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "2",
+    "minimumAPS": "",
+    "programType": "Postgraduate",
+    "NQFLevel": "9",
+    "qualificationType": "Master's Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "98969",
+    "notes": "Requires Honours/PGDip/4-year BSc with avg 60%; supervisor availability required",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Curriculum Developer",
+      "Actuary / Actuarial Analyst"
+    ],
+    "courseInterests": [
+      "Mathematics",
+      "Data & Analytics",
+      "Education & Teaching"
+    ]
+  },
+  {
+    "name": "Master of Science in Technology Education",
+    "description": "Master of Science in Technology Education offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "2",
+    "minimumAPS": "",
+    "programType": "Postgraduate",
+    "NQFLevel": "9",
+    "qualificationType": "Master's Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "98970",
+    "notes": "Requires Honours/PGDip/4-year BSc with avg 60%; supervisor availability required",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Curriculum Developer",
+      "Industrial / Manufacturing Engineer"
+    ],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Education & Teaching",
+      "Manufacturing & Production"
+    ]
+  },
+  {
+    "name": "Doctor of Philosophy in Applied Mathematics",
+    "description": "Doctor of Philosophy in Applied Mathematics offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "3",
+    "minimumAPS": "",
+    "programType": "Postgraduate",
+    "NQFLevel": "10",
+    "qualificationType": "Doctoral Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "98972",
+    "notes": "Requires appropriate Master's degree; supervisor availability required",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Researcher / Research Mathematician",
+      "Data Scientist / Analyst",
+      "Teacher (Primary / Secondary / Subject-Specific)"
+    ],
+    "courseInterests": ["Mathematics", "Research & Science", "Data & Analytics"]
+  },
+  {
+    "name": "Doctor of Philosophy in Astronomy",
+    "description": "Doctor of Philosophy in Astronomy offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "3",
+    "minimumAPS": "",
+    "programType": "Postgraduate",
+    "NQFLevel": "10",
+    "qualificationType": "Doctoral Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "98974",
+    "notes": "Requires appropriate Master's degree; supervisor availability required",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Physicist / Astronomer",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": ["Astronomy", "Physics", "Research & Science"]
+  },
+  {
+    "name": "Doctor of Philosophy in Chemistry",
+    "description": "Doctor of Philosophy in Chemistry offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "3",
+    "minimumAPS": "",
+    "programType": "Postgraduate",
+    "NQFLevel": "10",
+    "qualificationType": "Doctoral Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "98976",
+    "notes": "Requires appropriate Master's degree; supervisor availability required",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Chemist / Analytical Chemist",
+      "Researcher / Research Mathematician",
+      "Materials Scientist"
+    ],
+    "courseInterests": [
+      "Chemistry",
+      "Research & Science",
+      "Biology & Life Sciences"
+    ]
+  },
+  {
+    "name": "Doctor of Philosophy in Computer Science",
+    "description": "Doctor of Philosophy in Computer Science offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "3",
+    "minimumAPS": "",
+    "programType": "Postgraduate",
+    "NQFLevel": "10",
+    "qualificationType": "Doctoral Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "98803",
+    "notes": "Requires appropriate Master's degree; supervisor availability required",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Computer Scientist / Programmer",
+      "AI / Machine Learning Engineer",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Computer Programming",
+      "Artificial Intelligence",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "Doctor of Philosophy in Engineering",
+    "description": "Doctor of Philosophy in Engineering offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "3",
+    "minimumAPS": "",
+    "programType": "Postgraduate",
+    "NQFLevel": "10",
+    "qualificationType": "Doctoral Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "90179",
+    "notes": "Requires appropriate Master's degree; supervisor availability required",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Civil / Structural Engineer",
+      "Mechanical Engineer",
+      "Electrical / Electronics Engineer",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Research & Science",
+      "Manufacturing & Production"
+    ]
+  },
+  {
+    "name": "Doctor of Philosophy in Information Systems",
+    "description": "Doctor of Philosophy in Information Systems offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "3",
+    "minimumAPS": "",
+    "programType": "Postgraduate",
+    "NQFLevel": "10",
+    "qualificationType": "Doctoral Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "98804",
+    "notes": "Requires appropriate Master's degree; supervisor availability required",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Data Scientist / Analyst",
+      "IT Manager / Support Specialist",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Data & Analytics",
+      "Computer Programming",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "Doctor of Philosophy in Mathematics",
+    "description": "Doctor of Philosophy in Mathematics offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "3",
+    "minimumAPS": "",
+    "programType": "Postgraduate",
+    "NQFLevel": "10",
+    "qualificationType": "Doctoral Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "98979",
+    "notes": "Requires appropriate Master's degree; supervisor availability required",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Researcher / Research Mathematician",
+      "Data Scientist / Analyst",
+      "Teacher (Primary / Secondary / Subject-Specific)"
+    ],
+    "courseInterests": [
+      "Mathematics",
+      "Research & Science",
+      "Education & Teaching"
+    ]
+  },
+  {
+    "name": "Doctor of Philosophy in Physics",
+    "description": "Doctor of Philosophy in Physics offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "3",
+    "minimumAPS": "",
+    "programType": "Postgraduate",
+    "NQFLevel": "10",
+    "qualificationType": "Doctoral Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "98981",
+    "notes": "Requires appropriate Master's degree; supervisor availability required",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Physicist / Astronomer",
+      "Energy Engineer",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": ["Physics", "Research & Science", "Astronomy"]
+  },
+  {
+    "name": "Doctor of Philosophy in Statistics",
+    "description": "Doctor of Philosophy in Statistics offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "3",
+    "minimumAPS": "",
+    "programType": "Postgraduate",
+    "NQFLevel": "10",
+    "qualificationType": "Doctoral Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "98984",
+    "notes": "Requires appropriate Master's degree; supervisor availability required",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Actuary / Actuarial Analyst",
+      "Data Scientist / Analyst",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": ["Mathematics", "Data & Analytics", "Research & Science"]
+  },
+  {
+    "name": "Doctor of Philosophy in Science, Engineering and Technology",
+    "description": "Doctor of Philosophy in Science, Engineering and Technology offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "3",
+    "minimumAPS": "",
+    "programType": "Postgraduate",
+    "NQFLevel": "10",
+    "qualificationType": "Doctoral Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "90040-SET",
+    "notes": "Requires appropriate Master's degree; supervisor availability required",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Researcher / Research Mathematician",
+      "Civil / Structural Engineer",
+      "Chemical Engineer"
+    ],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Research & Science",
+      "Environment & Sustainability"
+    ]
+  },
+  {
+    "name": "Doctor of Philosophy in Statistics Education",
+    "description": "Doctor of Philosophy in Statistics Education offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "3",
+    "minimumAPS": "",
+    "programType": "Postgraduate",
+    "NQFLevel": "10",
+    "qualificationType": "Doctoral Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "90040-STA",
+    "notes": "Requires appropriate Master's degree; supervisor availability required",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Curriculum Developer",
+      "Actuary / Actuarial Analyst"
+    ],
+    "courseInterests": [
+      "Mathematics",
+      "Data & Analytics",
+      "Education & Teaching"
+    ]
+  },
+  {
+    "name": "Doctor of Philosophy in Technology Education",
+    "description": "Doctor of Philosophy in Technology Education offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "3",
+    "minimumAPS": "",
+    "programType": "Postgraduate",
+    "NQFLevel": "10",
+    "qualificationType": "Doctoral Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "90040-TEC",
+    "notes": "Requires appropriate Master's degree; supervisor availability required",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Curriculum Developer",
+      "Industrial / Manufacturing Engineer"
+    ],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Education & Teaching",
+      "Manufacturing & Production"
+    ]
+  },
+  {
+    "name": "Doctor of Philosophy in Astronomy Education",
+    "description": "Doctor of Philosophy in Astronomy Education offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "3",
+    "minimumAPS": "",
+    "programType": "Postgraduate",
+    "NQFLevel": "10",
+    "qualificationType": "Doctoral Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "90040-AST",
+    "notes": "Requires appropriate Master's degree; supervisor availability required",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Curriculum Developer",
+      "Physicist / Astronomer"
+    ],
+    "courseInterests": ["Astronomy", "Physics", "Education & Teaching"]
+  },
+  {
+    "name": "Doctor of Philosophy in Chemistry Education",
+    "description": "Doctor of Philosophy in Chemistry Education offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "3",
+    "minimumAPS": "",
+    "programType": "Postgraduate",
+    "NQFLevel": "10",
+    "qualificationType": "Doctoral Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "90040-CHE",
+    "notes": "Requires appropriate Master's degree; supervisor availability required",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Curriculum Developer",
+      "Chemist / Analytical Chemist"
+    ],
+    "courseInterests": [
+      "Chemistry",
+      "Education & Teaching",
+      "Biology & Life Sciences"
+    ]
+  },
+  {
+    "name": "Doctor of Philosophy in Computing Education",
+    "description": "Doctor of Philosophy in Computing Education offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "3",
+    "minimumAPS": "",
+    "programType": "Postgraduate",
+    "NQFLevel": "10",
+    "qualificationType": "Doctoral Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "90040-COM",
+    "notes": "Requires appropriate Master's degree; supervisor availability required",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Curriculum Developer",
+      "Software Developer / Engineer"
+    ],
+    "courseInterests": [
+      "Computer Programming",
+      "Education & Teaching",
+      "Artificial Intelligence"
+    ]
+  },
+  {
+    "name": "Doctor of Philosophy in Life Sciences Education",
+    "description": "Doctor of Philosophy in Life Sciences Education offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "3",
+    "minimumAPS": "",
+    "programType": "Postgraduate",
+    "NQFLevel": "10",
+    "qualificationType": "Doctoral Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "90040-LIF",
+    "notes": "Requires appropriate Master's degree; supervisor availability required",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Curriculum Developer",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Education & Teaching",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "Doctor of Philosophy in Mathematics Education",
+    "description": "Doctor of Philosophy in Mathematics Education offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "3",
+    "minimumAPS": "",
+    "programType": "Postgraduate",
+    "NQFLevel": "10",
+    "qualificationType": "Doctoral Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "90040-MAT",
+    "notes": "Requires appropriate Master's degree; supervisor availability required",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Curriculum Developer",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Mathematics",
+      "Education & Teaching",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "Doctor of Philosophy in Physics Education",
+    "description": "Doctor of Philosophy in Physics Education offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "3",
+    "minimumAPS": "",
+    "programType": "Postgraduate",
+    "NQFLevel": "10",
+    "qualificationType": "Doctoral Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "90040-PHY",
+    "notes": "Requires appropriate Master's degree; supervisor availability required",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Curriculum Developer",
+      "Physicist / Astronomer"
+    ],
+    "courseInterests": ["Physics", "Education & Teaching", "Astronomy"]
+  },
+  {
+    "name": "Doctor of Philosophy in Science Education",
+    "description": "Doctor of Philosophy in Science Education offered by UNISA's College of Science, Engineering and Technology (CSET) via distance learning.",
+    "yearOfStudy": "3",
+    "minimumAPS": "",
+    "programType": "Postgraduate",
+    "NQFLevel": "10",
+    "qualificationType": "Doctoral Degree",
+    "varsity": "unisa",
+    "faculty": "College of Science, Engineering and Technology",
+    "qualificationCode": "90040-SCE",
+    "notes": "Requires appropriate Master's degree; supervisor availability required",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Curriculum Developer",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Research & Science",
+      "Education & Teaching",
+      "Environment & Sustainability"
+    ]
+  }
+]

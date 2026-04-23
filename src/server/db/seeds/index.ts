@@ -8,3 +8,4 @@ export { default as provinces } from "./provinces";
 export { default as cities } from "./cities";
 export { default as interest } from "./interest";
 export { default as career } from "./career";
+export { default as varsityCities } from "./varsity-cities";

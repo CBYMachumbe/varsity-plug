@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import {
   Palette,
   Code,
@@ -18,6 +18,12 @@ import {
   Pen,
   Dumbbell,
   Theater,
+  Star,
+  Book,
+  Clock,
+  Wrench,
+  Users,
+  Building,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
@@ -40,6 +46,12 @@ const iconMap = {
   Pen,
   Dumbbell,
   Theater,
+  Star,
+  Book,
+  Clock,
+  Wrench,
+  Users,
+  Building,
 };
 
 interface InterestsStepProps {
@@ -63,9 +75,16 @@ export function InterestsStep({
       const updated = prev.includes(id)
         ? prev.filter((i) => i !== id)
         : [...prev, id];
-      onUpdate(updated);
+
       return updated;
     });
+  };
+
+  const handleNext = () => {
+    if (interests.length >= 3) {
+      onUpdate(interests);
+      onNext();
+    }
   };
 
   if (!interestsData) {
@@ -179,7 +198,7 @@ export function InterestsStep({
           Back
         </Button>
         <Button
-          onClick={onNext}
+          onClick={handleNext}
           disabled={interests.length < 3}
           className="flex-1 rounded-xl font-semibold"
         >

@@ -90,6 +90,6 @@ export const userPreferenceRouter = createTRPCRouter({
         eq(userPreference.userId, ctx.session.user.id),
     });
 
-    return preferences;
+    return preferences || null;
   }),
 });

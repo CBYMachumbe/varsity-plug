@@ -1,4 +1,4 @@
-import { decimal, boolean, varchar, int } from "drizzle-orm/mysql-core";
+import { decimal, boolean, varchar, int, text } from "drizzle-orm/mysql-core";
 import { createTable } from "@/lib/drizzle-helpers";
 import varsities from "./varsities";
 import faculty from "./faculty";
@@ -13,6 +13,7 @@ const courses = createTable("course", {
     .primaryKey()
     .$defaultFn(() => crypto.randomUUID()),
   name: varchar("name", { length: 255 }).notNull(),
+  description: text("description"),
   minimumAPS: decimal("minimum_aps").notNull(),
   programType: varchar("program_type", { length: 255 }).notNull(),
   nqfLevel: varchar("nqf_level", { length: 3 }).notNull(),
@@ -89,16 +90,19 @@ export const courseCareersRelations = relations(courseCareers, ({ one }) => ({
   }),
 }));
 
-export const courseInterestsRelations = relations(courseInterests, ({ one }) => ({
-  course: one(courses, {
-    fields: [courseInterests.courseId],
-    references: [courses.courseId],
+export const courseInterestsRelations = relations(
+  courseInterests,
+  ({ one }) => ({
+    course: one(courses, {
+      fields: [courseInterests.courseId],
+      references: [courses.courseId],
+    }),
+    interest: one(interest, {
+      fields: [courseInterests.interestId],
+      references: [interest.interestId],
+    }),
   }),
-  interest: one(interest, {
-    fields: [courseInterests.interestId],
-    references: [interest.interestId],
-  }),
-}));
+);
 
 export const courseRelations = relations(courses, ({ one, many }) => ({
   varsity: one(varsities, {

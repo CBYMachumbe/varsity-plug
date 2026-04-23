@@ -1,0 +1,4497 @@
+[
+  {
+    "name": "BAgric in Agribusiness Management",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "25",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Agriculture, Land & Environmental Sciences",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BAgric in Agribusiness Management",
+        "subject": "English HL",
+        "notes": "English OR Afrikaans HL or FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BAgric in Agribusiness Management",
+        "subject": "English FAL",
+        "notes": "English OR Afrikaans HL or FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BAgric in Agribusiness Management",
+        "subject": "Afrikaans HL",
+        "notes": "English OR Afrikaans HL or FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BAgric in Agribusiness Management",
+        "subject": "Afrikaans FAL",
+        "notes": "English OR Afrikaans HL or FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BAgric in Agribusiness Management",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BAgric in Agribusiness Management",
+        "subject": "Physical Sciences",
+        "notes": "Physics and Chemistry"
+      }
+    ],
+    "courseCareers": [
+      "Business Manager / Executive",
+      "Financial Analyst / Manager",
+      "Management Consultant",
+      "Procurement & Supply Chain Manager",
+      "Environmental Manager / Analyst"
+    ],
+    "courseInterests": [
+      "Business & Entrepreneurship",
+      "Economics & Finance",
+      "Environment & Sustainability",
+      "Nature & Outdoors",
+      "Leadership & Management"
+    ]
+  },
+  {
+    "name": "BScAgric in Agricultural Economics",
+    "description": "Fields: Agricultural Economic Analysis; Agricultural Economic Analysis and Management; Agricultural Economic Analysis and Management with Food Science; Agricultural Economics with Food Science",
+    "yearOfStudy": "4",
+    "minimumAPS": "25",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Agriculture, Land & Environmental Sciences",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BScAgric in Agricultural Economics",
+        "subject": "English HL",
+        "notes": "English OR Afrikaans HL or FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BScAgric in Agricultural Economics",
+        "subject": "English FAL",
+        "notes": "English OR Afrikaans HL or FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BScAgric in Agricultural Economics",
+        "subject": "Afrikaans HL",
+        "notes": "English OR Afrikaans HL or FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BScAgric in Agricultural Economics",
+        "subject": "Afrikaans FAL",
+        "notes": "English OR Afrikaans HL or FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BScAgric in Agricultural Economics",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BScAgric in Agricultural Economics",
+        "subject": "Physical Sciences",
+        "notes": "Physics and Chemistry"
+      }
+    ],
+    "courseCareers": [
+      "Financial Analyst / Manager",
+      "Policy Analyst / Researcher",
+      "Researcher / Research Mathematician",
+      "Business Manager / Executive",
+      "Environmental Manager / Analyst"
+    ],
+    "courseInterests": [
+      "Economics & Finance",
+      "Research & Science",
+      "Environment & Sustainability",
+      "Business & Entrepreneurship",
+      "Nature & Outdoors"
+    ]
+  },
+  {
+    "name": "BAgric in Agricultural Production and Management: Elsenburg",
+    "description": "Offered in collaboration with Elsenburg Agricultural Training Institute; students reside on Elsenburg campus. Fields: Animal Production; Cellar Management; Cellar Technology; Extension and Animal Production; Extension and Plant Production; Plant Production; Plant and Animal Production. Phone Elsenburg: 021 808 5451",
+    "yearOfStudy": "3",
+    "minimumAPS": "22",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Agriculture, Land & Environmental Sciences",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BAgric in Agricultural Production and Management: Elsenburg",
+        "subject": "English HL",
+        "notes": "English OR Afrikaans HL or FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BAgric in Agricultural Production and Management: Elsenburg",
+        "subject": "English FAL",
+        "notes": "English OR Afrikaans HL or FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BAgric in Agricultural Production and Management: Elsenburg",
+        "subject": "Afrikaans HL",
+        "notes": "English OR Afrikaans HL or FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BAgric in Agricultural Production and Management: Elsenburg",
+        "subject": "Afrikaans FAL",
+        "notes": "English OR Afrikaans HL or FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BAgric in Agricultural Production and Management: Elsenburg",
+        "subject": "Mathematics",
+        "notes": "Mathematics 50% OR Mathematical Literacy 60%"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BAgric in Agricultural Production and Management: Elsenburg",
+        "subject": "Mathematical Literacy",
+        "notes": "Mathematics 50% OR Mathematical Literacy 60%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BAgric in Agricultural Production and Management: Elsenburg",
+        "subject": "Physical Sciences",
+        "notes": "Phys Sci OR Life Sci OR Agricultural Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BAgric in Agricultural Production and Management: Elsenburg",
+        "subject": "Life Sciences",
+        "notes": "Phys Sci OR Life Sci OR Agricultural Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BAgric in Agricultural Production and Management: Elsenburg",
+        "subject": "Agricultural Sciences",
+        "notes": "Phys Sci OR Life Sci OR Agricultural Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Environmental Manager / Analyst",
+      "Business Manager / Executive",
+      "Nature Conservationist / Ecologist",
+      "Operations Manager",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Nature & Outdoors",
+      "Environment & Sustainability",
+      "Biology & Life Sciences",
+      "Business & Entrepreneurship",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "BScAgric in Animal Production Systems",
+    "description": "Field: Animal Science",
+    "yearOfStudy": "4",
+    "minimumAPS": "25",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Agriculture, Land & Environmental Sciences",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BScAgric in Animal Production Systems",
+        "subject": "English HL",
+        "notes": "English OR Afrikaans HL or FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BScAgric in Animal Production Systems",
+        "subject": "English FAL",
+        "notes": "English OR Afrikaans HL or FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BScAgric in Animal Production Systems",
+        "subject": "Afrikaans HL",
+        "notes": "English OR Afrikaans HL or FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BScAgric in Animal Production Systems",
+        "subject": "Afrikaans FAL",
+        "notes": "English OR Afrikaans HL or FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BScAgric in Animal Production Systems",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BScAgric in Animal Production Systems",
+        "subject": "Physical Sciences",
+        "notes": "Physics and Chemistry"
+      }
+    ],
+    "courseCareers": [
+      "Environmental Manager / Analyst",
+      "Researcher / Research Mathematician",
+      "Business Manager / Executive",
+      "Nature Conservationist / Ecologist",
+      "Operations Manager"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Nature & Outdoors",
+      "Research & Science",
+      "Environment & Sustainability",
+      "Business & Entrepreneurship"
+    ]
+  },
+  {
+    "name": "BSc in Conservation Ecology",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "25",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Agriculture, Land & Environmental Sciences",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc in Conservation Ecology",
+        "subject": "English HL",
+        "notes": "English OR Afrikaans HL or FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc in Conservation Ecology",
+        "subject": "English FAL",
+        "notes": "English OR Afrikaans HL or FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc in Conservation Ecology",
+        "subject": "Afrikaans HL",
+        "notes": "English OR Afrikaans HL or FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc in Conservation Ecology",
+        "subject": "Afrikaans FAL",
+        "notes": "English OR Afrikaans HL or FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc in Conservation Ecology",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc in Conservation Ecology",
+        "subject": "Physical Sciences",
+        "notes": "Physics and Chemistry"
+      }
+    ],
+    "courseCareers": [
+      "Nature Conservationist / Ecologist",
+      "Environmental Manager / Analyst",
+      "Environmental / Ecological Scientist",
+      "Researcher / Research Mathematician",
+      "GIS Specialist / Geomatics Engineer"
+    ],
+    "courseInterests": [
+      "Nature & Outdoors",
+      "Environment & Sustainability",
+      "Biology & Life Sciences",
+      "Research & Science",
+      "Geography"
+    ]
+  },
+  {
+    "name": "BSc in Food Science",
+    "description": "No ECP available for this programme",
+    "yearOfStudy": "4",
+    "minimumAPS": "25",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Agriculture, Land & Environmental Sciences",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc in Food Science",
+        "subject": "English HL",
+        "notes": "English OR Afrikaans HL or FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc in Food Science",
+        "subject": "English FAL",
+        "notes": "English OR Afrikaans HL or FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc in Food Science",
+        "subject": "Afrikaans HL",
+        "notes": "English OR Afrikaans HL or FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc in Food Science",
+        "subject": "Afrikaans FAL",
+        "notes": "English OR Afrikaans HL or FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc in Food Science",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc in Food Science",
+        "subject": "Physical Sciences",
+        "notes": "Physics and Chemistry"
+      }
+    ],
+    "courseCareers": [
+      "Food Scientist / Technologist",
+      "Researcher / Research Mathematician",
+      "Laboratory Scientist",
+      "Operations Manager",
+      "Business Manager / Executive"
+    ],
+    "courseInterests": [
+      "Chemistry",
+      "Biology & Life Sciences",
+      "Research & Science",
+      "Health & Wellness",
+      "Manufacturing & Production"
+    ]
+  },
+  {
+    "name": "BSc in Forestry - Forestry and Natural Resources Sciences",
+    "description": "Field: Forestry and Natural Resources Sciences",
+    "yearOfStudy": "4",
+    "minimumAPS": "25",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Agriculture, Land & Environmental Sciences",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc in Forestry - Forestry and Natural Resources Sciences",
+        "subject": "English HL",
+        "notes": "English OR Afrikaans HL or FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc in Forestry - Forestry and Natural Resources Sciences",
+        "subject": "English FAL",
+        "notes": "English OR Afrikaans HL or FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc in Forestry - Forestry and Natural Resources Sciences",
+        "subject": "Afrikaans HL",
+        "notes": "English OR Afrikaans HL or FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc in Forestry - Forestry and Natural Resources Sciences",
+        "subject": "Afrikaans FAL",
+        "notes": "English OR Afrikaans HL or FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc in Forestry - Forestry and Natural Resources Sciences",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc in Forestry - Forestry and Natural Resources Sciences",
+        "subject": "Physical Sciences",
+        "notes": "Physics and Chemistry"
+      }
+    ],
+    "courseCareers": [
+      "Nature Conservationist / Ecologist",
+      "Environmental Manager / Analyst",
+      "Researcher / Research Mathematician",
+      "GIS Specialist / Geomatics Engineer",
+      "Operations Manager"
+    ],
+    "courseInterests": [
+      "Nature & Outdoors",
+      "Environment & Sustainability",
+      "Biology & Life Sciences",
+      "Research & Science",
+      "Leadership & Management"
+    ]
+  },
+  {
+    "name": "BSc in Forestry - Wood and Wood Products Sciences",
+    "description": "Field: Wood and Wood Products Sciences",
+    "yearOfStudy": "4",
+    "minimumAPS": "25",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Agriculture, Land & Environmental Sciences",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc in Forestry - Wood and Wood Products Sciences",
+        "subject": "English HL",
+        "notes": "English OR Afrikaans HL or FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc in Forestry - Wood and Wood Products Sciences",
+        "subject": "English FAL",
+        "notes": "English OR Afrikaans HL or FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc in Forestry - Wood and Wood Products Sciences",
+        "subject": "Afrikaans HL",
+        "notes": "English OR Afrikaans HL or FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc in Forestry - Wood and Wood Products Sciences",
+        "subject": "Afrikaans FAL",
+        "notes": "English OR Afrikaans HL or FAL"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "BSc in Forestry - Wood and Wood Products Sciences",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc in Forestry - Wood and Wood Products Sciences",
+        "subject": "Physical Sciences",
+        "notes": "Physics and Chemistry"
+      }
+    ],
+    "courseCareers": [
+      "Materials Scientist",
+      "Industrial / Manufacturing Engineer",
+      "Operations Manager",
+      "Researcher / Research Mathematician",
+      "Business Manager / Executive"
+    ],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Manufacturing & Production",
+      "Research & Science",
+      "Environment & Sustainability",
+      "Construction & Building"
+    ]
+  },
+  {
+    "name": "BScAgric in Plant and Soil Science",
+    "description": "Fields: Crop Production Systems; Crop Production Systems with Agronomy, Agricultural Economics and Animal Science; Crop Protection and Breeding; Soil and Water Management",
+    "yearOfStudy": "4",
+    "minimumAPS": "25",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Agriculture, Land & Environmental Sciences",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BScAgric in Plant and Soil Science",
+        "subject": "English HL",
+        "notes": "English OR Afrikaans HL or FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BScAgric in Plant and Soil Science",
+        "subject": "English FAL",
+        "notes": "English OR Afrikaans HL or FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BScAgric in Plant and Soil Science",
+        "subject": "Afrikaans HL",
+        "notes": "English OR Afrikaans HL or FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BScAgric in Plant and Soil Science",
+        "subject": "Afrikaans FAL",
+        "notes": "English OR Afrikaans HL or FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BScAgric in Plant and Soil Science",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BScAgric in Plant and Soil Science",
+        "subject": "Physical Sciences",
+        "notes": "Physics and Chemistry"
+      }
+    ],
+    "courseCareers": [
+      "Environmental Manager / Analyst",
+      "Researcher / Research Mathematician",
+      "Nature Conservationist / Ecologist",
+      "Business Manager / Executive",
+      "Operations Manager"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Nature & Outdoors",
+      "Research & Science",
+      "Environment & Sustainability",
+      "Chemistry"
+    ]
+  },
+  {
+    "name": "BScAgric in Viticulture and Oenology",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "25",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Agriculture, Land & Environmental Sciences",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BScAgric in Viticulture and Oenology",
+        "subject": "English HL",
+        "notes": "English OR Afrikaans HL or FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BScAgric in Viticulture and Oenology",
+        "subject": "English FAL",
+        "notes": "English OR Afrikaans HL or FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BScAgric in Viticulture and Oenology",
+        "subject": "Afrikaans HL",
+        "notes": "English OR Afrikaans HL or FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BScAgric in Viticulture and Oenology",
+        "subject": "Afrikaans FAL",
+        "notes": "English OR Afrikaans HL or FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BScAgric in Viticulture and Oenology",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BScAgric in Viticulture and Oenology",
+        "subject": "Physical Sciences",
+        "notes": "Physics and Chemistry"
+      }
+    ],
+    "courseCareers": [
+      "Food Scientist / Technologist",
+      "Researcher / Research Mathematician",
+      "Business Manager / Executive",
+      "Laboratory Scientist",
+      "Operations Manager"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Chemistry",
+      "Research & Science",
+      "Business & Entrepreneurship",
+      "Nature & Outdoors"
+    ]
+  },
+  {
+    "name": "Bachelor of Data Science - Statistical Genetics (AgriSciences)",
+    "description": "Interfaculty programme. Focal area: Statistical Genetics",
+    "yearOfStudy": "4",
+    "minimumAPS": "42",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Agriculture, Land & Environmental Sciences",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "80",
+        "isRequired": true,
+        "courseName": "Bachelor of Data Science - Statistical Genetics (AgriSciences)",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Data Science - Statistical Genetics (AgriSciences)",
+        "subject": "Afrikaans HL",
+        "notes": "Afrikaans HL OR English HL OR Afrikaans FAL 75% OR English FAL 75%"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Data Science - Statistical Genetics (AgriSciences)",
+        "subject": "English HL",
+        "notes": "Afrikaans HL OR English HL OR Afrikaans FAL 75% OR English FAL 75%"
+      },
+      {
+        "minimumRequiredMark": "75",
+        "isRequired": false,
+        "courseName": "Bachelor of Data Science - Statistical Genetics (AgriSciences)",
+        "subject": "Afrikaans FAL",
+        "notes": "Afrikaans HL OR English HL OR Afrikaans FAL 75% OR English FAL 75%"
+      },
+      {
+        "minimumRequiredMark": "75",
+        "isRequired": false,
+        "courseName": "Bachelor of Data Science - Statistical Genetics (AgriSciences)",
+        "subject": "English FAL",
+        "notes": "Afrikaans HL OR English HL OR Afrikaans FAL 75% OR English FAL 75%"
+      }
+    ],
+    "courseCareers": [
+      "Data Scientist / Analyst",
+      "Researcher / Research Mathematician",
+      "Geneticist / Microbiologist",
+      "Biologist / Biochemist / Biotechnologist",
+      "AI / Machine Learning Engineer"
+    ],
+    "courseInterests": [
+      "Mathematics",
+      "Research & Science",
+      "Biology & Life Sciences",
+      "Data & Analytics",
+      "Artificial Intelligence"
+    ]
+  },
+  {
+    "name": "BA in Humanities",
+    "description": "Routes: Human Thought, Language, Culture and Art; People and Society. If Socio-Informatics taken as uni subject: Maths 50% or Math Lit 70%. ECP available.",
+    "yearOfStudy": "3",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Humanities",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BA in Humanities",
+        "subject": "English HL",
+        "notes": "Home Language 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BA in Humanities",
+        "subject": "Afrikaans HL",
+        "notes": "Home Language 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BA in Humanities",
+        "subject": "isiXhosa HL",
+        "notes": "Home Language 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BA in Humanities",
+        "subject": "isiZulu HL",
+        "notes": "Home Language 50%"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "BA in Humanities",
+        "subject": "English FAL",
+        "notes": "First Additional Language 40%"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "BA in Humanities",
+        "subject": "Afrikaans FAL",
+        "notes": "First Additional Language 40%"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Psychologist (Clinical / Educational / Industrial)",
+      "Journalist / Editor / Content Creator",
+      "Urban / Town / Regional Planner",
+      "Translator / Interpreter / Linguist"
+    ],
+    "courseInterests": [
+      "Social Sciences",
+      "Languages & Linguistics",
+      "History & Heritage",
+      "Communication",
+      "Education & Teaching"
+    ]
+  },
+  {
+    "name": "BA in Language and Culture",
+    "description": "ECP available.",
+    "yearOfStudy": "3",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Humanities",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BA in Language and Culture",
+        "subject": "English HL",
+        "notes": "Home Language 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BA in Language and Culture",
+        "subject": "Afrikaans HL",
+        "notes": "Home Language 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BA in Language and Culture",
+        "subject": "isiXhosa HL",
+        "notes": "Home Language 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BA in Language and Culture",
+        "subject": "isiZulu HL",
+        "notes": "Home Language 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BA in Language and Culture",
+        "subject": "English FAL",
+        "notes": "First Additional Language 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BA in Language and Culture",
+        "subject": "Afrikaans FAL",
+        "notes": "First Additional Language 50%"
+      }
+    ],
+    "courseCareers": [
+      "Translator / Interpreter / Linguist",
+      "Journalist / Editor / Content Creator",
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Foreign Service Officer",
+      "Marketing Manager / Strategist"
+    ],
+    "courseInterests": [
+      "Languages & Linguistics",
+      "Communication",
+      "History & Heritage",
+      "Social Sciences",
+      "Arts & Crafts"
+    ]
+  },
+  {
+    "name": "BA in Development and the Environment",
+    "description": "If Socio-Informatics: Maths 50% or Math Lit 70%. If Economics: Maths 60%. ECP available.",
+    "yearOfStudy": "3",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Humanities",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BA in Development and the Environment",
+        "subject": "English HL",
+        "notes": "Home Language 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BA in Development and the Environment",
+        "subject": "Afrikaans HL",
+        "notes": "Home Language 50%"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "BA in Development and the Environment",
+        "subject": "English FAL",
+        "notes": "First Additional Language 40%"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "BA in Development and the Environment",
+        "subject": "Afrikaans FAL",
+        "notes": "First Additional Language 40%"
+      }
+    ],
+    "courseCareers": [
+      "Urban / Town / Regional Planner",
+      "Environmental Manager / Analyst",
+      "Policy Analyst / Researcher",
+      "Social Worker / Development Practitioner",
+      "Nature Conservationist / Ecologist"
+    ],
+    "courseInterests": [
+      "Environment & Sustainability",
+      "Social Sciences",
+      "Urban Planning",
+      "Community Service",
+      "Politics & Governance"
+    ]
+  },
+  {
+    "name": "BA in Drama and Theatre Studies",
+    "description": "Auditions and/or interviews at Drama Department in Stellenbosch during August. Routes: Acting and Performance Training; Technical and Management Training. Contact: akg@sun.ac.za",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Humanities",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": true,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BA in Drama and Theatre Studies",
+        "subject": "English HL",
+        "notes": "Home Language 60%"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BA in Drama and Theatre Studies",
+        "subject": "Afrikaans HL",
+        "notes": "Home Language 60%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BA in Drama and Theatre Studies",
+        "subject": "English FAL",
+        "notes": "First Additional Language 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BA in Drama and Theatre Studies",
+        "subject": "Afrikaans FAL",
+        "notes": "First Additional Language 50%"
+      }
+    ],
+    "courseCareers": [
+      "Public Relations Officer / Spokesperson",
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Marketing Manager / Strategist",
+      "Journalist / Editor / Content Creator",
+      "Set / Exhibition Designer"
+    ],
+    "courseInterests": [
+      "Drama & Theatre",
+      "Arts & Crafts",
+      "Communication",
+      "Film & Media",
+      "Creative Writing"
+    ]
+  },
+  {
+    "name": "BA in Human Resource Management",
+    "description": "ECP available.",
+    "yearOfStudy": "3",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Humanities",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BA in Human Resource Management",
+        "subject": "English HL",
+        "notes": "Home Language 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BA in Human Resource Management",
+        "subject": "Afrikaans HL",
+        "notes": "Home Language 50%"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "BA in Human Resource Management",
+        "subject": "English FAL",
+        "notes": "First Additional Language 40%"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "BA in Human Resource Management",
+        "subject": "Afrikaans FAL",
+        "notes": "First Additional Language 40%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BA in Human Resource Management",
+        "subject": "Mathematics",
+        "notes": "Mathematics 50% OR Mathematical Literacy 70%"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "BA in Human Resource Management",
+        "subject": "Mathematical Literacy",
+        "notes": "Mathematics 50% OR Mathematical Literacy 70%"
+      }
+    ],
+    "courseCareers": [
+      "HR Manager / Consultant",
+      "Recruitment Specialist",
+      "Organisational Development Consultant",
+      "Training & Development Officer",
+      "Psychologist (Clinical / Educational / Industrial)"
+    ],
+    "courseInterests": [
+      "Leadership & Management",
+      "Psychology & Mental Health",
+      "Business & Entrepreneurship",
+      "Social Sciences",
+      "Communication"
+    ]
+  },
+  {
+    "name": "BA in International Studies",
+    "description": "ECP available.",
+    "yearOfStudy": "3",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Humanities",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BA in International Studies",
+        "subject": "English HL",
+        "notes": "English Home Language 50%"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BA in International Studies",
+        "subject": "English FAL",
+        "notes": "English First Additional Language 60%"
+      }
+    ],
+    "courseCareers": [
+      "Foreign Service Officer",
+      "Policy Analyst / Researcher",
+      "Journalist / Editor / Content Creator",
+      "Government / Public Administrator",
+      "Marketing Manager / Strategist"
+    ],
+    "courseInterests": [
+      "Politics & Governance",
+      "History & Heritage",
+      "Languages & Linguistics",
+      "Social Sciences",
+      "Communication"
+    ]
+  },
+  {
+    "name": "BA in Music",
+    "description": "Audition and theoretical test at Dept of Music. Grade VII practical standard. If Mathematics taken as uni subject: Maths 70%. Contact: auditions@sun.ac.za",
+    "yearOfStudy": "3",
+    "minimumAPS": "25",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Humanities",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": true,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BA in Music",
+        "subject": "English HL",
+        "notes": "Home Language 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BA in Music",
+        "subject": "Afrikaans HL",
+        "notes": "Home Language 50%"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "BA in Music",
+        "subject": "English FAL",
+        "notes": "First Additional Language 40%"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "BA in Music",
+        "subject": "Afrikaans FAL",
+        "notes": "First Additional Language 40%"
+      },
+      {
+        "minimumRequiredMark": "0",
+        "isRequired": true,
+        "courseName": "BA in Music",
+        "subject": "Music",
+        "notes": "Grade VII practical classical music standard"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Journalist / Editor / Content Creator",
+      "Counsellor / Therapist"
+    ],
+    "courseInterests": [
+      "Music",
+      "Arts & Crafts",
+      "Education & Teaching",
+      "Creative Writing",
+      "Communication"
+    ]
+  },
+  {
+    "name": "Bachelor of Music (BMus)",
+    "description": "Audition and theoretical test. Grade VII practical standard. Routes: Music Education; Musicology; Music Technology; Performance; Composition. If Mathematics as uni subject: Maths 70%. Contact: auditions@sun.ac.za",
+    "yearOfStudy": "4",
+    "minimumAPS": "25",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Humanities",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": true,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Music (BMus)",
+        "subject": "English HL",
+        "notes": "Home Language 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Music (BMus)",
+        "subject": "Afrikaans HL",
+        "notes": "Home Language 50%"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Bachelor of Music (BMus)",
+        "subject": "English FAL",
+        "notes": "First Additional Language 40%"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Bachelor of Music (BMus)",
+        "subject": "Afrikaans FAL",
+        "notes": "First Additional Language 40%"
+      },
+      {
+        "minimumRequiredMark": "0",
+        "isRequired": true,
+        "courseName": "Bachelor of Music (BMus)",
+        "subject": "Music",
+        "notes": "Grade VII practical classical music standard"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Journalist / Editor / Content Creator",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Music",
+      "Arts & Crafts",
+      "Education & Teaching",
+      "Research & Science",
+      "Communication"
+    ]
+  },
+  {
+    "name": "Diploma in Practical Music",
+    "description": "NSC with at least 40% in each of four school subjects (excl LO). Grade VII practical standard. Contact: auditions@sun.ac.za",
+    "yearOfStudy": "3",
+    "minimumAPS": "",
+    "programType": "Undergraduate",
+    "NQFLevel": "6",
+    "qualificationType": "Diploma",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Humanities",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": true,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "0",
+        "isRequired": true,
+        "courseName": "Diploma in Practical Music",
+        "subject": "Music",
+        "notes": "Grade VII practical classical music standard"
+      }
+    ],
+    "courseCareers": ["Teacher (Primary / Secondary / Subject-Specific)"],
+    "courseInterests": ["Music", "Arts & Crafts", "Education & Teaching"]
+  },
+  {
+    "name": "BA in Political, Philosophical and Economic Studies (PPE)",
+    "description": "ECP available.",
+    "yearOfStudy": "3",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Humanities",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BA in Political, Philosophical and Economic Studies (PPE)",
+        "subject": "English HL",
+        "notes": "Home Language 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BA in Political, Philosophical and Economic Studies (PPE)",
+        "subject": "Afrikaans HL",
+        "notes": "Home Language 50%"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "BA in Political, Philosophical and Economic Studies (PPE)",
+        "subject": "English FAL",
+        "notes": "First Additional Language 40%"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "BA in Political, Philosophical and Economic Studies (PPE)",
+        "subject": "Afrikaans FAL",
+        "notes": "First Additional Language 40%"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BA in Political, Philosophical and Economic Studies (PPE)",
+        "subject": "Mathematics",
+        "notes": ""
+      }
+    ],
+    "courseCareers": [
+      "Policy Analyst / Researcher",
+      "Journalist / Editor / Content Creator",
+      "Business Manager / Executive",
+      "Entrepreneur / Startup Founder",
+      "Government / Public Administrator"
+    ],
+    "courseInterests": [
+      "Politics & Governance",
+      "Economics & Finance",
+      "Philosophy & Ethics",
+      "Social Sciences",
+      "History & Heritage"
+    ]
+  },
+  {
+    "name": "Bachelor of Social Work",
+    "description": "100 places in the programme.",
+    "yearOfStudy": "4",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Humanities",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Social Work",
+        "subject": "English HL",
+        "notes": "Home Language 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Social Work",
+        "subject": "Afrikaans HL",
+        "notes": "Home Language 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Social Work",
+        "subject": "English FAL",
+        "notes": "First Additional Language 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Social Work",
+        "subject": "Afrikaans FAL",
+        "notes": "First Additional Language 50%"
+      }
+    ],
+    "courseCareers": [
+      "Social Worker / Development Practitioner",
+      "Counsellor / Therapist",
+      "Welfare / Rehabilitation Officer",
+      "Government / Public Administrator",
+      "Policy Analyst / Researcher"
+    ],
+    "courseInterests": [
+      "Community Service",
+      "Social Sciences",
+      "Psychology & Mental Health",
+      "Human Rights & Law",
+      "Nursing & Caregiving"
+    ]
+  },
+  {
+    "name": "BA in Visual Arts",
+    "description": "60 places. Portfolio due 1 September. Routes: Fine Arts; Jewellery and Metal Design; Visual Communication Design.",
+    "yearOfStudy": "4",
+    "minimumAPS": "25",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Humanities",
+    "requiresNBT": false,
+    "requiresPortfolio": true,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BA in Visual Arts",
+        "subject": "English HL",
+        "notes": "Home Language 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BA in Visual Arts",
+        "subject": "Afrikaans HL",
+        "notes": "Home Language 50%"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "BA in Visual Arts",
+        "subject": "English FAL",
+        "notes": "First Additional Language 40%"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "BA in Visual Arts",
+        "subject": "Afrikaans FAL",
+        "notes": "First Additional Language 40%"
+      }
+    ],
+    "courseCareers": [
+      "Graphic / Visual Designer",
+      "Industrial / Product Designer",
+      "Jewellery Designer / Manufacturer",
+      "Journalist / Editor / Content Creator",
+      "Set / Exhibition Designer"
+    ],
+    "courseInterests": [
+      "Visual Arts",
+      "Arts & Crafts",
+      "Graphic Design",
+      "Creative Writing",
+      "Photography"
+    ]
+  },
+  {
+    "name": "Bachelor of Data Science - Geoinformatics (Arts)",
+    "description": "Interfaculty programme. Focal area: Geoinformatics",
+    "yearOfStudy": "4",
+    "minimumAPS": "42",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Humanities",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "80",
+        "isRequired": true,
+        "courseName": "Bachelor of Data Science - Geoinformatics (Arts)",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Data Science - Geoinformatics (Arts)",
+        "subject": "Afrikaans HL",
+        "notes": "Afrikaans HL OR English HL OR Afrikaans FAL 75% OR English FAL 75%"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Data Science - Geoinformatics (Arts)",
+        "subject": "English HL",
+        "notes": "Afrikaans HL OR English HL OR Afrikaans FAL 75% OR English FAL 75%"
+      },
+      {
+        "minimumRequiredMark": "75",
+        "isRequired": false,
+        "courseName": "Bachelor of Data Science - Geoinformatics (Arts)",
+        "subject": "Afrikaans FAL",
+        "notes": "Afrikaans HL OR English HL OR Afrikaans FAL 75% OR English FAL 75%"
+      },
+      {
+        "minimumRequiredMark": "75",
+        "isRequired": false,
+        "courseName": "Bachelor of Data Science - Geoinformatics (Arts)",
+        "subject": "English FAL",
+        "notes": "Afrikaans HL OR English HL OR Afrikaans FAL 75% OR English FAL 75%"
+      }
+    ],
+    "courseCareers": [
+      "GIS Specialist / Geomatics Engineer",
+      "Data Scientist / Analyst",
+      "Environmental Manager / Analyst",
+      "Researcher / Research Mathematician",
+      "Urban / Town / Regional Planner"
+    ],
+    "courseInterests": [
+      "Data & Analytics",
+      "Mathematics",
+      "Environment & Sustainability",
+      "Research & Science",
+      "Urban Planning"
+    ]
+  },
+  {
+    "name": "Diploma in Sustainable Development",
+    "description": "Language of instruction: English. Committee selection based on NSC average and departmental application form.",
+    "yearOfStudy": "3",
+    "minimumAPS": "22",
+    "programType": "Undergraduate",
+    "NQFLevel": "6",
+    "qualificationType": "Diploma",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Humanities",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Diploma in Sustainable Development",
+        "subject": "English HL",
+        "notes": "English Home Language 50%"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Diploma in Sustainable Development",
+        "subject": "English FAL",
+        "notes": "English First Additional Language 60%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Diploma in Sustainable Development",
+        "subject": "Mathematics",
+        "notes": "Math 50% OR Math Lit 60% OR Math 40%+Math Lit 50%+Business/Economics/Accounting 60%"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Diploma in Sustainable Development",
+        "subject": "Mathematical Literacy",
+        "notes": "See notes"
+      }
+    ],
+    "courseCareers": [
+      "Entrepreneur / Startup Founder",
+      "Environmental Manager / Analyst",
+      "Social Worker / Development Practitioner",
+      "Policy Analyst / Researcher",
+      "Business Manager / Executive"
+    ],
+    "courseInterests": [
+      "Environment & Sustainability",
+      "Business & Entrepreneurship",
+      "Community Service",
+      "Social Sciences",
+      "Leadership & Management"
+    ]
+  },
+  {
+    "name": "BCom in Economic Sciences",
+    "description": "Focal areas: Econometrics; Economic and Management Consultation; Financial Sector; Transport Economics. Econometrics/Financial Sector requires Maths 70%.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Business & Management Sciences",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BCom in Economic Sciences",
+        "subject": "Mathematics",
+        "notes": "70% required for Econometrics/Financial Sector focal areas"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BCom in Economic Sciences",
+        "subject": "English HL",
+        "notes": "English HL 50% OR Afrikaans HL 50% OR Afrikaans FAL 70% OR English FAL 70%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BCom in Economic Sciences",
+        "subject": "Afrikaans HL",
+        "notes": "English HL 50% OR Afrikaans HL 50% OR Afrikaans FAL 70% OR English FAL 70%"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "BCom in Economic Sciences",
+        "subject": "English FAL",
+        "notes": "English HL 50% OR Afrikaans HL 50% OR Afrikaans FAL 70% OR English FAL 70%"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "BCom in Economic Sciences",
+        "subject": "Afrikaans FAL",
+        "notes": "English HL 50% OR Afrikaans HL 50% OR Afrikaans FAL 70% OR English FAL 70%"
+      }
+    ],
+    "courseCareers": [
+      "Financial Analyst / Manager",
+      "Policy Analyst / Researcher",
+      "Journalist / Editor / Content Creator",
+      "Business Manager / Executive",
+      "Management Consultant"
+    ],
+    "courseInterests": [
+      "Economics & Finance",
+      "Business & Entrepreneurship",
+      "Data & Analytics",
+      "Research & Science",
+      "Politics & Governance"
+    ]
+  },
+  {
+    "name": "BCom in Management Sciences",
+    "description": "Focal areas: Agricultural Economics; Business Analytics; Entrepreneurship and Innovation Management; Financial Management; Financial Planning; Human Resource Management; Information Systems Management; Investment Management; Logistics and Supply Chain Management; Marketing Management; Public and Development Management.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Business & Management Sciences",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BCom in Management Sciences",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BCom in Management Sciences",
+        "subject": "English HL",
+        "notes": "English HL 50% OR Afrikaans HL 50% OR Afrikaans FAL 70% OR English FAL 70%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BCom in Management Sciences",
+        "subject": "Afrikaans HL",
+        "notes": "English HL 50% OR Afrikaans HL 50% OR Afrikaans FAL 70% OR English FAL 70%"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "BCom in Management Sciences",
+        "subject": "English FAL",
+        "notes": "English HL 50% OR Afrikaans HL 50% OR Afrikaans FAL 70% OR English FAL 70%"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "BCom in Management Sciences",
+        "subject": "Afrikaans FAL",
+        "notes": "English HL 50% OR Afrikaans HL 50% OR Afrikaans FAL 70% OR English FAL 70%"
+      }
+    ],
+    "courseCareers": [
+      "Business Manager / Executive",
+      "Financial Analyst / Manager",
+      "HR Manager / Consultant",
+      "Marketing Manager / Strategist",
+      "Procurement & Supply Chain Manager"
+    ],
+    "courseInterests": [
+      "Business & Entrepreneurship",
+      "Economics & Finance",
+      "Leadership & Management",
+      "Data & Analytics",
+      "Marketing"
+    ]
+  },
+  {
+    "name": "BCom in Management Sciences ECP",
+    "description": "Approx 100 places. South African citizens only. Cannot have repeated Grade 12 subjects via bridging programme.",
+    "yearOfStudy": "4",
+    "minimumAPS": "25",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Business & Management Sciences",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom in Management Sciences ECP",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BCom in Management Sciences ECP",
+        "subject": "English HL",
+        "notes": "English HL 50% OR Afrikaans HL 50% OR Afrikaans FAL 70% OR English FAL 70%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BCom in Management Sciences ECP",
+        "subject": "Afrikaans HL",
+        "notes": "English HL 50% OR Afrikaans HL 50% OR Afrikaans FAL 70% OR English FAL 70%"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "BCom in Management Sciences ECP",
+        "subject": "English FAL",
+        "notes": "English HL 50% OR Afrikaans HL 50% OR Afrikaans FAL 70% OR English FAL 70%"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "BCom in Management Sciences ECP",
+        "subject": "Afrikaans FAL",
+        "notes": "English HL 50% OR Afrikaans HL 50% OR Afrikaans FAL 70% OR English FAL 70%"
+      }
+    ],
+    "courseCareers": [
+      "Business Manager / Executive",
+      "Financial Analyst / Manager",
+      "Marketing Manager / Strategist",
+      "HR Manager / Consultant",
+      "Operations Manager"
+    ],
+    "courseInterests": [
+      "Business & Entrepreneurship",
+      "Economics & Finance",
+      "Leadership & Management",
+      "Data & Analytics",
+      "Marketing"
+    ]
+  },
+  {
+    "name": "BCom in Mathematical Sciences",
+    "description": "Focal areas: Data Science; Financial Risk Management; Operations Research.",
+    "yearOfStudy": "3",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Business & Management Sciences",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "75",
+        "isRequired": true,
+        "courseName": "BCom in Mathematical Sciences",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BCom in Mathematical Sciences",
+        "subject": "English HL",
+        "notes": "English HL 50% OR Afrikaans HL 50% OR Afrikaans FAL 70% OR English FAL 70%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BCom in Mathematical Sciences",
+        "subject": "Afrikaans HL",
+        "notes": "English HL 50% OR Afrikaans HL 50% OR Afrikaans FAL 70% OR English FAL 70%"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "BCom in Mathematical Sciences",
+        "subject": "English FAL",
+        "notes": "English HL 50% OR Afrikaans HL 50% OR Afrikaans FAL 70% OR English FAL 70%"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "BCom in Mathematical Sciences",
+        "subject": "Afrikaans FAL",
+        "notes": "English HL 50% OR Afrikaans HL 50% OR Afrikaans FAL 70% OR English FAL 70%"
+      }
+    ],
+    "courseCareers": [
+      "Data Scientist / Analyst",
+      "Risk Manager",
+      "Financial Analyst / Manager",
+      "AI / Machine Learning Engineer",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Mathematics",
+      "Data & Analytics",
+      "Economics & Finance",
+      "Artificial Intelligence",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "BCom in International Business",
+    "description": "Limited places; strict selection. Third year includes international exchange semester. Language of instruction: English.",
+    "yearOfStudy": "4",
+    "minimumAPS": "42",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Business & Management Sciences",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "BCom in International Business",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "BCom in International Business",
+        "subject": "English HL",
+        "notes": "English Home Language 70%"
+      },
+      {
+        "minimumRequiredMark": "80",
+        "isRequired": false,
+        "courseName": "BCom in International Business",
+        "subject": "English FAL",
+        "notes": "English First Additional Language 80%"
+      }
+    ],
+    "courseCareers": [
+      "Business Manager / Executive",
+      "Marketing Manager / Strategist",
+      "Financial Analyst / Manager",
+      "Entrepreneur / Startup Founder",
+      "Foreign Service Officer"
+    ],
+    "courseInterests": [
+      "Business & Entrepreneurship",
+      "Economics & Finance",
+      "Leadership & Management",
+      "Languages & Linguistics",
+      "Politics & Governance"
+    ]
+  },
+  {
+    "name": "BCom in Actuarial Science",
+    "description": "If Home Language is not English, also English FAL 75%.",
+    "yearOfStudy": "3",
+    "minimumAPS": "42",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Business & Management Sciences",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "80",
+        "isRequired": true,
+        "courseName": "BCom in Actuarial Science",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BCom in Actuarial Science",
+        "subject": "English HL",
+        "notes": "Home Language 60%"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BCom in Actuarial Science",
+        "subject": "Afrikaans HL",
+        "notes": "Home Language 60%"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BCom in Actuarial Science",
+        "subject": "isiXhosa HL",
+        "notes": "Home Language 60%"
+      },
+      {
+        "minimumRequiredMark": "75",
+        "isRequired": false,
+        "courseName": "BCom in Actuarial Science",
+        "subject": "English FAL",
+        "notes": "If Home Language is not English"
+      }
+    ],
+    "courseCareers": [
+      "Actuary / Actuarial Analyst",
+      "Risk Manager",
+      "Financial Analyst / Manager",
+      "Data Scientist / Analyst",
+      "Investment Advisor / Stockbroker"
+    ],
+    "courseInterests": [
+      "Mathematics",
+      "Economics & Finance",
+      "Data & Analytics",
+      "Research & Science",
+      "Business & Entrepreneurship"
+    ]
+  },
+  {
+    "name": "BCom in Industrial Psychology",
+    "description": "Statutory HPCSA registration as psychometrist or industrial psychologist requires further studies.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Business & Management Sciences",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BCom in Industrial Psychology",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BCom in Industrial Psychology",
+        "subject": "English HL",
+        "notes": "English HL 50% OR Afrikaans HL 50% OR Afrikaans FAL 70% OR English FAL 70%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BCom in Industrial Psychology",
+        "subject": "Afrikaans HL",
+        "notes": "English HL 50% OR Afrikaans HL 50% OR Afrikaans FAL 70% OR English FAL 70%"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "BCom in Industrial Psychology",
+        "subject": "English FAL",
+        "notes": "English HL 50% OR Afrikaans HL 50% OR Afrikaans FAL 70% OR English FAL 70%"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "BCom in Industrial Psychology",
+        "subject": "Afrikaans FAL",
+        "notes": "English HL 50% OR Afrikaans HL 50% OR Afrikaans FAL 70% OR English FAL 70%"
+      }
+    ],
+    "courseCareers": [
+      "Psychologist (Clinical / Educational / Industrial)",
+      "HR Manager / Consultant",
+      "Recruitment Specialist",
+      "Organisational Development Consultant",
+      "Counsellor / Therapist"
+    ],
+    "courseInterests": [
+      "Psychology & Mental Health",
+      "Business & Entrepreneurship",
+      "Leadership & Management",
+      "Social Sciences",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "BAcc",
+    "description": "Presented in English and Afrikaans. First step towards Chartered Accountant (SAICA/IRBA).",
+    "yearOfStudy": "3",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Business & Management Sciences",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "BAcc",
+        "subject": "Mathematics",
+        "notes": "Mathematics 70% OR Mathematics 60% and Accounting 70%"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "BAcc",
+        "subject": "Accounting",
+        "notes": "Mathematics 60% and Accounting 70% (alternative)"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BAcc",
+        "subject": "English HL",
+        "notes": "English HL 50% OR Afrikaans HL 50% OR Afrikaans FAL 70% OR English FAL 70%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BAcc",
+        "subject": "Afrikaans HL",
+        "notes": "English HL 50% OR Afrikaans HL 50% OR Afrikaans FAL 70% OR English FAL 70%"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "BAcc",
+        "subject": "English FAL",
+        "notes": "English HL 50% OR Afrikaans HL 50% OR Afrikaans FAL 70% OR English FAL 70%"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "BAcc",
+        "subject": "Afrikaans FAL",
+        "notes": "English HL 50% OR Afrikaans HL 50% OR Afrikaans FAL 70% OR English FAL 70%"
+      }
+    ],
+    "courseCareers": [
+      "Accountant / Chartered Accountant",
+      "Auditor",
+      "Tax Consultant",
+      "Financial Analyst / Manager",
+      "Business Manager / Executive"
+    ],
+    "courseInterests": [
+      "Economics & Finance",
+      "Business & Entrepreneurship",
+      "Mathematics",
+      "Data & Analytics",
+      "Leadership & Management"
+    ]
+  },
+  {
+    "name": "BCom in Management Accounting",
+    "description": "Leads to CIMA professional qualification.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Business & Management Sciences",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BCom in Management Accounting",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BCom in Management Accounting",
+        "subject": "English HL",
+        "notes": "English HL 50% OR Afrikaans HL 50% OR Afrikaans FAL 70% OR English FAL 70%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BCom in Management Accounting",
+        "subject": "Afrikaans HL",
+        "notes": "English HL 50% OR Afrikaans HL 50% OR Afrikaans FAL 70% OR English FAL 70%"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "BCom in Management Accounting",
+        "subject": "English FAL",
+        "notes": "English HL 50% OR Afrikaans HL 50% OR Afrikaans FAL 70% OR English FAL 70%"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "BCom in Management Accounting",
+        "subject": "Afrikaans FAL",
+        "notes": "English HL 50% OR Afrikaans HL 50% OR Afrikaans FAL 70% OR English FAL 70%"
+      }
+    ],
+    "courseCareers": [
+      "Accountant / Chartered Accountant",
+      "Financial Analyst / Manager",
+      "Business Manager / Executive",
+      "Management Consultant",
+      "Auditor"
+    ],
+    "courseInterests": [
+      "Economics & Finance",
+      "Mathematics",
+      "Business & Entrepreneurship",
+      "Data & Analytics",
+      "Leadership & Management"
+    ]
+  },
+  {
+    "name": "BCom in Financial Accounting",
+    "description": "Leads to ACCA professional qualification.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Business & Management Sciences",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BCom in Financial Accounting",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BCom in Financial Accounting",
+        "subject": "English HL",
+        "notes": "English HL 50% OR Afrikaans HL 50% OR Afrikaans FAL 70% OR English FAL 70%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BCom in Financial Accounting",
+        "subject": "Afrikaans HL",
+        "notes": "English HL 50% OR Afrikaans HL 50% OR Afrikaans FAL 70% OR English FAL 70%"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "BCom in Financial Accounting",
+        "subject": "English FAL",
+        "notes": "English HL 50% OR Afrikaans HL 50% OR Afrikaans FAL 70% OR English FAL 70%"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "BCom in Financial Accounting",
+        "subject": "Afrikaans FAL",
+        "notes": "English HL 50% OR Afrikaans HL 50% OR Afrikaans FAL 70% OR English FAL 70%"
+      }
+    ],
+    "courseCareers": [
+      "Accountant / Chartered Accountant",
+      "Auditor",
+      "Tax Consultant",
+      "Financial Analyst / Manager",
+      "Business Manager / Executive"
+    ],
+    "courseInterests": [
+      "Economics & Finance",
+      "Business & Entrepreneurship",
+      "Mathematics",
+      "Data & Analytics",
+      "Leadership & Management"
+    ]
+  },
+  {
+    "name": "Bachelor of Data Science - Analytics and Optimisation / Behavioural Economics / Statistical Learning (EMS)",
+    "description": "Interfaculty programme. Focal areas: Analytics and Optimisation; Behavioural Economics; Statistical Learning.",
+    "yearOfStudy": "4",
+    "minimumAPS": "42",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Business & Management Sciences",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "80",
+        "isRequired": true,
+        "courseName": "Bachelor of Data Science - Analytics and Optimisation / Behavioural Economics / Statistical Learning (EMS)",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Data Science - Analytics and Optimisation / Behavioural Economics / Statistical Learning (EMS)",
+        "subject": "Afrikaans HL",
+        "notes": "Afrikaans HL OR English HL OR Afrikaans FAL 75% OR English FAL 75%"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Data Science - Analytics and Optimisation / Behavioural Economics / Statistical Learning (EMS)",
+        "subject": "English HL",
+        "notes": "Afrikaans HL OR English HL OR Afrikaans FAL 75% OR English FAL 75%"
+      },
+      {
+        "minimumRequiredMark": "75",
+        "isRequired": false,
+        "courseName": "Bachelor of Data Science - Analytics and Optimisation / Behavioural Economics / Statistical Learning (EMS)",
+        "subject": "Afrikaans FAL",
+        "notes": "Afrikaans HL OR English HL OR Afrikaans FAL 75% OR English FAL 75%"
+      },
+      {
+        "minimumRequiredMark": "75",
+        "isRequired": false,
+        "courseName": "Bachelor of Data Science - Analytics and Optimisation / Behavioural Economics / Statistical Learning (EMS)",
+        "subject": "English FAL",
+        "notes": "Afrikaans HL OR English HL OR Afrikaans FAL 75% OR English FAL 75%"
+      }
+    ],
+    "courseCareers": [
+      "Data Scientist / Analyst",
+      "AI / Machine Learning Engineer",
+      "Researcher / Research Mathematician",
+      "Financial Analyst / Manager",
+      "Management Consultant"
+    ],
+    "courseInterests": [
+      "Data & Analytics",
+      "Mathematics",
+      "Economics & Finance",
+      "Artificial Intelligence",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "BEd in Foundation Phase Education",
+    "description": "125 places. Teacher for Grades R to 3.",
+    "yearOfStudy": "4",
+    "minimumAPS": "25",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Education",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "BEd in Foundation Phase Education",
+        "subject": "Mathematics",
+        "notes": "Mathematics 40% OR Mathematical Literacy 60%"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BEd in Foundation Phase Education",
+        "subject": "Mathematical Literacy",
+        "notes": "Mathematics 40% OR Mathematical Literacy 60%"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BEd in Foundation Phase Education",
+        "subject": "English HL",
+        "notes": "Language of teaching: English HL 60% + Afrikaans/isiXhosa HL/FAL 50%"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BEd in Foundation Phase Education",
+        "subject": "Afrikaans HL",
+        "notes": "Language of teaching: Afrikaans HL 60% + English/isiXhosa HL/FAL 50%"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BEd in Foundation Phase Education",
+        "subject": "isiXhosa HL",
+        "notes": "Language of teaching: isiXhosa HL 60% + English/Afrikaans HL/FAL 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BEd in Foundation Phase Education",
+        "subject": "Afrikaans FAL",
+        "notes": "Second language (if taught in English)"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BEd in Foundation Phase Education",
+        "subject": "English FAL",
+        "notes": "Second language (if taught in Afrikaans)"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BEd in Foundation Phase Education",
+        "subject": "isiXhosa FAL",
+        "notes": "Second language (if taught in English/Afrikaans)"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Early Childhood Educator",
+      "Curriculum Developer",
+      "Education Specialist / School Principal"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Community Service",
+      "Social Sciences",
+      "Communication",
+      "Leadership & Management"
+    ]
+  },
+  {
+    "name": "BEd in Intermediate Phase Education",
+    "description": "125 places. Grades 4-7. Mathematics (Ed) compulsory. Additional teaching subjects from: Mathematics; Life Skills; Natural Sciences (Ed) [Life/Physical Sciences 50%]; Social Sciences (Ed) [History/Geography 50%].",
+    "yearOfStudy": "4",
+    "minimumAPS": "25",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Education",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "BEd in Intermediate Phase Education",
+        "subject": "Mathematics",
+        "notes": "Mathematics 40% OR Mathematical Literacy 60%"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BEd in Intermediate Phase Education",
+        "subject": "Mathematical Literacy",
+        "notes": "Mathematics 40% OR Mathematical Literacy 60%"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BEd in Intermediate Phase Education",
+        "subject": "English HL",
+        "notes": "Language of teaching: English HL 60% + Afrikaans/isiXhosa HL/FAL 50%"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BEd in Intermediate Phase Education",
+        "subject": "Afrikaans HL",
+        "notes": "Language of teaching: Afrikaans HL 60% + English/isiXhosa HL/FAL 50%"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BEd in Intermediate Phase Education",
+        "subject": "isiXhosa HL",
+        "notes": "Language of teaching: isiXhosa HL 60% + English/Afrikaans HL/FAL 50%"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Curriculum Developer",
+      "Education Specialist / School Principal",
+      "Early Childhood Educator"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Social Sciences",
+      "Communication",
+      "Mathematics",
+      "Leadership & Management"
+    ]
+  },
+  {
+    "name": "BEng Chemical",
+    "description": "Selection mark = Maths% + Physical Sciences% + (6 x Matric average). Max 800.",
+    "yearOfStudy": "4",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "BEng Chemical",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BEng Chemical",
+        "subject": "Physical Sciences",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BEng Chemical",
+        "subject": "English HL",
+        "notes": "Various language combinations accepted - see notes"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BEng Chemical",
+        "subject": "English FAL",
+        "notes": "English FAL 60% with no Afrikaans requirement"
+      }
+    ],
+    "courseCareers": [
+      "Chemical Engineer",
+      "Environmental Engineer",
+      "Materials Scientist",
+      "Operations Manager",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Chemistry",
+      "Engineering & Technology",
+      "Manufacturing & Production",
+      "Research & Science",
+      "Environment & Sustainability"
+    ]
+  },
+  {
+    "name": "BEng Civil",
+    "description": "Selection mark = Maths% + Physical Sciences% + (6 x Matric average).",
+    "yearOfStudy": "4",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "BEng Civil",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BEng Civil",
+        "subject": "Physical Sciences",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BEng Civil",
+        "subject": "English HL",
+        "notes": "Various language combinations accepted"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BEng Civil",
+        "subject": "English FAL",
+        "notes": "English FAL 60% with no Afrikaans requirement"
+      }
+    ],
+    "courseCareers": [
+      "Civil / Structural Engineer",
+      "Transport / Roads Engineer",
+      "Environmental Engineer",
+      "GIS Specialist / Geomatics Engineer",
+      "Operations Manager"
+    ],
+    "courseInterests": [
+      "Construction & Building",
+      "Engineering & Technology",
+      "Mathematics",
+      "Environment & Sustainability",
+      "Urban Planning"
+    ]
+  },
+  {
+    "name": "BEng Electrical and Electronic",
+    "description": "Selection mark = Maths% + Physical Sciences% + (6 x Matric average).",
+    "yearOfStudy": "4",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "BEng Electrical and Electronic",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BEng Electrical and Electronic",
+        "subject": "Physical Sciences",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BEng Electrical and Electronic",
+        "subject": "English HL",
+        "notes": "Various language combinations accepted"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BEng Electrical and Electronic",
+        "subject": "English FAL",
+        "notes": "English FAL 60% with no Afrikaans requirement"
+      }
+    ],
+    "courseCareers": [
+      "Electrical / Electronics Engineer",
+      "Software / Systems Engineer",
+      "Robotics / Control Systems Engineer",
+      "Telecommunications Engineer",
+      "AI / Machine Learning Engineer"
+    ],
+    "courseInterests": [
+      "Electronics",
+      "Engineering & Technology",
+      "Mathematics",
+      "Physics",
+      "Artificial Intelligence"
+    ]
+  },
+  {
+    "name": "BEng Electrical and Electronic - Data Engineering",
+    "description": "Selection mark = Maths% + Physical Sciences% + (6 x Matric average).",
+    "yearOfStudy": "4",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "BEng Electrical and Electronic - Data Engineering",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BEng Electrical and Electronic - Data Engineering",
+        "subject": "Physical Sciences",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BEng Electrical and Electronic - Data Engineering",
+        "subject": "English HL",
+        "notes": "Various language combinations accepted"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BEng Electrical and Electronic - Data Engineering",
+        "subject": "English FAL",
+        "notes": "English FAL 60% with no Afrikaans requirement"
+      }
+    ],
+    "courseCareers": [
+      "Data Scientist / Analyst",
+      "Software Developer / Engineer",
+      "AI / Machine Learning Engineer",
+      "Electrical / Electronics Engineer",
+      "Computer Scientist / Programmer"
+    ],
+    "courseInterests": [
+      "Data & Analytics",
+      "Engineering & Technology",
+      "Mathematics",
+      "Artificial Intelligence",
+      "Computer Programming"
+    ]
+  },
+  {
+    "name": "BEng Industrial",
+    "description": "Selection mark = Maths% + Physical Sciences% + (6 x Matric average).",
+    "yearOfStudy": "4",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "BEng Industrial",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BEng Industrial",
+        "subject": "Physical Sciences",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BEng Industrial",
+        "subject": "English HL",
+        "notes": "Various language combinations accepted"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BEng Industrial",
+        "subject": "English FAL",
+        "notes": "English FAL 60% with no Afrikaans requirement"
+      }
+    ],
+    "courseCareers": [
+      "Industrial / Manufacturing Engineer",
+      "Operations Manager",
+      "Robotics / Control Systems Engineer",
+      "Project Manager",
+      "Quality Surveyor / Cost Estimator"
+    ],
+    "courseInterests": [
+      "Manufacturing & Production",
+      "Engineering & Technology",
+      "Mathematics",
+      "Leadership & Management",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "name": "BEng Mechanical",
+    "description": "Selection mark = Maths% + Physical Sciences% + (6 x Matric average).",
+    "yearOfStudy": "4",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "BEng Mechanical",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BEng Mechanical",
+        "subject": "Physical Sciences",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BEng Mechanical",
+        "subject": "English HL",
+        "notes": "Various language combinations accepted"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BEng Mechanical",
+        "subject": "English FAL",
+        "notes": "English FAL 60% with no Afrikaans requirement"
+      }
+    ],
+    "courseCareers": [
+      "Mechanical Engineer",
+      "Energy Engineer",
+      "Industrial / Manufacturing Engineer",
+      "Operations Manager",
+      "Robotics / Control Systems Engineer"
+    ],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Physics",
+      "Mathematics",
+      "Manufacturing & Production",
+      "Construction & Building"
+    ]
+  },
+  {
+    "name": "BEng Mechatronic",
+    "description": "Selection mark = Maths% + Physical Sciences% + (6 x Matric average).",
+    "yearOfStudy": "4",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "BEng Mechatronic",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BEng Mechatronic",
+        "subject": "Physical Sciences",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BEng Mechatronic",
+        "subject": "English HL",
+        "notes": "Various language combinations accepted"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BEng Mechatronic",
+        "subject": "English FAL",
+        "notes": "English FAL 60% with no Afrikaans requirement"
+      }
+    ],
+    "courseCareers": [
+      "Robotics / Control Systems Engineer",
+      "Mechanical Engineer",
+      "Electrical / Electronics Engineer",
+      "Industrial / Manufacturing Engineer",
+      "Software / Systems Engineer"
+    ],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Electronics",
+      "Mathematics",
+      "Physics",
+      "Manufacturing & Production"
+    ]
+  },
+  {
+    "name": "LLB (four-year)",
+    "description": "120 places. Write NBTs AQL before 31 July. Selection: Grade 11 (or Grade 12) results 80% + NBT 20%. If Economics as uni subject: Maths 60%.",
+    "yearOfStudy": "4",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Law",
+    "requiresNBT": true,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "LLB (four-year)",
+        "subject": "English HL",
+        "notes": "English/Afrikaans HL 60% OR English/Afrikaans FAL 70%"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "LLB (four-year)",
+        "subject": "Afrikaans HL",
+        "notes": "English/Afrikaans HL 60% OR English/Afrikaans FAL 70%"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "LLB (four-year)",
+        "subject": "English FAL",
+        "notes": "English/Afrikaans HL 60% OR English/Afrikaans FAL 70%"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "LLB (four-year)",
+        "subject": "Afrikaans FAL",
+        "notes": "English/Afrikaans HL 60% OR English/Afrikaans FAL 70%"
+      }
+    ],
+    "courseCareers": [
+      "Lawyer / Attorney / Advocate",
+      "Magistrate / Public Prosecutor",
+      "Legal Advisor / Compliance Officer",
+      "Government / Public Administrator",
+      "Policy Analyst / Researcher"
+    ],
+    "courseInterests": [
+      "Human Rights & Law",
+      "Politics & Governance",
+      "Social Sciences",
+      "History & Heritage",
+      "Communication"
+    ]
+  },
+  {
+    "name": "BA in Law",
+    "description": "55 places. Write NBTs AQL before 31 July. Interfaculty: Law + Arts and Social Sciences. If Economics as uni subject: Maths 60%. Entry to 2-year LLB.",
+    "yearOfStudy": "3",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Law",
+    "requiresNBT": true,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BA in Law",
+        "subject": "English HL",
+        "notes": "English/Afrikaans HL 60% OR English/Afrikaans FAL 70%"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BA in Law",
+        "subject": "Afrikaans HL",
+        "notes": "English/Afrikaans HL 60% OR English/Afrikaans FAL 70%"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "BA in Law",
+        "subject": "English FAL",
+        "notes": "English/Afrikaans HL 60% OR English/Afrikaans FAL 70%"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "BA in Law",
+        "subject": "Afrikaans FAL",
+        "notes": "English/Afrikaans HL 60% OR English/Afrikaans FAL 70%"
+      }
+    ],
+    "courseCareers": [
+      "Lawyer / Attorney / Advocate",
+      "Policy Analyst / Researcher",
+      "Government / Public Administrator",
+      "Journalist / Editor / Content Creator",
+      "Social Worker / Development Practitioner"
+    ],
+    "courseInterests": [
+      "Human Rights & Law",
+      "Languages & Linguistics",
+      "Social Sciences",
+      "History & Heritage",
+      "Communication"
+    ]
+  },
+  {
+    "name": "BCom in Law",
+    "description": "80 places. Write NBTs AQL and MAT before 31 July. Interfaculty: Law + EMS. Entry to 2-year LLB.",
+    "yearOfStudy": "3",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Law",
+    "requiresNBT": true,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BCom in Law",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BCom in Law",
+        "subject": "English HL",
+        "notes": "English/Afrikaans HL 60% OR English/Afrikaans FAL 70%"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BCom in Law",
+        "subject": "Afrikaans HL",
+        "notes": "English/Afrikaans HL 60% OR English/Afrikaans FAL 70%"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "BCom in Law",
+        "subject": "English FAL",
+        "notes": "English/Afrikaans HL 60% OR English/Afrikaans FAL 70%"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "BCom in Law",
+        "subject": "Afrikaans FAL",
+        "notes": "English/Afrikaans HL 60% OR English/Afrikaans FAL 70%"
+      }
+    ],
+    "courseCareers": [
+      "Lawyer / Attorney / Advocate",
+      "Business Manager / Executive",
+      "Legal Advisor / Compliance Officer",
+      "Financial Analyst / Manager",
+      "Entrepreneur / Startup Founder"
+    ],
+    "courseInterests": [
+      "Human Rights & Law",
+      "Business & Entrepreneurship",
+      "Economics & Finance",
+      "Leadership & Management",
+      "Communication"
+    ]
+  },
+  {
+    "name": "BAccLLB",
+    "description": "35 places. Write NBTs AQL and MAT before 31 July. Interfaculty: Law + EMS. Combines BAcc and LLB.",
+    "yearOfStudy": "5",
+    "minimumAPS": "42",
+    "programType": "Undergraduate",
+    "NQFLevel": "8",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Law",
+    "requiresNBT": true,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "BAccLLB",
+        "subject": "Mathematics",
+        "notes": "Mathematics 70% OR Mathematics 60% and Accounting 70%"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "BAccLLB",
+        "subject": "Accounting",
+        "notes": "Mathematics 60% and Accounting 70% (alternative)"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BAccLLB",
+        "subject": "English HL",
+        "notes": "English/Afrikaans HL 60% OR English/Afrikaans FAL 70%"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BAccLLB",
+        "subject": "Afrikaans HL",
+        "notes": "English/Afrikaans HL 60% OR English/Afrikaans FAL 70%"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "BAccLLB",
+        "subject": "English FAL",
+        "notes": "English/Afrikaans HL 60% OR English/Afrikaans FAL 70%"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "BAccLLB",
+        "subject": "Afrikaans FAL",
+        "notes": "English/Afrikaans HL 60% OR English/Afrikaans FAL 70%"
+      }
+    ],
+    "courseCareers": [
+      "Lawyer / Attorney / Advocate",
+      "Accountant / Chartered Accountant",
+      "Financial Analyst / Manager",
+      "Legal Advisor / Compliance Officer",
+      "Auditor"
+    ],
+    "courseInterests": [
+      "Human Rights & Law",
+      "Economics & Finance",
+      "Business & Entrepreneurship",
+      "Mathematics",
+      "Leadership & Management"
+    ]
+  },
+  {
+    "name": "MBChB",
+    "description": "±300 candidates selected annually. After internship (2 years) and community service year eligible to register at HPCSA as Independent Medical Practitioner.",
+    "yearOfStudy": "6",
+    "minimumAPS": "38",
+    "programType": "Undergraduate",
+    "NQFLevel": "8",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Health Sciences",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "MBChB",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "MBChB",
+        "subject": "Physical Sciences",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "MBChB",
+        "subject": "Life Sciences",
+        "notes": ""
+      }
+    ],
+    "courseCareers": [
+      "Medical Doctor / Specialist",
+      "Researcher / Research Mathematician",
+      "Government / Public Administrator"
+    ],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Biology & Life Sciences",
+      "Chemistry",
+      "Research & Science",
+      "Health & Wellness"
+    ]
+  },
+  {
+    "name": "Bachelor of Nursing",
+    "description": "±50 candidates selected annually. Community service year; register with SANC as Nurse and Midwife.",
+    "yearOfStudy": "4",
+    "minimumAPS": "25",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Health Sciences",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Bachelor of Nursing",
+        "subject": "Mathematics",
+        "notes": "Mathematics 40% OR Mathematical Literacy 70%"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "Bachelor of Nursing",
+        "subject": "Mathematical Literacy",
+        "notes": "Mathematics 40% OR Mathematical Literacy 70%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Nursing",
+        "subject": "Life Sciences",
+        "notes": ""
+      }
+    ],
+    "courseCareers": [
+      "Nurse / Midwife",
+      "Allied Health Practitioner (Chiropractor, Podiatrist, Homeopath, etc.)",
+      "Welfare / Rehabilitation Officer",
+      "Counsellor / Therapist"
+    ],
+    "courseInterests": [
+      "Nursing & Caregiving",
+      "Medicine & Healthcare",
+      "Health & Wellness",
+      "Community Service",
+      "Biology & Life Sciences"
+    ]
+  },
+  {
+    "name": "BSc in Dietetics",
+    "description": "±35 candidates selected annually. Community service year; register at HPCSA as Dietitian.",
+    "yearOfStudy": "4",
+    "minimumAPS": "25",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Health Sciences",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc in Dietetics",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc in Dietetics",
+        "subject": "Physical Sciences",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc in Dietetics",
+        "subject": "Life Sciences",
+        "notes": ""
+      }
+    ],
+    "courseCareers": [
+      "Nutritionist / Dietitian",
+      "Researcher / Research Mathematician",
+      "Allied Health Practitioner (Chiropractor, Podiatrist, Homeopath, etc.)",
+      "Laboratory Scientist",
+      "Food Scientist / Technologist"
+    ],
+    "courseInterests": [
+      "Health & Wellness",
+      "Biology & Life Sciences",
+      "Chemistry",
+      "Research & Science",
+      "Medicine & Healthcare"
+    ]
+  },
+  {
+    "name": "Bachelor of Occupational Therapy",
+    "description": "±50 candidates selected annually. Community service year; register at HPCSA as Occupational Therapist.",
+    "yearOfStudy": "4",
+    "minimumAPS": "25",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Health Sciences",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "Bachelor of Occupational Therapy",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Occupational Therapy",
+        "subject": "Life Sciences",
+        "notes": ""
+      }
+    ],
+    "courseCareers": [
+      "Occupational Therapist",
+      "Allied Health Practitioner (Chiropractor, Podiatrist, Homeopath, etc.)",
+      "Counsellor / Therapist",
+      "Welfare / Rehabilitation Officer"
+    ],
+    "courseInterests": [
+      "Health & Wellness",
+      "Medicine & Healthcare",
+      "Nursing & Caregiving",
+      "Community Service",
+      "Biology & Life Sciences"
+    ]
+  },
+  {
+    "name": "BSc in Physiotherapy",
+    "description": "±55 candidates selected annually. Community service year; register at HPCSA as Physiotherapist.",
+    "yearOfStudy": "4",
+    "minimumAPS": "25",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Health Sciences",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc in Physiotherapy",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc in Physiotherapy",
+        "subject": "Physical Sciences",
+        "notes": ""
+      }
+    ],
+    "courseCareers": [
+      "Physiotherapist / Biokineticist",
+      "Sports Scientist / Coach / Manager",
+      "Allied Health Practitioner (Chiropractor, Podiatrist, Homeopath, etc.)",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Health & Wellness",
+      "Sports & Recreation",
+      "Biology & Life Sciences",
+      "Medicine & Healthcare",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "Bachelor of Speech-Language and Hearing Therapy",
+    "description": "±30 candidates selected annually. Community service year; register at HPCSA as Speech-Language Therapist. At least TWO of the following THREE languages at 60%: English AND/OR Afrikaans AND/OR a third SA language.",
+    "yearOfStudy": "4",
+    "minimumAPS": "25",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Health Sciences",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Speech-Language and Hearing Therapy",
+        "subject": "Physical Sciences",
+        "notes": "Physical Sciences OR Life Sciences 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Speech-Language and Hearing Therapy",
+        "subject": "Life Sciences",
+        "notes": "Physical Sciences OR Life Sciences 50%"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Speech-Language and Hearing Therapy",
+        "subject": "English HL",
+        "notes": "At least TWO of THREE languages at 60%"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Speech-Language and Hearing Therapy",
+        "subject": "Afrikaans HL",
+        "notes": "At least TWO of THREE languages at 60%"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Speech-Language and Hearing Therapy",
+        "subject": "English FAL",
+        "notes": "At least TWO of THREE languages at 60%"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Speech-Language and Hearing Therapy",
+        "subject": "Afrikaans FAL",
+        "notes": "At least TWO of THREE languages at 60%"
+      }
+    ],
+    "courseCareers": [
+      "Allied Health Practitioner (Chiropractor, Podiatrist, Homeopath, etc.)",
+      "Counsellor / Therapist",
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Languages & Linguistics",
+      "Health & Wellness",
+      "Community Service",
+      "Communication"
+    ]
+  },
+  {
+    "name": "BSc Biodiversity and Ecology",
+    "description": "Focal areas: Climate Change Ecology; Plant and Animal Biodiversity; Plants and Microbes. Selection mark: [(Maths x 2) + 5 other subjects] ÷ 7",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Science",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc Biodiversity and Ecology",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Biodiversity and Ecology",
+        "subject": "Physical Sciences",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Biodiversity and Ecology",
+        "subject": "Afrikaans HL",
+        "notes": "Afrikaans OR English HL or FAL 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Biodiversity and Ecology",
+        "subject": "English HL",
+        "notes": "Afrikaans OR English HL or FAL 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Biodiversity and Ecology",
+        "subject": "Afrikaans FAL",
+        "notes": "Afrikaans OR English HL or FAL 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Biodiversity and Ecology",
+        "subject": "English FAL",
+        "notes": "Afrikaans OR English HL or FAL 50%"
+      }
+    ],
+    "courseCareers": [
+      "Nature Conservationist / Ecologist",
+      "Environmental / Ecological Scientist",
+      "Biologist / Biochemist / Biotechnologist",
+      "Researcher / Research Mathematician",
+      "Environmental Manager / Analyst"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Nature & Outdoors",
+      "Environment & Sustainability",
+      "Research & Science",
+      "Chemistry"
+    ]
+  },
+  {
+    "name": "BSc Human Life Sciences",
+    "description": "Focal areas: Biology; Biology with Psychology. Maths 60% or 70% depending on first-year subject choice.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Science",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc Human Life Sciences",
+        "subject": "Mathematics",
+        "notes": "60% (Biology) or 70% (if taking Maths + Physics first year)"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Human Life Sciences",
+        "subject": "Physical Sciences",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Human Life Sciences",
+        "subject": "Afrikaans HL",
+        "notes": "Afrikaans OR English HL or FAL 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Human Life Sciences",
+        "subject": "English HL",
+        "notes": "Afrikaans OR English HL or FAL 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Human Life Sciences",
+        "subject": "Afrikaans FAL",
+        "notes": "Afrikaans OR English HL or FAL 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Human Life Sciences",
+        "subject": "English FAL",
+        "notes": "Afrikaans OR English HL or FAL 50%"
+      }
+    ],
+    "courseCareers": [
+      "Biologist / Biochemist / Biotechnologist",
+      "Researcher / Research Mathematician",
+      "Laboratory Scientist",
+      "Medical Doctor / Specialist",
+      "Psychologist (Clinical / Educational / Industrial)"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Research & Science",
+      "Health & Wellness",
+      "Psychology & Mental Health",
+      "Chemistry"
+    ]
+  },
+  {
+    "name": "BSc Molecular Biology and Biotechnology",
+    "description": "Maths 60% or 70% depending on first-year subject choice.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Science",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc Molecular Biology and Biotechnology",
+        "subject": "Mathematics",
+        "notes": "60% or 70% depending on first-year subject choice"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Molecular Biology and Biotechnology",
+        "subject": "Physical Sciences",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Molecular Biology and Biotechnology",
+        "subject": "Afrikaans HL",
+        "notes": "Afrikaans OR English HL or FAL 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Molecular Biology and Biotechnology",
+        "subject": "English HL",
+        "notes": "Afrikaans OR English HL or FAL 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Molecular Biology and Biotechnology",
+        "subject": "Afrikaans FAL",
+        "notes": "Afrikaans OR English HL or FAL 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Molecular Biology and Biotechnology",
+        "subject": "English FAL",
+        "notes": "Afrikaans OR English HL or FAL 50%"
+      }
+    ],
+    "courseCareers": [
+      "Biologist / Biochemist / Biotechnologist",
+      "Geneticist / Microbiologist",
+      "Researcher / Research Mathematician",
+      "Laboratory Scientist",
+      "Food Scientist / Technologist"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Chemistry",
+      "Research & Science",
+      "Health & Wellness",
+      "Environment & Sustainability"
+    ]
+  },
+  {
+    "name": "BSc Sport Science",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Science",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc Sport Science",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Sport Science",
+        "subject": "Physical Sciences",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Sport Science",
+        "subject": "Afrikaans HL",
+        "notes": "Afrikaans OR English HL or FAL 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Sport Science",
+        "subject": "English HL",
+        "notes": "Afrikaans OR English HL or FAL 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Sport Science",
+        "subject": "Afrikaans FAL",
+        "notes": "Afrikaans OR English HL or FAL 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Sport Science",
+        "subject": "English FAL",
+        "notes": "Afrikaans OR English HL or FAL 50%"
+      }
+    ],
+    "courseCareers": [
+      "Sports Scientist / Coach / Manager",
+      "Physiotherapist / Biokineticist",
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Allied Health Practitioner (Chiropractor, Podiatrist, Homeopath, etc.)",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Sports & Recreation",
+      "Health & Wellness",
+      "Biology & Life Sciences",
+      "Research & Science",
+      "Education & Teaching"
+    ]
+  },
+  {
+    "name": "BSc Chemistry",
+    "description": "Focal areas: Chemistry and Polymer Science; Chemical Biology; Applied and Sustainable Chemistry.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Science",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "BSc Chemistry",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Chemistry",
+        "subject": "Physical Sciences",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Chemistry",
+        "subject": "Afrikaans HL",
+        "notes": "Afrikaans OR English HL or FAL 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Chemistry",
+        "subject": "English HL",
+        "notes": "Afrikaans OR English HL or FAL 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Chemistry",
+        "subject": "Afrikaans FAL",
+        "notes": "Afrikaans OR English HL or FAL 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Chemistry",
+        "subject": "English FAL",
+        "notes": "Afrikaans OR English HL or FAL 50%"
+      }
+    ],
+    "courseCareers": [
+      "Chemist / Analytical Chemist",
+      "Researcher / Research Mathematician",
+      "Materials Scientist",
+      "Environmental / Ecological Scientist",
+      "Laboratory Scientist"
+    ],
+    "courseInterests": [
+      "Chemistry",
+      "Research & Science",
+      "Environment & Sustainability",
+      "Manufacturing & Production",
+      "Biology & Life Sciences"
+    ]
+  },
+  {
+    "name": "BSc Earth Science",
+    "description": "Focal areas: Applied Earth Science; Geo-environmental Science. Maths 60% or 70% depending on first-year subject choice.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Science",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc Earth Science",
+        "subject": "Mathematics",
+        "notes": "60% or 70% depending on first-year subject choice"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Earth Science",
+        "subject": "Physical Sciences",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Earth Science",
+        "subject": "Afrikaans HL",
+        "notes": "Afrikaans OR English HL or FAL 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Earth Science",
+        "subject": "English HL",
+        "notes": "Afrikaans OR English HL or FAL 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Earth Science",
+        "subject": "Afrikaans FAL",
+        "notes": "Afrikaans OR English HL or FAL 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Earth Science",
+        "subject": "English FAL",
+        "notes": "Afrikaans OR English HL or FAL 50%"
+      }
+    ],
+    "courseCareers": [
+      "Geologist / Geographer",
+      "Environmental / Ecological Scientist",
+      "Mining / Geotechnical Engineer",
+      "Environmental Manager / Analyst",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Environment & Sustainability",
+      "Research & Science",
+      "Nature & Outdoors",
+      "Chemistry",
+      "Physics"
+    ]
+  },
+  {
+    "name": "BSc GeoInformatics",
+    "description": "Maths 60%, or 70% if Computer Science chosen as uni subject.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Science",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc GeoInformatics",
+        "subject": "Mathematics",
+        "notes": "60% or 70% if Computer Science chosen as uni subject"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc GeoInformatics",
+        "subject": "Physical Sciences",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc GeoInformatics",
+        "subject": "Afrikaans HL",
+        "notes": "Afrikaans OR English HL or FAL 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc GeoInformatics",
+        "subject": "English HL",
+        "notes": "Afrikaans OR English HL or FAL 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc GeoInformatics",
+        "subject": "Afrikaans FAL",
+        "notes": "Afrikaans OR English HL or FAL 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc GeoInformatics",
+        "subject": "English FAL",
+        "notes": "Afrikaans OR English HL or FAL 50%"
+      }
+    ],
+    "courseCareers": [
+      "GIS Specialist / Geomatics Engineer",
+      "Environmental Manager / Analyst",
+      "Urban / Town / Regional Planner",
+      "Data Scientist / Analyst",
+      "Geologist / Geographer"
+    ],
+    "courseInterests": [
+      "Data & Analytics",
+      "Environment & Sustainability",
+      "Urban Planning",
+      "Research & Science",
+      "Computer Programming"
+    ]
+  },
+  {
+    "name": "BSc Physics",
+    "description": "Focal areas: Laser Physics (Physical); Laser Physics (Biological); Theoretical Physics.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Science",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "BSc Physics",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Physics",
+        "subject": "Physical Sciences",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Physics",
+        "subject": "Afrikaans HL",
+        "notes": "Afrikaans OR English HL or FAL 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Physics",
+        "subject": "English HL",
+        "notes": "Afrikaans OR English HL or FAL 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Physics",
+        "subject": "Afrikaans FAL",
+        "notes": "Afrikaans OR English HL or FAL 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Physics",
+        "subject": "English FAL",
+        "notes": "Afrikaans OR English HL or FAL 50%"
+      }
+    ],
+    "courseCareers": [
+      "Physicist / Astronomer",
+      "Researcher / Research Mathematician",
+      "Data Scientist / Analyst",
+      "Environmental / Ecological Scientist",
+      "Laboratory Scientist"
+    ],
+    "courseInterests": [
+      "Physics",
+      "Mathematics",
+      "Research & Science",
+      "Astronomy",
+      "Engineering & Technology"
+    ]
+  },
+  {
+    "name": "BSc Mathematical Sciences",
+    "description": "Focal areas: Applied Mathematics; Mathematics; Operations Research. If Chemistry or Physics as uni subject: Phys Sci 50%.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Science",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "BSc Mathematical Sciences",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Mathematical Sciences",
+        "subject": "Afrikaans HL",
+        "notes": "Afrikaans OR English HL or FAL 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Mathematical Sciences",
+        "subject": "English HL",
+        "notes": "Afrikaans OR English HL or FAL 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Mathematical Sciences",
+        "subject": "Afrikaans FAL",
+        "notes": "Afrikaans OR English HL or FAL 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Mathematical Sciences",
+        "subject": "English FAL",
+        "notes": "Afrikaans OR English HL or FAL 50%"
+      }
+    ],
+    "courseCareers": [
+      "Researcher / Research Mathematician",
+      "Data Scientist / Analyst",
+      "Actuary / Actuarial Analyst",
+      "Financial Analyst / Manager",
+      "AI / Machine Learning Engineer"
+    ],
+    "courseInterests": [
+      "Mathematics",
+      "Research & Science",
+      "Data & Analytics",
+      "Physics",
+      "Engineering & Technology"
+    ]
+  },
+  {
+    "name": "BSc Computer Science",
+    "description": "Focal areas: General Computer Science; Computer Systems; Data Science. If Chemistry or Physics as uni subject: Phys Sci 50%.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Science",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "BSc Computer Science",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Computer Science",
+        "subject": "Afrikaans HL",
+        "notes": "Afrikaans OR English HL or FAL 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Computer Science",
+        "subject": "English HL",
+        "notes": "Afrikaans OR English HL or FAL 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Computer Science",
+        "subject": "Afrikaans FAL",
+        "notes": "Afrikaans OR English HL or FAL 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Computer Science",
+        "subject": "English FAL",
+        "notes": "Afrikaans OR English HL or FAL 50%"
+      }
+    ],
+    "courseCareers": [
+      "Software Developer / Engineer",
+      "Data Scientist / Analyst",
+      "Computer Scientist / Programmer",
+      "AI / Machine Learning Engineer",
+      "Cybersecurity Analyst"
+    ],
+    "courseInterests": [
+      "Computer Programming",
+      "Mathematics",
+      "Data & Analytics",
+      "Artificial Intelligence",
+      "Engineering & Technology"
+    ]
+  },
+  {
+    "name": "BSc Interdisciplinary",
+    "description": "Focal areas: Biomedical Mathematical Sciences; Applied Medicinal Chemistry; Bioinformatics and Computational Biology; Biomathematics.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Science",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "BSc Interdisciplinary",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Interdisciplinary",
+        "subject": "Physical Sciences",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Interdisciplinary",
+        "subject": "Afrikaans HL",
+        "notes": "Afrikaans OR English HL or FAL 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Interdisciplinary",
+        "subject": "English HL",
+        "notes": "Afrikaans OR English HL or FAL 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Interdisciplinary",
+        "subject": "Afrikaans FAL",
+        "notes": "Afrikaans OR English HL or FAL 50%"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Interdisciplinary",
+        "subject": "English FAL",
+        "notes": "Afrikaans OR English HL or FAL 50%"
+      }
+    ],
+    "courseCareers": [
+      "Data Scientist / Analyst",
+      "Biologist / Biochemist / Biotechnologist",
+      "Chemist / Analytical Chemist",
+      "Researcher / Research Mathematician",
+      "AI / Machine Learning Engineer"
+    ],
+    "courseInterests": [
+      "Mathematics",
+      "Biology & Life Sciences",
+      "Chemistry",
+      "Research & Science",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "name": "Bachelor of Data Science - Computer Science / Applied Mathematics / Statistical Physics (Science)",
+    "description": "Interfaculty programme. Focal areas: Computer Science; Applied Mathematics; Statistical Physics.",
+    "yearOfStudy": "4",
+    "minimumAPS": "42",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Science",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "80",
+        "isRequired": true,
+        "courseName": "Bachelor of Data Science - Computer Science / Applied Mathematics / Statistical Physics (Science)",
+        "subject": "Mathematics",
+        "notes": ""
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Data Science - Computer Science / Applied Mathematics / Statistical Physics (Science)",
+        "subject": "Afrikaans HL",
+        "notes": "Afrikaans HL OR English HL OR Afrikaans FAL 75% OR English FAL 75%"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Data Science - Computer Science / Applied Mathematics / Statistical Physics (Science)",
+        "subject": "English HL",
+        "notes": "Afrikaans HL OR English HL OR Afrikaans FAL 75% OR English FAL 75%"
+      },
+      {
+        "minimumRequiredMark": "75",
+        "isRequired": false,
+        "courseName": "Bachelor of Data Science - Computer Science / Applied Mathematics / Statistical Physics (Science)",
+        "subject": "Afrikaans FAL",
+        "notes": "Afrikaans HL OR English HL OR Afrikaans FAL 75% OR English FAL 75%"
+      },
+      {
+        "minimumRequiredMark": "75",
+        "isRequired": false,
+        "courseName": "Bachelor of Data Science - Computer Science / Applied Mathematics / Statistical Physics (Science)",
+        "subject": "English FAL",
+        "notes": "Afrikaans HL OR English HL OR Afrikaans FAL 75% OR English FAL 75%"
+      }
+    ],
+    "courseCareers": [
+      "Data Scientist / Analyst",
+      "AI / Machine Learning Engineer",
+      "Software Developer / Engineer",
+      "Researcher / Research Mathematician",
+      "Computer Scientist / Programmer"
+    ],
+    "courseInterests": [
+      "Data & Analytics",
+      "Mathematics",
+      "Computer Programming",
+      "Artificial Intelligence",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "BTh (Bachelor of Theology)",
+    "description": "ECP available for aggregate 55-59.9%.",
+    "yearOfStudy": "3",
+    "minimumAPS": "25",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Theology & Religion",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Counsellor / Therapist",
+      "Social Worker / Development Practitioner",
+      "Community Service"
+    ],
+    "courseInterests": [
+      "Religion & Theology",
+      "Community Service",
+      "Philosophy & Ethics",
+      "Social Sciences",
+      "Education & Teaching"
+    ]
+  },
+  {
+    "name": "BDiv (Bachelor of Divinity)",
+    "description": "First step in ministerial training for DRC, URC, Presbyterian, Anglican, Volkskerk. DRC candidates also need Postgraduate Diploma in Theology. ECP available for aggregate 55-59.9%.",
+    "yearOfStudy": "4",
+    "minimumAPS": "25",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "stellenbosch",
+    "faculty": "Faculty of Theology & Religion",
+    "requiresNBT": false,
+    "requiresPortfolio": false,
+    "requiresInterviewOrAudition": false,
+    "requiresLetterOrResume": false,
+    "campus": "Stellenbosch",
+    "courseSubjects": [],
+    "courseCareers": [
+      "Counsellor / Therapist",
+      "Social Worker / Development Practitioner",
+      "Teacher (Primary / Secondary / Subject-Specific)"
+    ],
+    "courseInterests": [
+      "Religion & Theology",
+      "Community Service",
+      "Philosophy & Ethics",
+      "Social Sciences",
+      "Leadership & Management"
+    ]
+  }
+]

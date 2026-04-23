@@ -1,0 +1,2537 @@
+[
+  {
+    "name": "Bachelor of Commerce (BCom) - General",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "38",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Commerce, Law & Management",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce (BCom) - General",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce (BCom) - General",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce (BCom) - General",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Business Manager / Executive",
+      "Entrepreneur / Startup Founder",
+      "Management Consultant",
+      "Operations Manager"
+    ],
+    "courseInterests": [
+      "Business & Entrepreneurship",
+      "Leadership & Management",
+      "Economics & Finance"
+    ]
+  },
+  {
+    "name": "Bachelor of Commerce (BCom) - Information Systems",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "38",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Commerce, Law & Management",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce (BCom) - Information Systems",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce (BCom) - Information Systems",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce (BCom) - Information Systems",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Software Developer / Engineer",
+      "IT Manager / Support Specialist",
+      "Data Scientist / Analyst",
+      "Business Manager / Executive"
+    ],
+    "courseInterests": [
+      "Business & Entrepreneurship",
+      "Computer Programming",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "name": "Bachelor of Commerce (BCom) - Politics, Philosophy and Economics",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "38",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Commerce, Law & Management",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce (BCom) - Politics, Philosophy and Economics",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce (BCom) - Politics, Philosophy and Economics",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce (BCom) - Politics, Philosophy and Economics",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Policy Analyst / Researcher",
+      "Government / Public Administrator",
+      "Management Consultant",
+      "Foreign Service Officer"
+    ],
+    "courseInterests": [
+      "Politics & Governance",
+      "Philosophy & Ethics",
+      "Economics & Finance"
+    ]
+  },
+  {
+    "name": "Bachelor of Accounting Science",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "44",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Commerce, Law & Management",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Accounting Science",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Accounting Science",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "Bachelor of Accounting Science",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Accountant / Chartered Accountant",
+      "Auditor",
+      "Financial Analyst / Manager",
+      "Tax Consultant"
+    ],
+    "courseInterests": [
+      "Economics & Finance",
+      "Mathematics",
+      "Business & Entrepreneurship"
+    ]
+  },
+  {
+    "name": "Bachelor of Accounting",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "38",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Commerce, Law & Management",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Accounting",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Accounting",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Accounting",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Accountant / Chartered Accountant",
+      "Auditor",
+      "Financial Analyst / Manager"
+    ],
+    "courseInterests": [
+      "Economics & Finance",
+      "Mathematics",
+      "Business & Entrepreneurship"
+    ]
+  },
+  {
+    "name": "Bachelor of Economic Science",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "42",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Commerce, Law & Management",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Economic Science",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Economic Science",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "80",
+        "isRequired": true,
+        "courseName": "Bachelor of Economic Science",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Financial Analyst / Manager",
+      "Actuary / Actuarial Analyst",
+      "Investment Advisor / Stockbroker",
+      "Risk Manager"
+    ],
+    "courseInterests": [
+      "Economics & Finance",
+      "Mathematics",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "name": "Bachelor of Commerce with Law",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "43",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Commerce, Law & Management",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce with Law",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce with Law",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce with Law",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Lawyer / Attorney / Advocate",
+      "Legal Advisor / Compliance Officer",
+      "Business Manager / Executive"
+    ],
+    "courseInterests": [
+      "Human Rights & Law",
+      "Business & Entrepreneurship",
+      "Politics & Governance"
+    ]
+  },
+  {
+    "name": "Bachelor of Laws LLB (four-year, min APS 46, English 6, Math 4, MathLit 6)",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "46",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Commerce, Law & Management",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "Bachelor of Laws LLB (four-year, min APS 46, English 6, Math 4, MathLit 6)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "Bachelor of Laws LLB (four-year, min APS 46, English 6, Math 4, MathLit 6)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Laws LLB (four-year, min APS 46, English 6, Math 4, MathLit 6)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "Bachelor of Laws LLB (four-year, min APS 46, English 6, Math 4, MathLit 6)",
+        "subject": "Mathematical Literacy"
+      }
+    ],
+    "courseCareers": [
+      "Lawyer / Attorney / Advocate",
+      "Magistrate / Public Prosecutor",
+      "Legal Advisor / Compliance Officer"
+    ],
+    "courseInterests": [
+      "Human Rights & Law",
+      "Politics & Governance",
+      "Leadership & Management"
+    ]
+  },
+  {
+    "name": "Bachelor of Engineering - Chemical Engineering",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "42",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering - Chemical Engineering",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering - Chemical Engineering",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering - Chemical Engineering",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering - Chemical Engineering",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Chemical Engineer",
+      "Environmental Engineer",
+      "Materials Scientist"
+    ],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Chemistry",
+      "Environment & Sustainability"
+    ]
+  },
+  {
+    "name": "Bachelor of Engineering - Metallurgy and Materials Engineering",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "42",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering - Metallurgy and Materials Engineering",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering - Metallurgy and Materials Engineering",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering - Metallurgy and Materials Engineering",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering - Metallurgy and Materials Engineering",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": ["Materials Scientist", "Mining / Geotechnical Engineer"],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Physics",
+      "Manufacturing & Production"
+    ]
+  },
+  {
+    "name": "Bachelor of Engineering - Civil Engineering",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "42",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering - Civil Engineering",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering - Civil Engineering",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering - Civil Engineering",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering - Civil Engineering",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Civil / Structural Engineer",
+      "Transport / Roads Engineer",
+      "Environmental Engineer"
+    ],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Construction & Building",
+      "Environment & Sustainability"
+    ]
+  },
+  {
+    "name": "Bachelor of Engineering - Electrical Engineering",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "42",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering - Electrical Engineering",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering - Electrical Engineering",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering - Electrical Engineering",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering - Electrical Engineering",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Electrical / Electronics Engineer",
+      "Telecommunications Engineer",
+      "Robotics / Control Systems Engineer"
+    ],
+    "courseInterests": ["Engineering & Technology", "Electronics", "Physics"]
+  },
+  {
+    "name": "Bachelor of Engineering - Biomedical Engineering",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "42",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering - Biomedical Engineering",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering - Biomedical Engineering",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering - Biomedical Engineering",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering - Biomedical Engineering",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Biomedical Engineer",
+      "Medical Doctor / Specialist",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Medicine & Healthcare",
+      "Biology & Life Sciences"
+    ]
+  },
+  {
+    "name": "Bachelor of Arts - Digital Arts (Electrical and Information Engineering)",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "42",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts - Digital Arts (Electrical and Information Engineering)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts - Digital Arts (Electrical and Information Engineering)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts - Digital Arts (Electrical and Information Engineering)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts - Digital Arts (Electrical and Information Engineering)",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Graphic / Visual Designer",
+      "Motion Graphics / Multimedia Artist",
+      "UX / UI Designer"
+    ],
+    "courseInterests": [
+      "Digital Media",
+      "Graphic Design",
+      "Engineering & Technology"
+    ]
+  },
+  {
+    "name": "Bachelor of Engineering - Aeronautical Engineering",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "42",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering - Aeronautical Engineering",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering - Aeronautical Engineering",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering - Aeronautical Engineering",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering - Aeronautical Engineering",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Aeronautical Engineer",
+      "Mechanical Engineer",
+      "Robotics / Control Systems Engineer"
+    ],
+    "courseInterests": ["Engineering & Technology", "Physics", "Mathematics"]
+  },
+  {
+    "name": "Bachelor of Engineering - Industrial Engineering",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "42",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering - Industrial Engineering",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering - Industrial Engineering",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering - Industrial Engineering",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering - Industrial Engineering",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Industrial / Manufacturing Engineer",
+      "Operations Manager",
+      "Project Manager"
+    ],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Leadership & Management",
+      "Manufacturing & Production"
+    ]
+  },
+  {
+    "name": "Bachelor of Engineering - Mechanical Engineering",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "42",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering - Mechanical Engineering",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering - Mechanical Engineering",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering - Mechanical Engineering",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering - Mechanical Engineering",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Mechanical Engineer",
+      "Energy Engineer",
+      "Industrial / Manufacturing Engineer"
+    ],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Physics",
+      "Manufacturing & Production"
+    ]
+  },
+  {
+    "name": "Bachelor of Engineering - Mining Engineering",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "42",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering - Mining Engineering",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering - Mining Engineering",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering - Mining Engineering",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Engineering - Mining Engineering",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Mining / Geotechnical Engineer",
+      "Mine Surveyor / Survey Technologist",
+      "Environmental Engineer"
+    ],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Nature & Outdoors",
+      "Environment & Sustainability"
+    ]
+  },
+  {
+    "name": "Bachelor of Architectural Studies (min APS 34, drawing exercise required)",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "34",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Architectural Studies (min APS 34, drawing exercise required)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Architectural Studies (min APS 34, drawing exercise required)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Architectural Studies (min APS 34, drawing exercise required)",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Architect / Landscape Architect",
+      "Set / Exhibition Designer",
+      "Interior / Spatial Designer"
+    ],
+    "courseInterests": [
+      "Construction & Building",
+      "Visual Arts",
+      "Urban Planning"
+    ]
+  },
+  {
+    "name": "Bachelor of Urban and Regional Planning",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "36",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Urban and Regional Planning",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Urban and Regional Planning",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Urban and Regional Planning",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Urban / Town / Regional Planner",
+      "Government / Public Administrator",
+      "Environmental Manager / Analyst"
+    ],
+    "courseInterests": [
+      "Urban Planning",
+      "Environment & Sustainability",
+      "Social Sciences"
+    ]
+  },
+  {
+    "name": "Bachelor of Construction Studies",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "36",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Construction Studies",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Construction Studies",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Construction Studies",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": ["Quantity Surveyor / Cost Estimator", "Project Manager"],
+    "courseInterests": [
+      "Construction & Building",
+      "Leadership & Management",
+      "Mathematics"
+    ]
+  },
+  {
+    "name": "Bachelor of Property Studies",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "36",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Engineering & the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Property Studies",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Property Studies",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Property Studies",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Quantity Surveyor / Cost Estimator",
+      "Investment Advisor / Stockbroker",
+      "Facilities Manager"
+    ],
+    "courseInterests": [
+      "Construction & Building",
+      "Economics & Finance",
+      "Business & Entrepreneurship"
+    ]
+  },
+  {
+    "name": "Bachelor of Health Sciences - Biomedical Sciences",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Health Sciences - Biomedical Sciences",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Health Sciences - Biomedical Sciences",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Health Sciences - Biomedical Sciences",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Health Sciences - Biomedical Sciences",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Biologist / Biochemist / Biotechnologist",
+      "Laboratory Scientist",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Research & Science",
+      "Health & Wellness"
+    ]
+  },
+  {
+    "name": "Bachelor of Health Sciences - Biokinetics",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Health Sciences - Biokinetics",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Health Sciences - Biokinetics",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Health Sciences - Biokinetics",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Health Sciences - Biokinetics",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Physiotherapist / Biokineticist",
+      "Sports Scientist / Coach / Manager"
+    ],
+    "courseInterests": [
+      "Sports & Recreation",
+      "Health & Wellness",
+      "Biology & Life Sciences"
+    ]
+  },
+  {
+    "name": "Bachelor of Health Sciences - Health Systems Sciences",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Health Sciences - Health Systems Sciences",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Health Sciences - Health Systems Sciences",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Health Sciences - Health Systems Sciences",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Health Sciences - Health Systems Sciences",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Government / Public Administrator",
+      "Policy Analyst / Researcher"
+    ],
+    "courseInterests": [
+      "Public Health",
+      "Social Sciences",
+      "Leadership & Management"
+    ]
+  },
+  {
+    "name": "Bachelor of Clinical Medical Practice (min English 4, MathLit 7)",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Clinical Medical Practice (min English 4, MathLit 7)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Clinical Medical Practice (min English 4, MathLit 7)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Clinical Medical Practice (min English 4, MathLit 7)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "80",
+        "isRequired": false,
+        "courseName": "Bachelor of Clinical Medical Practice (min English 4, MathLit 7)",
+        "subject": "Mathematical Literacy"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Clinical Medical Practice (min English 4, MathLit 7)",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Medical Doctor / Specialist",
+      "Paramedic / Emergency Care Practitioner"
+    ],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Health & Wellness",
+      "Community Service"
+    ]
+  },
+  {
+    "name": "Bachelor of Medicine and Surgery (MBBCh)",
+    "description": "",
+    "yearOfStudy": "6",
+    "minimumAPS": "",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Medicine and Surgery (MBBCh)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Medicine and Surgery (MBBCh)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Medicine and Surgery (MBBCh)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Medicine and Surgery (MBBCh)",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Medical Doctor / Specialist",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Biology & Life Sciences",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "Bachelor of Dental Science (min Life Sciences 5 AND Physical Sciences 5)",
+    "description": "",
+    "yearOfStudy": "5",
+    "minimumAPS": "",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Dental Science (min Life Sciences 5 AND Physical Sciences 5)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Dental Science (min Life Sciences 5 AND Physical Sciences 5)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Dental Science (min Life Sciences 5 AND Physical Sciences 5)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Dental Science (min Life Sciences 5 AND Physical Sciences 5)",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Dental Science (min Life Sciences 5 AND Physical Sciences 5)",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": ["Dentist / Oral Health Specialist"],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Biology & Life Sciences",
+      "Health & Wellness"
+    ]
+  },
+  {
+    "name": "Bachelor of Oral Health Sciences (min English 4, MathLit 7)",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Oral Health Sciences (min English 4, MathLit 7)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Oral Health Sciences (min English 4, MathLit 7)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Oral Health Sciences (min English 4, MathLit 7)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "80",
+        "isRequired": false,
+        "courseName": "Bachelor of Oral Health Sciences (min English 4, MathLit 7)",
+        "subject": "Mathematical Literacy"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Oral Health Sciences (min English 4, MathLit 7)",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": ["Dentist / Oral Health Specialist"],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Health & Wellness",
+      "Biology & Life Sciences"
+    ]
+  },
+  {
+    "name": "Bachelor of Nursing",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Nursing",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Nursing",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Nursing",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Nursing",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": ["Nurse / Midwife"],
+    "courseInterests": [
+      "Nursing & Caregiving",
+      "Health & Wellness",
+      "Community Service"
+    ]
+  },
+  {
+    "name": "Bachelor of Pharmacy",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Pharmacy",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Pharmacy",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Pharmacy",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Pharmacy",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": ["Pharmacist"],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Chemistry",
+      "Biology & Life Sciences"
+    ]
+  },
+  {
+    "name": "Bachelor of Occupational Therapy",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Occupational Therapy",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Occupational Therapy",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Occupational Therapy",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Occupational Therapy",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": ["Occupational Therapist"],
+    "courseInterests": [
+      "Health & Wellness",
+      "Community Service",
+      "Psychology & Mental Health"
+    ]
+  },
+  {
+    "name": "Bachelor of Physiotherapy",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Physiotherapy",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Physiotherapy",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Physiotherapy",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Physiotherapy",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Physiotherapist / Biokineticist",
+      "Sports Scientist / Coach / Manager"
+    ],
+    "courseInterests": [
+      "Sports & Recreation",
+      "Health & Wellness",
+      "Biology & Life Sciences"
+    ]
+  },
+  {
+    "name": "Bachelor of Arts (BA)",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "36",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts (BA)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts (BA)",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Journalist / Editor / Content Creator",
+      "Social Worker / Development Practitioner",
+      "Policy Analyst / Researcher"
+    ],
+    "courseInterests": ["Social Sciences", "Communication", "Creative Writing"]
+  },
+  {
+    "name": "Bachelor of Arts with Law (min APS 43, Math 3, MathLit 4)",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "43",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts with Law (min APS 43, Math 3, MathLit 4)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts with Law (min APS 43, Math 3, MathLit 4)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts with Law (min APS 43, Math 3, MathLit 4)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Arts with Law (min APS 43, Math 3, MathLit 4)",
+        "subject": "Mathematical Literacy"
+      }
+    ],
+    "courseCareers": [
+      "Lawyer / Attorney / Advocate",
+      "Legal Advisor / Compliance Officer",
+      "Magistrate / Public Prosecutor"
+    ],
+    "courseInterests": [
+      "Human Rights & Law",
+      "Politics & Governance",
+      "Social Sciences"
+    ]
+  },
+  {
+    "name": "Bachelor of Arts in Digital Arts",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "36",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts in Digital Arts",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts in Digital Arts",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Graphic / Visual Designer",
+      "Motion Graphics / Multimedia Artist",
+      "UX / UI Designer"
+    ],
+    "courseInterests": ["Digital Media", "Graphic Design", "Visual Arts"]
+  },
+  {
+    "name": "Bachelor of Arts in Theatre and Performance",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "34",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts in Theatre and Performance",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts in Theatre and Performance",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Journalist / Editor / Content Creator",
+      "Set / Exhibition Designer"
+    ],
+    "courseInterests": ["Drama & Theatre", "Arts & Crafts", "Communication"]
+  },
+  {
+    "name": "Bachelor of Arts in Film and Television",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "34",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts in Film and Television",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts in Film and Television",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Journalist / Editor / Content Creator",
+      "Media Planner / Liaison",
+      "Motion Graphics / Multimedia Artist"
+    ],
+    "courseInterests": ["Film & Media", "Digital Media", "Creative Writing"]
+  },
+  {
+    "name": "Bachelor of Arts in Fine Arts",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "34",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts in Fine Arts",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts in Fine Arts",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": ["Graphic / Visual Designer", "Set / Exhibition Designer"],
+    "courseInterests": ["Visual Arts", "Arts & Crafts", "Graphic Design"]
+  },
+  {
+    "name": "Bachelor of Music",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "34",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Music",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Music",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Journalist / Editor / Content Creator",
+      "Copywriter / Technical Writer"
+    ],
+    "courseInterests": ["Music", "Arts & Crafts", "Education & Teaching"]
+  },
+  {
+    "name": "Bachelor of Education - Foundation Phase Teaching (min Math 4, MathLit 5)",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "37",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Education - Foundation Phase Teaching (min Math 4, MathLit 5)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Education - Foundation Phase Teaching (min Math 4, MathLit 5)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Education - Foundation Phase Teaching (min Math 4, MathLit 5)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Education - Foundation Phase Teaching (min Math 4, MathLit 5)",
+        "subject": "Mathematical Literacy"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Early Childhood Educator",
+      "Curriculum Developer"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Community Service",
+      "Social Sciences"
+    ]
+  },
+  {
+    "name": "Bachelor of Education - Intermediate Phase Teaching (min Math 4, MathLit 5)",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "37",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Education - Intermediate Phase Teaching (min Math 4, MathLit 5)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Education - Intermediate Phase Teaching (min Math 4, MathLit 5)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Education - Intermediate Phase Teaching (min Math 4, MathLit 5)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Education - Intermediate Phase Teaching (min Math 4, MathLit 5)",
+        "subject": "Mathematical Literacy"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Curriculum Developer",
+      "Education Specialist / School Principal"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Social Sciences",
+      "Leadership & Management"
+    ]
+  },
+  {
+    "name": "Bachelor of Education - Senior Phase and FET Teaching",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "37",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Education - Senior Phase and FET Teaching",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Education - Senior Phase and FET Teaching",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Education Specialist / School Principal",
+      "Trainer / Coach / Tutor"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Leadership & Management",
+      "Communication"
+    ]
+  },
+  {
+    "name": "Bachelor of Speech-Language Pathology",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "34",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Speech-Language Pathology",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Speech-Language Pathology",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Speech-Language Pathology",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": ["Counsellor / Therapist"],
+    "courseInterests": [
+      "Health & Wellness",
+      "Communication",
+      "Psychology & Mental Health"
+    ]
+  },
+  {
+    "name": "Bachelor of Audiology",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "34",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Audiology",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Audiology",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Audiology",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Allied Health Practitioner (Chiropractor, Podiatrist, Homeopath, etc.)",
+      "Counsellor / Therapist"
+    ],
+    "courseInterests": [
+      "Health & Wellness",
+      "Biology & Life Sciences",
+      "Communication"
+    ]
+  },
+  {
+    "name": "Bachelor of Social Work",
+    "description": "",
+    "yearOfStudy": "4",
+    "minimumAPS": "34",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Social Work",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Social Work",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Social Worker / Development Practitioner",
+      "Counsellor / Therapist",
+      "Welfare / Rehabilitation Officer"
+    ],
+    "courseInterests": [
+      "Social Sciences",
+      "Community Service",
+      "Psychology & Mental Health"
+    ]
+  },
+  {
+    "name": "Bachelor of Science - General",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "42",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science - General",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science - General",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science - General",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Researcher / Research Mathematician",
+      "Laboratory Scientist",
+      "Biologist / Biochemist / Biotechnologist"
+    ],
+    "courseInterests": [
+      "Research & Science",
+      "Biology & Life Sciences",
+      "Chemistry"
+    ]
+  },
+  {
+    "name": "Bachelor of Science - Biological Sciences",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "43",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science - Biological Sciences",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science - Biological Sciences",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science - Biological Sciences",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Biologist / Biochemist / Biotechnologist",
+      "Geneticist / Microbiologist",
+      "Environmental / Ecological Scientist"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Research & Science",
+      "Nature & Outdoors"
+    ]
+  },
+  {
+    "name": "Bachelor of Science - Geographical and Archaeological Sciences",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "42",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science - Geographical and Archaeological Sciences",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science - Geographical and Archaeological Sciences",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science - Geographical and Archaeological Sciences",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Geologist / Geographer",
+      "GIS Specialist / Geomatics Engineer",
+      "Environmental Manager / Analyst"
+    ],
+    "courseInterests": [
+      "Nature & Outdoors",
+      "Research & Science",
+      "Environment & Sustainability"
+    ]
+  },
+  {
+    "name": "Bachelor of Science - Geospatial Sciences",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "42",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science - Geospatial Sciences",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science - Geospatial Sciences",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science - Geospatial Sciences",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "GIS Specialist / Geomatics Engineer",
+      "Urban / Town / Regional Planner"
+    ],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Urban Planning",
+      "Environment & Sustainability"
+    ]
+  },
+  {
+    "name": "Bachelor of Science - Environmental Studies",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "42",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science - Environmental Studies",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science - Environmental Studies",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science - Environmental Studies",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Environmental / Ecological Scientist",
+      "Nature Conservationist / Ecologist",
+      "Environmental Manager / Analyst"
+    ],
+    "courseInterests": [
+      "Environment & Sustainability",
+      "Nature & Outdoors",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "Bachelor of Science - Geological Sciences (min Math 6, Physical Sciences 5)",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "42",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science - Geological Sciences (min Math 6, Physical Sciences 5)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science - Geological Sciences (min Math 6, Physical Sciences 5)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "Bachelor of Science - Geological Sciences (min Math 6, Physical Sciences 5)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science - Geological Sciences (min Math 6, Physical Sciences 5)",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Geologist / Geographer",
+      "Mining / Geotechnical Engineer",
+      "Environmental / Ecological Scientist"
+    ],
+    "courseInterests": [
+      "Nature & Outdoors",
+      "Engineering & Technology",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "Bachelor of Science - Actuarial Science (min English 7, Math 7, Physical Sciences 7)",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "42",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "80",
+        "isRequired": true,
+        "courseName": "Bachelor of Science - Actuarial Science (min English 7, Math 7, Physical Sciences 7)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "80",
+        "isRequired": true,
+        "courseName": "Bachelor of Science - Actuarial Science (min English 7, Math 7, Physical Sciences 7)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "80",
+        "isRequired": true,
+        "courseName": "Bachelor of Science - Actuarial Science (min English 7, Math 7, Physical Sciences 7)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "80",
+        "isRequired": true,
+        "courseName": "Bachelor of Science - Actuarial Science (min English 7, Math 7, Physical Sciences 7)",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Actuary / Actuarial Analyst",
+      "Financial Analyst / Manager",
+      "Risk Manager",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Mathematics",
+      "Economics & Finance",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "name": "Bachelor of Science - Computational and Applied Mathematics (min Math 6)",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "44",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science - Computational and Applied Mathematics (min Math 6)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science - Computational and Applied Mathematics (min Math 6)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "Bachelor of Science - Computational and Applied Mathematics (min Math 6)",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Researcher / Research Mathematician",
+      "Data Scientist / Analyst",
+      "Software Developer / Engineer"
+    ],
+    "courseInterests": [
+      "Mathematics",
+      "Computer Programming",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "name": "Bachelor of Science - Computer Science (min Math 6)",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "44",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science - Computer Science (min Math 6)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science - Computer Science (min Math 6)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "Bachelor of Science - Computer Science (min Math 6)",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Software Developer / Engineer",
+      "Data Scientist / Analyst",
+      "AI / Machine Learning Engineer",
+      "Cybersecurity Analyst"
+    ],
+    "courseInterests": [
+      "Computer Programming",
+      "Artificial Intelligence",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "name": "Bachelor of Science - Mathematical Sciences (min English 7, Math 7, Physical Sciences 7)",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "42",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "80",
+        "isRequired": true,
+        "courseName": "Bachelor of Science - Mathematical Sciences (min English 7, Math 7, Physical Sciences 7)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "80",
+        "isRequired": true,
+        "courseName": "Bachelor of Science - Mathematical Sciences (min English 7, Math 7, Physical Sciences 7)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "80",
+        "isRequired": true,
+        "courseName": "Bachelor of Science - Mathematical Sciences (min English 7, Math 7, Physical Sciences 7)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "80",
+        "isRequired": true,
+        "courseName": "Bachelor of Science - Mathematical Sciences (min English 7, Math 7, Physical Sciences 7)",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Researcher / Research Mathematician",
+      "Data Scientist / Analyst",
+      "Actuary / Actuarial Analyst"
+    ],
+    "courseInterests": ["Mathematics", "Research & Science", "Data & Analytics"]
+  },
+  {
+    "name": "Bachelor of Science - Physical Sciences (min Math 6, Physical Sciences 5)",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "42",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science - Physical Sciences (min Math 6, Physical Sciences 5)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science - Physical Sciences (min Math 6, Physical Sciences 5)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "Bachelor of Science - Physical Sciences (min Math 6, Physical Sciences 5)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science - Physical Sciences (min Math 6, Physical Sciences 5)",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Chemist / Analytical Chemist",
+      "Physicist / Astronomer",
+      "Laboratory Scientist"
+    ],
+    "courseInterests": ["Physics", "Chemistry", "Research & Science"]
+  },
+  {
+    "name": "Bachelor of Science - Chemistry with Chemical Engineering (min Math 6, Physical Sciences 6)",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "43",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science - Chemistry with Chemical Engineering (min Math 6, Physical Sciences 6)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science - Chemistry with Chemical Engineering (min Math 6, Physical Sciences 6)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "Bachelor of Science - Chemistry with Chemical Engineering (min Math 6, Physical Sciences 6)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "Bachelor of Science - Chemistry with Chemical Engineering (min Math 6, Physical Sciences 6)",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Chemical Engineer",
+      "Chemist / Analytical Chemist",
+      "Materials Scientist"
+    ],
+    "courseInterests": [
+      "Chemistry",
+      "Engineering & Technology",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "Bachelor of Science - Materials Science (min Math 6, Physical Sciences 5)",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "43",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science - Materials Science (min Math 6, Physical Sciences 5)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science - Materials Science (min Math 6, Physical Sciences 5)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "Bachelor of Science - Materials Science (min Math 6, Physical Sciences 5)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science - Materials Science (min Math 6, Physical Sciences 5)",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": ["Materials Scientist", "Laboratory Scientist"],
+    "courseInterests": [
+      "Physics",
+      "Engineering & Technology",
+      "Manufacturing & Production"
+    ]
+  },
+  {
+    "name": "Bachelor of Science - Astronomy and Astrophysics (min Math 6, Physical Sciences 6)",
+    "description": "",
+    "yearOfStudy": "3",
+    "minimumAPS": "43",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "wits",
+    "faculty": "Faculty of Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science - Astronomy and Astrophysics (min Math 6, Physical Sciences 6)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science - Astronomy and Astrophysics (min Math 6, Physical Sciences 6)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "Bachelor of Science - Astronomy and Astrophysics (min Math 6, Physical Sciences 6)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "Bachelor of Science - Astronomy and Astrophysics (min Math 6, Physical Sciences 6)",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Physicist / Astronomer",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": ["Astronomy", "Physics", "Research & Science"]
+  }
+]

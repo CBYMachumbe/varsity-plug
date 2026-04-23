@@ -1,11 +1,11 @@
 [
   {
-    "name": "Bachelor of Architecture",
-    "description": "Architectural professionals are involved in shaping our built environment, from the simple construction of low-cost housing projects to the most sophisticated technology employed in the erection of skyscrapers[cite: 454].",
+    "name": "B Architecture",
+    "description": "Architectural professionals are involved in shaping the built environment, from low-cost housing projects to sophisticated skyscrapers, employed in design, technological resolution and management of buildings.",
     "yearOfStudy": "3",
     "minimumAPS": "30",
     "programType": "Undergraduate",
-    "NQFLevel": "7",
+    "NQFLevel": "8",
     "qualificationType": "Bachelor's Degree",
     "varsity": "uj",
     "faculty": "Art, Design and Architecture",
@@ -13,206 +13,253 @@
       {
         "minimumRequiredMark": "60",
         "isRequired": true,
-        "courseName": "Bachelor of Architecture",
-        "subject": "English"
+        "courseName": "B Architecture",
+        "subject": "English HL"
       },
       {
         "minimumRequiredMark": "60",
         "isRequired": true,
-        "courseName": "Bachelor of Architecture",
+        "courseName": "B Architecture",
         "subject": "Mathematics"
       }
+    ],
+    "courseCareers": ["Architect / Landscape Architect"],
+    "courseInterests": [
+      "Construction & Building",
+      "Engineering & Technology",
+      "Visual Arts"
     ]
   },
   {
-    "name": "BA (Communication Design)",
-    "description": "Communication Designers are creative thinkers and problem solvers who use a range of design methods, processes and techniques to create professional communication designs[cite: 456].",
+    "name": "BA Communication Design",
+    "description": "Communication Designers are creative thinkers and problem solvers who use a range of design methods, processes and techniques to create professional communication designs such as posters, books, magazines, corporate identity programmes, packaging and websites.",
     "yearOfStudy": "3",
     "minimumAPS": "25",
     "programType": "Undergraduate",
     "NQFLevel": "7",
-    "qualificationType": "Bachelor's Degree",
+    "qualificationType": "Bachelor of Arts",
     "varsity": "uj",
     "faculty": "Art, Design and Architecture",
     "courseSubjects": [
       {
         "minimumRequiredMark": "60",
         "isRequired": true,
-        "courseName": "BA (Communication Design)",
-        "subject": "English"
+        "courseName": "BA Communication Design",
+        "subject": "English HL"
       },
       {
         "minimumRequiredMark": "40",
         "isRequired": false,
-        "courseName": "BA (Communication Design)",
+        "courseName": "BA Communication Design",
         "subject": "Mathematics"
       },
       {
         "minimumRequiredMark": "50",
         "isRequired": false,
-        "courseName": "BA (Communication Design)",
+        "courseName": "BA Communication Design",
         "subject": "Mathematical Literacy"
       }
+    ],
+    "courseCareers": [
+      "Graphic / Visual Designer",
+      "Marketing Manager / Strategist",
+      "UX / UI Designer"
+    ],
+    "courseInterests": [
+      "Graphic Design",
+      "Communication",
+      "Visual Arts",
+      "Digital Media"
     ]
   },
   {
-    "name": "BA (Digital Media Design)",
-    "description": "This degree prepares students for careers in the design, film, broadcast and advertising industries as interaction designers, user experience designers, user interface designers, and more[cite: 456].",
+    "name": "BA Digital Media Design",
+    "description": "This degree prepares students for careers in the design, film, broadcast and advertising industries as interaction designers, UX designers, multimedia animators, motion graphics designers, digital photographers and creative directors.",
     "yearOfStudy": "3",
     "minimumAPS": "25",
     "programType": "Undergraduate",
     "NQFLevel": "7",
-    "qualificationType": "Bachelor's Degree",
+    "qualificationType": "Bachelor of Arts",
     "varsity": "uj",
     "faculty": "Art, Design and Architecture",
     "courseSubjects": [
       {
         "minimumRequiredMark": "60",
         "isRequired": true,
-        "courseName": "BA (Digital Media Design)",
-        "subject": "English"
+        "courseName": "BA Digital Media Design",
+        "subject": "English HL"
       },
       {
         "minimumRequiredMark": "40",
         "isRequired": false,
-        "courseName": "BA (Digital Media Design)",
+        "courseName": "BA Digital Media Design",
         "subject": "Mathematics"
       },
       {
         "minimumRequiredMark": "50",
         "isRequired": false,
-        "courseName": "BA (Digital Media Design)",
+        "courseName": "BA Digital Media Design",
         "subject": "Mathematical Literacy"
       }
+    ],
+    "courseCareers": [
+      "Motion Graphics / Multimedia Artist",
+      "UX / UI Designer",
+      "Web Developer / Designer"
+    ],
+    "courseInterests": [
+      "Digital Media",
+      "Film & Media",
+      "Graphic Design",
+      "Visual Arts"
     ]
   },
   {
-    "name": "BA (Industrial Design)",
-    "description": "Industrial Designers improve the aesthetics, ergonomics and functionality of a broad range of products from bespoke/one-off furniture items to mass produced products[cite: 456].",
+    "name": "BA Industrial Design",
+    "description": "Industrial Designers improve the aesthetics, ergonomics and functionality of a broad range of products from bespoke furniture to mass-produced products such as kitchen appliances and cellphones.",
     "yearOfStudy": "3",
     "minimumAPS": "25",
     "programType": "Undergraduate",
     "NQFLevel": "7",
-    "qualificationType": "Bachelor's Degree",
+    "qualificationType": "Bachelor of Arts",
     "varsity": "uj",
     "faculty": "Art, Design and Architecture",
     "courseSubjects": [
       {
         "minimumRequiredMark": "60",
         "isRequired": true,
-        "courseName": "BA (Industrial Design)",
-        "subject": "English"
+        "courseName": "BA Industrial Design",
+        "subject": "English HL"
       },
       {
         "minimumRequiredMark": "50",
         "isRequired": false,
-        "courseName": "BA (Industrial Design)",
+        "courseName": "BA Industrial Design",
         "subject": "Mathematics"
       },
       {
         "minimumRequiredMark": "60",
         "isRequired": false,
-        "courseName": "BA (Industrial Design)",
+        "courseName": "BA Industrial Design",
         "subject": "Mathematical Literacy"
       }
+    ],
+    "courseCareers": ["Industrial / Product Designer"],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Manufacturing & Production",
+      "Visual Arts"
     ]
   },
   {
-    "name": "BA (Interior Design)",
-    "description": "Interior Designers engage with a range of interior spaces to create innovative spatial solutions with a thorough knowledge of building technology, materials and human environment needs[cite: 458].",
+    "name": "BA Interior Design",
+    "description": "Interior Designers engage with a range of interior spaces to create innovative spatial solutions with thorough knowledge of building technology, materials and human environment needs.",
     "yearOfStudy": "3",
     "minimumAPS": "25",
     "programType": "Undergraduate",
     "NQFLevel": "7",
-    "qualificationType": "Bachelor's Degree",
+    "qualificationType": "Bachelor of Arts",
     "varsity": "uj",
     "faculty": "Art, Design and Architecture",
     "courseSubjects": [
       {
         "minimumRequiredMark": "60",
         "isRequired": true,
-        "courseName": "BA (Interior Design)",
-        "subject": "English"
+        "courseName": "BA Interior Design",
+        "subject": "English HL"
       },
       {
         "minimumRequiredMark": "50",
         "isRequired": false,
-        "courseName": "BA (Interior Design)",
+        "courseName": "BA Interior Design",
         "subject": "Mathematics"
       },
       {
         "minimumRequiredMark": "60",
         "isRequired": false,
-        "courseName": "BA (Interior Design)",
+        "courseName": "BA Interior Design",
         "subject": "Mathematical Literacy"
       }
+    ],
+    "courseCareers": ["Interior / Spatial Designer"],
+    "courseInterests": [
+      "Construction & Building",
+      "Visual Arts",
+      "Arts & Crafts"
     ]
   },
   {
-    "name": "BA (Fashion Design)",
-    "description": "A degree in fashion design prepares graduates for various career possibilities in the fast paced fashion industry, including fashion designer, entrepreneur, pattern engineer, or buyer[cite: 458].",
+    "name": "BA Fashion Design",
+    "description": "A degree in Fashion Design prepares graduates for various career possibilities in the fast-paced fashion industry, including fashion designer, entrepreneur, pattern engineer, buyer and stylist.",
     "yearOfStudy": "3",
     "minimumAPS": "25",
     "programType": "Undergraduate",
     "NQFLevel": "7",
-    "qualificationType": "Bachelor's Degree",
+    "qualificationType": "Bachelor of Arts",
     "varsity": "uj",
     "faculty": "Art, Design and Architecture",
     "courseSubjects": [
       {
         "minimumRequiredMark": "60",
         "isRequired": true,
-        "courseName": "BA (Fashion Design)",
-        "subject": "English"
+        "courseName": "BA Fashion Design",
+        "subject": "English HL"
       },
       {
         "minimumRequiredMark": "50",
         "isRequired": false,
-        "courseName": "BA (Fashion Design)",
+        "courseName": "BA Fashion Design",
         "subject": "Mathematics"
       },
       {
         "minimumRequiredMark": "60",
         "isRequired": false,
-        "courseName": "BA (Fashion Design)",
+        "courseName": "BA Fashion Design",
         "subject": "Mathematical Literacy"
       }
-    ]
+    ],
+    "courseCareers": [
+      "Fashion Designer / Stylist",
+      "Textile / Clothing Technologist"
+    ],
+    "courseInterests": ["Fashion & Textiles", "Visual Arts", "Arts & Crafts"]
   },
   {
-    "name": "BA (Visual Art)",
-    "description": "Visual Art graduates find work in diverse fields of the visual arts industries, including professional artist, art education, curating, art consulting, and research[cite: 459].",
+    "name": "BA Visual Art",
+    "description": "Visual Art graduates find work in diverse fields of the visual arts industries, including professional artist, art education, gallery and museum curating, arts writing, printmaking and community arts project management.",
     "yearOfStudy": "3",
     "minimumAPS": "25",
     "programType": "Undergraduate",
     "NQFLevel": "7",
-    "qualificationType": "Bachelor's Degree",
+    "qualificationType": "Bachelor of Arts",
     "varsity": "uj",
     "faculty": "Art, Design and Architecture",
     "courseSubjects": [
       {
         "minimumRequiredMark": "60",
         "isRequired": true,
-        "courseName": "BA (Visual Art)",
-        "subject": "English"
+        "courseName": "BA Visual Art",
+        "subject": "English HL"
       },
       {
         "minimumRequiredMark": "40",
         "isRequired": false,
-        "courseName": "BA (Visual Art)",
+        "courseName": "BA Visual Art",
         "subject": "Mathematics"
       },
       {
         "minimumRequiredMark": "50",
         "isRequired": false,
-        "courseName": "BA (Visual Art)",
+        "courseName": "BA Visual Art",
         "subject": "Mathematical Literacy"
       }
-    ]
+    ],
+    "courseCareers": ["Graphic / Visual Designer", "Set / Exhibition Designer"],
+    "courseInterests": ["Visual Arts", "Arts & Crafts", "Photography"]
   },
   {
-    "name": "Diploma in Architecture",
-    "description": "Architectural Practitioners design simple buildings and produce technological details[cite: 462].",
+    "name": "Diploma Architecture",
+    "description": "Architectural Practitioners design simple buildings and produce technological details.",
     "yearOfStudy": "3",
     "minimumAPS": "25",
     "programType": "Undergraduate",
@@ -224,20 +271,22 @@
       {
         "minimumRequiredMark": "60",
         "isRequired": true,
-        "courseName": "Diploma in Architecture",
-        "subject": "English"
+        "courseName": "Diploma Architecture",
+        "subject": "English HL"
       },
       {
         "minimumRequiredMark": "50",
-        "isRequired": true,
-        "courseName": "Diploma in Architecture",
+        "isRequired": false,
+        "courseName": "Diploma Architecture",
         "subject": "Mathematics"
       }
-    ]
+    ],
+    "courseCareers": ["Architect / Landscape Architect"],
+    "courseInterests": ["Construction & Building", "Engineering & Technology"]
   },
   {
-    "name": "Diploma in Fashion Production",
-    "description": "Fashion Production Graduates can be involved in the business, manufacturing, retail and quality assurance aspects of the clothing industry[cite: 462].",
+    "name": "Diploma Fashion Production",
+    "description": "Fashion Production graduates can be involved in the business, manufacturing, retail and quality assurance aspects of the clothing industry.",
     "yearOfStudy": "3",
     "minimumAPS": "22",
     "programType": "Undergraduate",
@@ -249,26 +298,31 @@
       {
         "minimumRequiredMark": "60",
         "isRequired": true,
-        "courseName": "Diploma in Fashion Production",
-        "subject": "English"
+        "courseName": "Diploma Fashion Production",
+        "subject": "English HL"
       },
       {
         "minimumRequiredMark": "40",
         "isRequired": false,
-        "courseName": "Diploma in Fashion Production",
+        "courseName": "Diploma Fashion Production",
         "subject": "Mathematics"
       },
       {
         "minimumRequiredMark": "50",
         "isRequired": false,
-        "courseName": "Diploma in Fashion Production",
+        "courseName": "Diploma Fashion Production",
         "subject": "Mathematical Literacy"
       }
-    ]
+    ],
+    "courseCareers": [
+      "Fashion Designer / Stylist",
+      "Textile / Clothing Technologist"
+    ],
+    "courseInterests": ["Fashion & Textiles", "Manufacturing & Production"]
   },
   {
-    "name": "Diploma in Jewellery Design and Manufacture",
-    "description": "Jewellery Designers and Manufacturers process designs and concepts in high-end commercial and contemporary commercial manufacture processes[cite: 462].",
+    "name": "Diploma Jewellery Design and Manufacture",
+    "description": "Jewellery Designers and Manufacturers process designs and concepts in high-end commercial and contemporary commercial manufacture processes.",
     "yearOfStudy": "3",
     "minimumAPS": "20",
     "programType": "Undergraduate",
@@ -280,51 +334,63 @@
       {
         "minimumRequiredMark": "60",
         "isRequired": true,
-        "courseName": "Diploma in Jewellery Design and Manufacture",
-        "subject": "English"
+        "courseName": "Diploma Jewellery Design and Manufacture",
+        "subject": "English HL"
       },
       {
         "minimumRequiredMark": "40",
         "isRequired": false,
-        "courseName": "Diploma in Jewellery Design and Manufacture",
+        "courseName": "Diploma Jewellery Design and Manufacture",
         "subject": "Mathematics"
       },
       {
         "minimumRequiredMark": "50",
         "isRequired": false,
-        "courseName": "Diploma in Jewellery Design and Manufacture",
+        "courseName": "Diploma Jewellery Design and Manufacture",
         "subject": "Mathematical Literacy"
       }
+    ],
+    "courseCareers": ["Jewellery Designer / Manufacturer"],
+    "courseInterests": [
+      "Arts & Crafts",
+      "Manufacturing & Production",
+      "Visual Arts"
     ]
   },
   {
-    "name": "Bachelor of Accounting (CA)",
-    "description": "Chartered Accountant – CA (SA)[cite: 520].",
+    "name": "BCom Accounting (CA)",
+    "description": "This degree provides the pathway to qualifying as a Chartered Accountant CA(SA), covering financial reporting, auditing and taxation at the highest academic level.",
     "yearOfStudy": "3",
     "minimumAPS": "33",
     "programType": "Undergraduate",
     "NQFLevel": "7",
-    "qualificationType": "Bachelor's Degree",
+    "qualificationType": "Bachelor of Commerce",
     "varsity": "uj",
     "faculty": "College of Business and Economics",
     "courseSubjects": [
       {
         "minimumRequiredMark": "50",
         "isRequired": true,
-        "courseName": "Bachelor of Accounting (CA)",
-        "subject": "English"
+        "courseName": "BCom Accounting (CA)",
+        "subject": "English HL"
       },
       {
         "minimumRequiredMark": "60",
         "isRequired": true,
-        "courseName": "Bachelor of Accounting (CA)",
+        "courseName": "BCom Accounting (CA)",
         "subject": "Mathematics"
       }
+    ],
+    "courseCareers": ["Accountant / Chartered Accountant"],
+    "courseInterests": [
+      "Economics & Finance",
+      "Business & Entrepreneurship",
+      "Mathematics"
     ]
   },
   {
-    "name": "Bachelor of Hospitality Management",
-    "description": "This degree serves the needs of students who aspire to move into leadership positions in the Hospitality Industry[cite: 520].",
+    "name": "BCom Hospitality Management",
+    "description": "This degree serves students who aspire to move into leadership positions in the Hospitality Industry, such as General Manager and Financial Manager.",
     "yearOfStudy": "3",
     "minimumAPS": "26",
     "programType": "Undergraduate",
@@ -336,26 +402,32 @@
       {
         "minimumRequiredMark": "60",
         "isRequired": true,
-        "courseName": "Bachelor of Hospitality Management",
-        "subject": "English"
+        "courseName": "BCom Hospitality Management",
+        "subject": "English HL"
       },
       {
         "minimumRequiredMark": "50",
         "isRequired": false,
-        "courseName": "Bachelor of Hospitality Management",
+        "courseName": "BCom Hospitality Management",
         "subject": "Mathematics"
       },
       {
         "minimumRequiredMark": "60",
         "isRequired": false,
-        "courseName": "Bachelor of Hospitality Management",
+        "courseName": "BCom Hospitality Management",
         "subject": "Mathematical Literacy"
       }
+    ],
+    "courseCareers": ["Hospitality / Hotel Manager"],
+    "courseInterests": [
+      "Hospitality & Tourism",
+      "Business & Entrepreneurship",
+      "Leadership & Management"
     ]
   },
   {
-    "name": "Bachelor of Human Resource Management",
-    "description": "Human Resource Practitioners, HRM Personnel Manager, HRM Personnel Officer, Training Manager, Recruitment and Selection Officer[cite: 520].",
+    "name": "BCom Human Resource Management",
+    "description": "This programme prepares Human Resource Practitioners and Personnel Managers; graduates may register with the South African Board of People Practices (SABPP).",
     "yearOfStudy": "3",
     "minimumAPS": "28",
     "programType": "Undergraduate",
@@ -367,26 +439,36 @@
       {
         "minimumRequiredMark": "50",
         "isRequired": true,
-        "courseName": "Bachelor of Human Resource Management",
-        "subject": "English"
+        "courseName": "BCom Human Resource Management",
+        "subject": "English HL"
       },
       {
         "minimumRequiredMark": "50",
         "isRequired": false,
-        "courseName": "Bachelor of Human Resource Management",
+        "courseName": "BCom Human Resource Management",
         "subject": "Mathematics"
       },
       {
         "minimumRequiredMark": "60",
         "isRequired": false,
-        "courseName": "Bachelor of Human Resource Management",
+        "courseName": "BCom Human Resource Management",
         "subject": "Mathematical Literacy"
       }
+    ],
+    "courseCareers": [
+      "HR Manager / Consultant",
+      "Recruitment Specialist",
+      "Organisational Development Consultant"
+    ],
+    "courseInterests": [
+      "Leadership & Management",
+      "Business & Entrepreneurship",
+      "Psychology & Mental Health"
     ]
   },
   {
-    "name": "Bachelor of Tourism Development and Management",
-    "description": "Entrepreneur, Travel Agent, Tour Guide, Tour Operator, Event and Conference Organiser, Public Relations, Marketing[cite: 521].",
+    "name": "BCom Tourism Development and Management",
+    "description": "This degree prepares graduates for careers as entrepreneurs, travel agents, tour guides, tour operators, event organisers, public relations practitioners and tourism consultants.",
     "yearOfStudy": "3",
     "minimumAPS": "26",
     "programType": "Undergraduate",
@@ -398,31 +480,41 @@
       {
         "minimumRequiredMark": "60",
         "isRequired": true,
-        "courseName": "Bachelor of Tourism Development and Management",
-        "subject": "English"
+        "courseName": "BCom Tourism Development and Management",
+        "subject": "English HL"
       },
       {
         "minimumRequiredMark": "40",
         "isRequired": false,
-        "courseName": "Bachelor of Tourism Development and Management",
+        "courseName": "BCom Tourism Development and Management",
         "subject": "Mathematics"
       },
       {
         "minimumRequiredMark": "50",
         "isRequired": false,
-        "courseName": "Bachelor of Tourism Development and Management",
+        "courseName": "BCom Tourism Development and Management",
         "subject": "Mathematical Literacy"
       }
+    ],
+    "courseCareers": [
+      "Tourism Manager / Consultant",
+      "Travel Agent / Tour Operator",
+      "Event Manager"
+    ],
+    "courseInterests": [
+      "Hospitality & Tourism",
+      "Business & Entrepreneurship",
+      "Leadership & Management"
     ]
   },
   {
     "name": "BA Public Management and Governance",
-    "description": "Public Managers in State Departments, Provincial Departments and Municipalities, Public, Private and NGO Sector[cite: 524].",
+    "description": "This programme prepares Public Managers for state departments, provincial departments, municipalities and NGO sector administrative and managerial positions.",
     "yearOfStudy": "3",
     "minimumAPS": "26",
     "programType": "Undergraduate",
     "NQFLevel": "7",
-    "qualificationType": "Bachelor's Degree",
+    "qualificationType": "Bachelor of Arts",
     "varsity": "uj",
     "faculty": "College of Business and Economics",
     "courseSubjects": [
@@ -430,7 +522,7 @@
         "minimumRequiredMark": "60",
         "isRequired": true,
         "courseName": "BA Public Management and Governance",
-        "subject": "English"
+        "subject": "English HL"
       },
       {
         "minimumRequiredMark": "40",
@@ -444,16 +536,25 @@
         "courseName": "BA Public Management and Governance",
         "subject": "Mathematical Literacy"
       }
+    ],
+    "courseCareers": [
+      "Government / Public Administrator",
+      "Policy Analyst / Researcher"
+    ],
+    "courseInterests": [
+      "Politics & Governance",
+      "Leadership & Management",
+      "Community Service"
     ]
   },
   {
     "name": "BCom Accounting",
-    "description": "Financial Manager, Accountant, Internal Auditor, Tax Consultant[cite: 524].",
+    "description": "This degree covers financial management, accounting principles, auditing and taxation, preparing graduates for roles as accountants, financial managers and internal auditors.",
     "yearOfStudy": "3",
     "minimumAPS": "28",
     "programType": "Undergraduate",
     "NQFLevel": "7",
-    "qualificationType": "Bachelor's Degree",
+    "qualificationType": "Bachelor of Commerce",
     "varsity": "uj",
     "faculty": "College of Business and Economics",
     "courseSubjects": [
@@ -461,7 +562,7 @@
         "minimumRequiredMark": "50",
         "isRequired": true,
         "courseName": "BCom Accounting",
-        "subject": "English"
+        "subject": "English HL"
       },
       {
         "minimumRequiredMark": "50",
@@ -469,16 +570,26 @@
         "courseName": "BCom Accounting",
         "subject": "Mathematics"
       }
+    ],
+    "courseCareers": [
+      "Accountant / Chartered Accountant",
+      "Financial Analyst / Manager",
+      "Tax Consultant"
+    ],
+    "courseInterests": [
+      "Economics & Finance",
+      "Mathematics",
+      "Business & Entrepreneurship"
     ]
   },
   {
     "name": "BCom Business Management",
-    "description": "Training Manager, HRD Manager, Employment Relations Manager, Product Development Manager, Branch Manager, General Manager[cite: 524].",
+    "description": "This degree develops management skills for various industries, covering business management, entrepreneurship, change facilitation and general management.",
     "yearOfStudy": "3",
     "minimumAPS": "26",
     "programType": "Undergraduate",
     "NQFLevel": "7",
-    "qualificationType": "Bachelor's Degree",
+    "qualificationType": "Bachelor of Commerce",
     "varsity": "uj",
     "faculty": "College of Business and Economics",
     "courseSubjects": [
@@ -486,24 +597,34 @@
         "minimumRequiredMark": "50",
         "isRequired": true,
         "courseName": "BCom Business Management",
-        "subject": "English"
+        "subject": "English HL"
       },
       {
         "minimumRequiredMark": "50",
-        "isRequired": true,
+        "isRequired": false,
         "courseName": "BCom Business Management",
         "subject": "Mathematics"
       }
+    ],
+    "courseCareers": [
+      "Business Manager / Executive",
+      "Management Consultant",
+      "Entrepreneur / Startup Founder"
+    ],
+    "courseInterests": [
+      "Business & Entrepreneurship",
+      "Leadership & Management",
+      "Economics & Finance"
     ]
   },
   {
     "name": "BCom Economics and Econometrics",
-    "description": "Economist, Econometrician, Economic Analyst, Forecaster, Economic Planner[cite: 526].",
+    "description": "This degree prepares economists and econometricians who can analyse and forecast economic trends and advise on economic planning.",
     "yearOfStudy": "3",
     "minimumAPS": "28",
     "programType": "Undergraduate",
     "NQFLevel": "7",
-    "qualificationType": "Bachelor's Degree",
+    "qualificationType": "Bachelor of Commerce",
     "varsity": "uj",
     "faculty": "College of Business and Economics",
     "courseSubjects": [
@@ -511,7 +632,7 @@
         "minimumRequiredMark": "50",
         "isRequired": true,
         "courseName": "BCom Economics and Econometrics",
-        "subject": "English"
+        "subject": "English HL"
       },
       {
         "minimumRequiredMark": "50",
@@ -519,16 +640,61 @@
         "courseName": "BCom Economics and Econometrics",
         "subject": "Mathematics"
       }
+    ],
+    "courseCareers": [
+      "Financial Analyst / Manager",
+      "Policy Analyst / Researcher",
+      "Data Scientist / Analyst"
+    ],
+    "courseInterests": [
+      "Economics & Finance",
+      "Mathematics",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "name": "BCom Entrepreneurial Management",
+    "description": "This degree prepares graduates as business owners, marketing managers, financial managers and consultants with a strong entrepreneurial focus.",
+    "yearOfStudy": "3",
+    "minimumAPS": "26",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor of Commerce",
+    "varsity": "uj",
+    "faculty": "College of Business and Economics",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom Entrepreneurial Management",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom Entrepreneurial Management",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Entrepreneur / Startup Founder",
+      "Business Manager / Executive",
+      "Financial Analyst / Manager"
+    ],
+    "courseInterests": [
+      "Business & Entrepreneurship",
+      "Leadership & Management",
+      "Economics & Finance"
     ]
   },
   {
     "name": "BCom Finance",
-    "description": "Financial Manager, Stockbroker, Accountant, Financial Consultant, Investment Advisor[cite: 526].",
+    "description": "This degree prepares financial managers, stockbrokers and investment advisors with strong analytical and financial skills.",
     "yearOfStudy": "3",
     "minimumAPS": "28",
     "programType": "Undergraduate",
     "NQFLevel": "7",
-    "qualificationType": "Bachelor's Degree",
+    "qualificationType": "Bachelor of Commerce",
     "varsity": "uj",
     "faculty": "College of Business and Economics",
     "courseSubjects": [
@@ -536,7 +702,7 @@
         "minimumRequiredMark": "50",
         "isRequired": true,
         "courseName": "BCom Finance",
-        "subject": "English"
+        "subject": "English HL"
       },
       {
         "minimumRequiredMark": "50",
@@ -544,16 +710,61 @@
         "courseName": "BCom Finance",
         "subject": "Mathematics"
       }
+    ],
+    "courseCareers": [
+      "Financial Analyst / Manager",
+      "Investment Advisor / Stockbroker",
+      "Accountant / Chartered Accountant"
+    ],
+    "courseInterests": [
+      "Economics & Finance",
+      "Mathematics",
+      "Business & Entrepreneurship"
+    ]
+  },
+  {
+    "name": "BCom Industrial Psychology",
+    "description": "This programme prepares specialist HR practitioners who deal with problems arising from employee relationships within the work environment.",
+    "yearOfStudy": "3",
+    "minimumAPS": "26",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor of Commerce",
+    "varsity": "uj",
+    "faculty": "College of Business and Economics",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom Industrial Psychology",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom Industrial Psychology",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Psychologist (Clinical / Educational / Industrial)",
+      "HR Manager / Consultant",
+      "Organisational Development Consultant"
+    ],
+    "courseInterests": [
+      "Psychology & Mental Health",
+      "Business & Entrepreneurship",
+      "Leadership & Management"
     ]
   },
   {
     "name": "BCom Information Management",
-    "description": "Information Manager, Knowledge Manager, Researcher, Competitive Intelligence Officer, Records Manager[cite: 527].",
+    "description": "This degree prepares Information and Knowledge Managers, Competitive Intelligence Officers and Records Managers for both private and public sectors.",
     "yearOfStudy": "3",
     "minimumAPS": "26",
     "programType": "Undergraduate",
     "NQFLevel": "7",
-    "qualificationType": "Bachelor's Degree",
+    "qualificationType": "Bachelor of Commerce",
     "varsity": "uj",
     "faculty": "College of Business and Economics",
     "courseSubjects": [
@@ -561,7 +772,7 @@
         "minimumRequiredMark": "50",
         "isRequired": true,
         "courseName": "BCom Information Management",
-        "subject": "English"
+        "subject": "English HL"
       },
       {
         "minimumRequiredMark": "50",
@@ -575,16 +786,25 @@
         "courseName": "BCom Information Management",
         "subject": "Mathematical Literacy"
       }
+    ],
+    "courseCareers": [
+      "IT Manager / Support Specialist",
+      "Data Scientist / Analyst"
+    ],
+    "courseInterests": [
+      "Data & Analytics",
+      "Computer Programming",
+      "Business & Entrepreneurship"
     ]
   },
   {
     "name": "BCom Information Systems",
-    "description": "IT Project Manager, Business Analyst, IT Manager, Business Intelligence Expert, Chief Information Officer[cite: 528].",
+    "description": "IT practitioners provide solutions to business problems through the application of computer-based technology, preparing students for roles as IT Project Managers and Business Analysts.",
     "yearOfStudy": "3",
     "minimumAPS": "26",
     "programType": "Undergraduate",
     "NQFLevel": "7",
-    "qualificationType": "Bachelor's Degree",
+    "qualificationType": "Bachelor of Commerce",
     "varsity": "uj",
     "faculty": "College of Business and Economics",
     "courseSubjects": [
@@ -592,7 +812,7 @@
         "minimumRequiredMark": "50",
         "isRequired": true,
         "courseName": "BCom Information Systems",
-        "subject": "English"
+        "subject": "English HL"
       },
       {
         "minimumRequiredMark": "50",
@@ -600,16 +820,26 @@
         "courseName": "BCom Information Systems",
         "subject": "Mathematics"
       }
+    ],
+    "courseCareers": [
+      "IT Manager / Support Specialist",
+      "Software Developer / Engineer",
+      "Database Administrator"
+    ],
+    "courseInterests": [
+      "Computer Programming",
+      "Data & Analytics",
+      "Business & Entrepreneurship"
     ]
   },
   {
     "name": "BCom Marketing Management",
-    "description": "Advertising Manager, Brand Manager, Customer Relationship Manager, Marketing Manager, Marketing Researcher[cite: 528].",
+    "description": "This degree prepares Advertising Managers, Brand Managers, Marketing Researchers and Sales Managers for the dynamic marketing industry.",
     "yearOfStudy": "3",
     "minimumAPS": "26",
     "programType": "Undergraduate",
     "NQFLevel": "7",
-    "qualificationType": "Bachelor's Degree",
+    "qualificationType": "Bachelor of Commerce",
     "varsity": "uj",
     "faculty": "College of Business and Economics",
     "courseSubjects": [
@@ -617,7 +847,7 @@
         "minimumRequiredMark": "50",
         "isRequired": true,
         "courseName": "BCom Marketing Management",
-        "subject": "English"
+        "subject": "English HL"
       },
       {
         "minimumRequiredMark": "50",
@@ -625,16 +855,22 @@
         "courseName": "BCom Marketing Management",
         "subject": "Mathematics"
       }
-    ]
+    ],
+    "courseCareers": [
+      "Marketing Manager / Strategist",
+      "Social Media Strategist",
+      "Media Planner / Liaison"
+    ],
+    "courseInterests": ["Business & Entrepreneurship", "Communication", "Media"]
   },
   {
     "name": "BCom Transport and Logistics Management",
-    "description": "Logistics Manager, Consultant, Production Manager[cite: 529].",
+    "description": "This degree prepares Logistics and Transportation Managers and Consultants to manage the flow of goods and services.",
     "yearOfStudy": "3",
     "minimumAPS": "27",
     "programType": "Undergraduate",
     "NQFLevel": "7",
-    "qualificationType": "Bachelor's Degree",
+    "qualificationType": "Bachelor of Commerce",
     "varsity": "uj",
     "faculty": "College of Business and Economics",
     "courseSubjects": [
@@ -642,81 +878,191 @@
         "minimumRequiredMark": "60",
         "isRequired": true,
         "courseName": "BCom Transport and Logistics Management",
-        "subject": "English"
+        "subject": "English HL"
       },
       {
         "minimumRequiredMark": "50",
-        "isRequired": true,
+        "isRequired": false,
         "courseName": "BCom Transport and Logistics Management",
         "subject": "Mathematics"
       }
+    ],
+    "courseCareers": [
+      "Procurement & Supply Chain Manager",
+      "Operations Manager"
+    ],
+    "courseInterests": [
+      "Business & Entrepreneurship",
+      "Leadership & Management",
+      "Engineering & Technology"
     ]
   },
   {
-    "name": "Diploma in Accountancy",
-    "description": "Accounting Technician, Bookkeeper, Cost Accountant[cite: 544].",
-    "yearOfStudy": "3",
-    "minimumAPS": "22",
+    "name": "BCom Accounting (Extended)",
+    "description": "An extended version of the BCom Accounting degree providing additional academic support over four years for first-time entering students.",
+    "yearOfStudy": "4",
+    "minimumAPS": "25",
     "programType": "Undergraduate",
-    "NQFLevel": "6",
-    "qualificationType": "Diploma",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor of Commerce",
     "varsity": "uj",
     "faculty": "College of Business and Economics",
     "courseSubjects": [
       {
         "minimumRequiredMark": "50",
         "isRequired": true,
-        "courseName": "Diploma in Accountancy",
-        "subject": "English"
+        "courseName": "BCom Accounting (Extended)",
+        "subject": "English HL"
       },
       {
         "minimumRequiredMark": "40",
         "isRequired": false,
-        "courseName": "Diploma in Accountancy",
-        "subject": "Mathematics"
-      },
-      {
-        "minimumRequiredMark": "60",
-        "isRequired": false,
-        "courseName": "Diploma in Accountancy",
-        "subject": "Mathematical Literacy"
-      }
-    ]
-  },
-  {
-    "name": "Diploma in Business Information Technology",
-    "description": "IT practitioners provide solutions to business problems through the application of computer based technology and techniques[cite: 544].",
-    "yearOfStudy": "3",
-    "minimumAPS": "22",
-    "programType": "Undergraduate",
-    "NQFLevel": "6",
-    "qualificationType": "Diploma",
-    "varsity": "uj",
-    "faculty": "College of Business and Economics",
-    "courseSubjects": [
-      {
-        "minimumRequiredMark": "50",
-        "isRequired": true,
-        "courseName": "Diploma in Business Information Technology",
-        "subject": "English"
-      },
-      {
-        "minimumRequiredMark": "40",
-        "isRequired": false,
-        "courseName": "Diploma in Business Information Technology",
+        "courseName": "BCom Accounting (Extended)",
         "subject": "Mathematics"
       },
       {
         "minimumRequiredMark": "70",
         "isRequired": false,
-        "courseName": "Diploma in Business Information Technology",
+        "courseName": "BCom Accounting (Extended)",
         "subject": "Mathematical Literacy"
       }
+    ],
+    "courseCareers": [
+      "Accountant / Chartered Accountant",
+      "Financial Analyst / Manager",
+      "Tax Consultant"
+    ],
+    "courseInterests": [
+      "Economics & Finance",
+      "Mathematics",
+      "Business & Entrepreneurship"
     ]
   },
   {
-    "name": "Diploma in Financial Services Operations",
-    "description": "Middle and Back Office Operations: Financial Operations Administrator, Operations Analyst, Risk and Compliance Officer[cite: 544].",
+    "name": "BCom Business Management (Extended)",
+    "description": "An extended version of the BCom Business Management degree providing additional academic support over four years for first-time entering students.",
+    "yearOfStudy": "4",
+    "minimumAPS": "25",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor of Commerce",
+    "varsity": "uj",
+    "faculty": "College of Business and Economics",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom Business Management (Extended)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "BCom Business Management (Extended)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "BCom Business Management (Extended)",
+        "subject": "Mathematical Literacy"
+      }
+    ],
+    "courseCareers": [
+      "Business Manager / Executive",
+      "Management Consultant",
+      "Entrepreneur / Startup Founder"
+    ],
+    "courseInterests": [
+      "Business & Entrepreneurship",
+      "Leadership & Management",
+      "Economics & Finance"
+    ]
+  },
+  {
+    "name": "BCom Economics and Econometrics (Extended)",
+    "description": "An extended version of the BCom Economics and Econometrics degree providing additional academic support over four years for first-time entering students.",
+    "yearOfStudy": "4",
+    "minimumAPS": "25",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor of Commerce",
+    "varsity": "uj",
+    "faculty": "College of Business and Economics",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom Economics and Econometrics (Extended)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "BCom Economics and Econometrics (Extended)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "BCom Economics and Econometrics (Extended)",
+        "subject": "Mathematical Literacy"
+      }
+    ],
+    "courseCareers": [
+      "Financial Analyst / Manager",
+      "Policy Analyst / Researcher",
+      "Data Scientist / Analyst"
+    ],
+    "courseInterests": [
+      "Economics & Finance",
+      "Mathematics",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "name": "BCom Finance (Extended)",
+    "description": "An extended version of the BCom Finance degree providing additional academic support over four years for first-time entering students.",
+    "yearOfStudy": "4",
+    "minimumAPS": "25",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor of Commerce",
+    "varsity": "uj",
+    "faculty": "College of Business and Economics",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom Finance (Extended)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "BCom Finance (Extended)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "BCom Finance (Extended)",
+        "subject": "Mathematical Literacy"
+      }
+    ],
+    "courseCareers": [
+      "Financial Analyst / Manager",
+      "Investment Advisor / Stockbroker"
+    ],
+    "courseInterests": [
+      "Economics & Finance",
+      "Mathematics",
+      "Business & Entrepreneurship"
+    ]
+  },
+  {
+    "name": "Diploma Accountancy",
+    "description": "This diploma prepares graduates as Accounting Technicians, Bookkeepers and Cost Accountants.",
     "yearOfStudy": "3",
     "minimumAPS": "22",
     "programType": "Undergraduate",
@@ -728,26 +1074,130 @@
       {
         "minimumRequiredMark": "50",
         "isRequired": true,
-        "courseName": "Diploma in Financial Services Operations",
-        "subject": "English"
+        "courseName": "Diploma Accountancy",
+        "subject": "English HL"
       },
       {
         "minimumRequiredMark": "40",
         "isRequired": false,
-        "courseName": "Diploma in Financial Services Operations",
+        "courseName": "Diploma Accountancy",
         "subject": "Mathematics"
       },
       {
         "minimumRequiredMark": "60",
         "isRequired": false,
-        "courseName": "Diploma in Financial Services Operations",
+        "courseName": "Diploma Accountancy",
         "subject": "Mathematical Literacy"
       }
-    ]
+    ],
+    "courseCareers": ["Accountant / Chartered Accountant", "Tax Consultant"],
+    "courseInterests": ["Economics & Finance", "Mathematics"]
   },
   {
-    "name": "Diploma in Logistics",
-    "description": "Purchasing Manager, Warehouse Manager[cite: 554].",
+    "name": "Diploma Business Information Technology",
+    "description": "IT practitioners provide solutions to business problems through the application of computer-based technology and techniques.",
+    "yearOfStudy": "3",
+    "minimumAPS": "22",
+    "programType": "Undergraduate",
+    "NQFLevel": "6",
+    "qualificationType": "Diploma",
+    "varsity": "uj",
+    "faculty": "College of Business and Economics",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Diploma Business Information Technology",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Diploma Business Information Technology",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "Diploma Business Information Technology",
+        "subject": "Mathematical Literacy"
+      }
+    ],
+    "courseCareers": [
+      "IT Manager / Support Specialist",
+      "Software Developer / Engineer"
+    ],
+    "courseInterests": ["Computer Programming", "Business & Entrepreneurship"]
+  },
+  {
+    "name": "Diploma Financial Services Operations",
+    "description": "This diploma prepares graduates for Middle and Back Office Operations roles including Financial Operations Administrator, Operations Analyst, and Risk and Compliance Officer.",
+    "yearOfStudy": "3",
+    "minimumAPS": "22",
+    "programType": "Undergraduate",
+    "NQFLevel": "6",
+    "qualificationType": "Diploma",
+    "varsity": "uj",
+    "faculty": "College of Business and Economics",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Diploma Financial Services Operations",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Diploma Financial Services Operations",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Diploma Financial Services Operations",
+        "subject": "Mathematical Literacy"
+      }
+    ],
+    "courseCareers": ["Financial Analyst / Manager", "Risk Manager"],
+    "courseInterests": ["Economics & Finance", "Business & Entrepreneurship"]
+  },
+  {
+    "name": "Diploma Food and Beverage Operations",
+    "description": "This diploma prepares graduates for food and beverage units, private and executive catering, marketing and promotions and training in the food and drinks industry.",
+    "yearOfStudy": "3",
+    "minimumAPS": "22",
+    "programType": "Undergraduate",
+    "NQFLevel": "6",
+    "qualificationType": "Diploma",
+    "varsity": "uj",
+    "faculty": "College of Business and Economics",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Diploma Food and Beverage Operations",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Diploma Food and Beverage Operations",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Diploma Food and Beverage Operations",
+        "subject": "Mathematical Literacy"
+      }
+    ],
+    "courseCareers": ["Hospitality / Hotel Manager", "Event Manager"],
+    "courseInterests": ["Hospitality & Tourism", "Culinary Arts"]
+  },
+  {
+    "name": "Diploma Logistics",
+    "description": "This diploma prepares Purchasing Managers and Warehouse Managers for the logistics and supply chain sector.",
     "yearOfStudy": "3",
     "minimumAPS": "24",
     "programType": "Undergraduate",
@@ -759,26 +1209,34 @@
       {
         "minimumRequiredMark": "50",
         "isRequired": true,
-        "courseName": "Diploma in Logistics",
-        "subject": "English"
+        "courseName": "Diploma Logistics",
+        "subject": "English HL"
       },
       {
         "minimumRequiredMark": "40",
         "isRequired": false,
-        "courseName": "Diploma in Logistics",
+        "courseName": "Diploma Logistics",
         "subject": "Mathematics"
       },
       {
         "minimumRequiredMark": "60",
         "isRequired": false,
-        "courseName": "Diploma in Logistics",
+        "courseName": "Diploma Logistics",
         "subject": "Mathematical Literacy"
       }
+    ],
+    "courseCareers": [
+      "Procurement & Supply Chain Manager",
+      "Operations Manager"
+    ],
+    "courseInterests": [
+      "Business & Entrepreneurship",
+      "Engineering & Technology"
     ]
   },
   {
-    "name": "Diploma in Marketing",
-    "description": "Advertising, Brand Management, Customer Relationship Manager, Marketing Manager, Marketing Researcher, Customer Services[cite: 554].",
+    "name": "Diploma Marketing",
+    "description": "This diploma prepares Advertising, Brand Management, Marketing and Sales professionals for the dynamic marketing industry.",
     "yearOfStudy": "3",
     "minimumAPS": "22",
     "programType": "Undergraduate",
@@ -790,26 +1248,31 @@
       {
         "minimumRequiredMark": "50",
         "isRequired": true,
-        "courseName": "Diploma in Marketing",
-        "subject": "English"
+        "courseName": "Diploma Marketing",
+        "subject": "English HL"
       },
       {
         "minimumRequiredMark": "40",
         "isRequired": false,
-        "courseName": "Diploma in Marketing",
+        "courseName": "Diploma Marketing",
         "subject": "Mathematics"
       },
       {
         "minimumRequiredMark": "60",
         "isRequired": false,
-        "courseName": "Diploma in Marketing",
+        "courseName": "Diploma Marketing",
         "subject": "Mathematical Literacy"
       }
-    ]
+    ],
+    "courseCareers": [
+      "Marketing Manager / Strategist",
+      "Social Media Strategist"
+    ],
+    "courseInterests": ["Business & Entrepreneurship", "Communication", "Media"]
   },
   {
-    "name": "Diploma in People Management",
-    "description": "People Management Practitioners dealing with employee-related issues in organisations. Human Resource Officer, Employee Benefits Officer[cite: 554].",
+    "name": "Diploma People Management",
+    "description": "This diploma prepares People Management Practitioners dealing with employee-related issues in organisations, including HR Officers and Recruitment Officials.",
     "yearOfStudy": "3",
     "minimumAPS": "22",
     "programType": "Undergraduate",
@@ -821,26 +1284,36 @@
       {
         "minimumRequiredMark": "50",
         "isRequired": true,
-        "courseName": "Diploma in People Management",
-        "subject": "English"
+        "courseName": "Diploma People Management",
+        "subject": "English HL"
       },
       {
         "minimumRequiredMark": "40",
         "isRequired": false,
-        "courseName": "Diploma in People Management",
+        "courseName": "Diploma People Management",
         "subject": "Mathematics"
       },
       {
         "minimumRequiredMark": "60",
         "isRequired": false,
-        "courseName": "Diploma in People Management",
+        "courseName": "Diploma People Management",
         "subject": "Mathematical Literacy"
       }
+    ],
+    "courseCareers": [
+      "HR Manager / Consultant",
+      "Recruitment Specialist",
+      "Training & Development Officer"
+    ],
+    "courseInterests": [
+      "Leadership & Management",
+      "Psychology & Mental Health",
+      "Business & Entrepreneurship"
     ]
   },
   {
-    "name": "Diploma in Retail Business Management",
-    "description": "Prepares the graduate for work in the retailing industry. Buyers, Store Managers, Layout Specialists, Visual Merchandisers[cite: 557].",
+    "name": "Diploma Retail Business Management",
+    "description": "This diploma prepares graduates for work in the retailing industry as Buyers, Store Managers, Layout Specialists and Customer Analytics professionals.",
     "yearOfStudy": "3",
     "minimumAPS": "22",
     "programType": "Undergraduate",
@@ -852,268 +1325,825 @@
       {
         "minimumRequiredMark": "50",
         "isRequired": true,
-        "courseName": "Diploma in Retail Business Management",
-        "subject": "English"
+        "courseName": "Diploma Retail Business Management",
+        "subject": "English HL"
       },
       {
         "minimumRequiredMark": "40",
         "isRequired": false,
-        "courseName": "Diploma in Retail Business Management",
+        "courseName": "Diploma Retail Business Management",
         "subject": "Mathematics"
       },
       {
         "minimumRequiredMark": "60",
         "isRequired": false,
-        "courseName": "Diploma in Retail Business Management",
+        "courseName": "Diploma Retail Business Management",
         "subject": "Mathematical Literacy"
       }
+    ],
+    "courseCareers": ["Retail Manager", "Marketing Manager / Strategist"],
+    "courseInterests": [
+      "Business & Entrepreneurship",
+      "Leadership & Management"
     ]
   },
   {
-    "name": "BEd in Foundation Phase Teaching",
-    "description": "Educator focusing on primary school teaching[cite: 625].",
-    "yearOfStudy": "4",
-    "minimumAPS": "26",
+    "name": "Diploma Small Business Management",
+    "description": "This diploma prepares Entrepreneurs, Business Owners and Business Advisors; applicants should show a desire to start their own business.",
+    "yearOfStudy": "3",
+    "minimumAPS": "22",
     "programType": "Undergraduate",
-    "NQFLevel": "8",
-    "qualificationType": "Bachelor's Degree",
+    "NQFLevel": "6",
+    "qualificationType": "Diploma",
     "varsity": "uj",
-    "faculty": "Education",
+    "faculty": "College of Business and Economics",
     "courseSubjects": [
       {
-        "minimumRequiredMark": "60",
+        "minimumRequiredMark": "50",
         "isRequired": true,
-        "courseName": "BEd in Foundation Phase Teaching",
-        "subject": "English"
+        "courseName": "Diploma Small Business Management",
+        "subject": "English HL"
       },
       {
         "minimumRequiredMark": "40",
         "isRequired": false,
-        "courseName": "BEd in Foundation Phase Teaching",
+        "courseName": "Diploma Small Business Management",
         "subject": "Mathematics"
       },
       {
         "minimumRequiredMark": "60",
         "isRequired": false,
-        "courseName": "BEd in Foundation Phase Teaching",
+        "courseName": "Diploma Small Business Management",
         "subject": "Mathematical Literacy"
       }
+    ],
+    "courseCareers": [
+      "Entrepreneur / Startup Founder",
+      "Business Manager / Executive"
+    ],
+    "courseInterests": [
+      "Business & Entrepreneurship",
+      "Leadership & Management"
     ]
   },
   {
-    "name": "BEd in Intermediate Phase Teaching",
-    "description": "Educator focusing on primary school teaching[cite: 625].",
-    "yearOfStudy": "4",
-    "minimumAPS": "26",
+    "name": "Diploma Tourism Management",
+    "description": "This diploma prepares graduates with operational and managerial skills to work in a variety of different tourism-related sectors.",
+    "yearOfStudy": "3",
+    "minimumAPS": "22",
     "programType": "Undergraduate",
-    "NQFLevel": "8",
-    "qualificationType": "Bachelor's Degree",
+    "NQFLevel": "6",
+    "qualificationType": "Diploma",
     "varsity": "uj",
-    "faculty": "Education",
+    "faculty": "College of Business and Economics",
     "courseSubjects": [
       {
-        "minimumRequiredMark": "60",
+        "minimumRequiredMark": "50",
         "isRequired": true,
-        "courseName": "BEd in Intermediate Phase Teaching",
-        "subject": "English"
+        "courseName": "Diploma Tourism Management",
+        "subject": "English HL"
       },
       {
         "minimumRequiredMark": "40",
         "isRequired": false,
-        "courseName": "BEd in Intermediate Phase Teaching",
+        "courseName": "Diploma Tourism Management",
         "subject": "Mathematics"
       },
       {
         "minimumRequiredMark": "60",
         "isRequired": false,
-        "courseName": "BEd in Intermediate Phase Teaching",
+        "courseName": "Diploma Tourism Management",
         "subject": "Mathematical Literacy"
       }
-    ]
+    ],
+    "courseCareers": [
+      "Tourism Manager / Consultant",
+      "Travel Agent / Tour Operator"
+    ],
+    "courseInterests": ["Hospitality & Tourism", "Business & Entrepreneurship"]
   },
   {
-    "name": "BEd Senior Phase (Business & Management)",
-    "description": "Educator focusing on high school teaching[cite: 626].",
-    "yearOfStudy": "4",
-    "minimumAPS": "26",
+    "name": "Diploma Transportation Management",
+    "description": "This diploma prepares Transportation Managers for the transport industry.",
+    "yearOfStudy": "3",
+    "minimumAPS": "24",
     "programType": "Undergraduate",
-    "NQFLevel": "8",
-    "qualificationType": "Bachelor's Degree",
+    "NQFLevel": "6",
+    "qualificationType": "Diploma",
     "varsity": "uj",
-    "faculty": "Education",
+    "faculty": "College of Business and Economics",
     "courseSubjects": [
       {
-        "minimumRequiredMark": "60",
+        "minimumRequiredMark": "50",
         "isRequired": true,
-        "courseName": "BEd Senior Phase (Business & Management)",
-        "subject": "English"
+        "courseName": "Diploma Transportation Management",
+        "subject": "English HL"
       },
       {
-        "minimumRequiredMark": "50",
+        "minimumRequiredMark": "40",
         "isRequired": false,
-        "courseName": "BEd Senior Phase (Business & Management)",
-        "subject": "Mathematics"
-      }
-    ]
-  },
-  {
-    "name": "BEd Senior Phase (Mathematics & Science)",
-    "description": "Educator focusing on high school teaching[cite: 630].",
-    "yearOfStudy": "4",
-    "minimumAPS": "26",
-    "programType": "Undergraduate",
-    "NQFLevel": "8",
-    "qualificationType": "Bachelor's Degree",
-    "varsity": "uj",
-    "faculty": "Education",
-    "courseSubjects": [
-      {
-        "minimumRequiredMark": "60",
-        "isRequired": true,
-        "courseName": "BEd Senior Phase (Mathematics & Science)",
-        "subject": "English"
-      },
-      {
-        "minimumRequiredMark": "50",
-        "isRequired": true,
-        "courseName": "BEd Senior Phase (Mathematics & Science)",
-        "subject": "Mathematics"
-      },
-      {
-        "minimumRequiredMark": "50",
-        "isRequired": true,
-        "courseName": "BEd Senior Phase (Mathematics & Science)",
-        "subject": "Physical Sciences"
-      }
-    ]
-  },
-  {
-    "name": "Bachelor of Engineering (Civil)",
-    "description": "Plan, design and construction of infrastructure[cite: 665].",
-    "yearOfStudy": "4",
-    "minimumAPS": "32",
-    "programType": "Undergraduate",
-    "NQFLevel": "8",
-    "qualificationType": "Bachelor's Degree",
-    "varsity": "uj",
-    "faculty": "Engineering and the Built Environment",
-    "courseSubjects": [
-      {
-        "minimumRequiredMark": "60",
-        "isRequired": true,
-        "courseName": "Bachelor of Engineering (Civil)",
-        "subject": "English"
-      },
-      {
-        "minimumRequiredMark": "60",
-        "isRequired": true,
-        "courseName": "Bachelor of Engineering (Civil)",
+        "courseName": "Diploma Transportation Management",
         "subject": "Mathematics"
       },
       {
         "minimumRequiredMark": "60",
-        "isRequired": true,
-        "courseName": "Bachelor of Engineering (Civil)",
-        "subject": "Physical Sciences"
+        "isRequired": false,
+        "courseName": "Diploma Transportation Management",
+        "subject": "Mathematical Literacy"
       }
+    ],
+    "courseCareers": [
+      "Procurement & Supply Chain Manager",
+      "Operations Manager"
+    ],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Business & Entrepreneurship"
     ]
   },
   {
-    "name": "Bachelor of Engineering (Mechanical)",
-    "description": "Designing, manufacturing, and maintenance of machines[cite: 665].",
-    "yearOfStudy": "4",
-    "minimumAPS": "32",
-    "programType": "Undergraduate",
-    "NQFLevel": "8",
-    "qualificationType": "Bachelor's Degree",
-    "varsity": "uj",
-    "faculty": "Engineering and the Built Environment",
-    "courseSubjects": [
-      {
-        "minimumRequiredMark": "60",
-        "isRequired": true,
-        "courseName": "Bachelor of Engineering (Mechanical)",
-        "subject": "English"
-      },
-      {
-        "minimumRequiredMark": "60",
-        "isRequired": true,
-        "courseName": "Bachelor of Engineering (Mechanical)",
-        "subject": "Mathematics"
-      },
-      {
-        "minimumRequiredMark": "60",
-        "isRequired": true,
-        "courseName": "Bachelor of Engineering (Mechanical)",
-        "subject": "Physical Sciences"
-      }
-    ]
-  },
-  {
-    "name": "Bachelor of Engineering (Electrical)",
-    "description": "Electronic Design, Software System Design[cite: 665].",
-    "yearOfStudy": "4",
-    "minimumAPS": "32",
-    "programType": "Undergraduate",
-    "NQFLevel": "8",
-    "qualificationType": "Bachelor's Degree",
-    "varsity": "uj",
-    "faculty": "Engineering and the Built Environment",
-    "courseSubjects": [
-      {
-        "minimumRequiredMark": "60",
-        "isRequired": true,
-        "courseName": "Bachelor of Engineering (Electrical)",
-        "subject": "English"
-      },
-      {
-        "minimumRequiredMark": "60",
-        "isRequired": true,
-        "courseName": "Bachelor of Engineering (Electrical)",
-        "subject": "Mathematics"
-      },
-      {
-        "minimumRequiredMark": "60",
-        "isRequired": true,
-        "courseName": "Bachelor of Engineering (Electrical)",
-        "subject": "Physical Sciences"
-      }
-    ]
-  },
-  {
-    "name": "Bachelor of Engineering Technology (Civil)",
-    "description": "Plan, design and construction of infrastructure[cite: 666].",
+    "name": "BCom Accountancy (Online)",
+    "description": "An online BCom Accountancy degree preparing Financial Managers, Accountants, Internal Auditors and Tax Consultants.",
     "yearOfStudy": "3",
     "minimumAPS": "28",
     "programType": "Undergraduate",
     "NQFLevel": "7",
-    "qualificationType": "Bachelor's Degree",
+    "qualificationType": "Bachelor of Commerce",
+    "varsity": "uj",
+    "faculty": "College of Business and Economics",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom Accountancy (Online)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom Accountancy (Online)",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Accountant / Chartered Accountant",
+      "Financial Analyst / Manager"
+    ],
+    "courseInterests": [
+      "Economics & Finance",
+      "Mathematics",
+      "Business & Entrepreneurship"
+    ]
+  },
+  {
+    "name": "BCom Human Resource Management (Online)",
+    "description": "An online BCom in Human Resource Management preparing HR Personnel Managers, Training Managers and Recruitment Officers.",
+    "yearOfStudy": "3",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor of Commerce",
+    "varsity": "uj",
+    "faculty": "College of Business and Economics",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom Human Resource Management (Online)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BCom Human Resource Management (Online)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BCom Human Resource Management (Online)",
+        "subject": "Mathematical Literacy"
+      }
+    ],
+    "courseCareers": ["HR Manager / Consultant", "Recruitment Specialist"],
+    "courseInterests": ["Leadership & Management", "Psychology & Mental Health"]
+  },
+  {
+    "name": "BEd Foundation Phase Teaching (Grade R-3)",
+    "description": "This degree prepares educators focusing on primary school teaching for Grade R to Grade 3, integrated with practical experience at the UJ-founded Funda UJabule School.",
+    "yearOfStudy": "4",
+    "minimumAPS": "26",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor of Education",
+    "varsity": "uj",
+    "faculty": "Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BEd Foundation Phase Teaching (Grade R-3)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "BEd Foundation Phase Teaching (Grade R-3)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BEd Foundation Phase Teaching (Grade R-3)",
+        "subject": "Mathematical Literacy"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Early Childhood Educator"
+    ],
+    "courseInterests": ["Education & Teaching", "Community Service"]
+  },
+  {
+    "name": "BEd Intermediate Phase Teaching (Grade 4-7)",
+    "description": "This degree prepares educators focusing on primary school teaching for Grade 4 to Grade 7, integrated with practical experience at the UJ-founded Funda UJabule School.",
+    "yearOfStudy": "4",
+    "minimumAPS": "26",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor of Education",
+    "varsity": "uj",
+    "faculty": "Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BEd Intermediate Phase Teaching (Grade 4-7)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "BEd Intermediate Phase Teaching (Grade 4-7)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BEd Intermediate Phase Teaching (Grade 4-7)",
+        "subject": "Mathematical Literacy"
+      }
+    ],
+    "courseCareers": ["Teacher (Primary / Secondary / Subject-Specific)"],
+    "courseInterests": ["Education & Teaching", "Community Service"]
+  },
+  {
+    "name": "BEd Senior Phase & FET Teaching - Accounting",
+    "description": "This degree prepares educators to teach Accounting in senior phase and FET (Grade 8–12) schools.",
+    "yearOfStudy": "4",
+    "minimumAPS": "26",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor of Education",
+    "varsity": "uj",
+    "faculty": "Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BEd Senior Phase & FET Teaching - Accounting",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Senior Phase & FET Teaching - Accounting",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": ["Teacher (Primary / Secondary / Subject-Specific)"],
+    "courseInterests": ["Education & Teaching", "Economics & Finance"]
+  },
+  {
+    "name": "BEd Senior Phase & FET Teaching - Mathematics",
+    "description": "This degree prepares educators to teach Mathematics in senior phase and FET (Grade 8–12) schools.",
+    "yearOfStudy": "4",
+    "minimumAPS": "26",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor of Education",
+    "varsity": "uj",
+    "faculty": "Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BEd Senior Phase & FET Teaching - Mathematics",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Senior Phase & FET Teaching - Mathematics",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": ["Teacher (Primary / Secondary / Subject-Specific)"],
+    "courseInterests": ["Education & Teaching", "Mathematics"]
+  },
+  {
+    "name": "BEd Senior Phase & FET Teaching - Physical Science",
+    "description": "This degree prepares educators to teach Physical Sciences in senior phase and FET (Grade 8–12) schools.",
+    "yearOfStudy": "4",
+    "minimumAPS": "26",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor of Education",
+    "varsity": "uj",
+    "faculty": "Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BEd Senior Phase & FET Teaching - Physical Science",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Senior Phase & FET Teaching - Physical Science",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Senior Phase & FET Teaching - Physical Science",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": ["Teacher (Primary / Secondary / Subject-Specific)"],
+    "courseInterests": ["Education & Teaching", "Physics", "Chemistry"]
+  },
+  {
+    "name": "BEd Senior Phase & FET Teaching - Life Sciences",
+    "description": "This degree prepares educators to teach Life Sciences in senior phase and FET (Grade 8–12) schools.",
+    "yearOfStudy": "4",
+    "minimumAPS": "26",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor of Education",
+    "varsity": "uj",
+    "faculty": "Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BEd Senior Phase & FET Teaching - Life Sciences",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Senior Phase & FET Teaching - Life Sciences",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Senior Phase & FET Teaching - Life Sciences",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": ["Teacher (Primary / Secondary / Subject-Specific)"],
+    "courseInterests": ["Education & Teaching", "Biology & Life Sciences"]
+  },
+  {
+    "name": "BEd Senior Phase & FET Teaching - Geography",
+    "description": "This degree prepares educators to teach Geography in senior phase and FET (Grade 8–12) schools.",
+    "yearOfStudy": "4",
+    "minimumAPS": "26",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor of Education",
+    "varsity": "uj",
+    "faculty": "Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BEd Senior Phase & FET Teaching - Geography",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BEd Senior Phase & FET Teaching - Geography",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "BEd Senior Phase & FET Teaching - Geography",
+        "subject": "Geography"
+      }
+    ],
+    "courseCareers": ["Teacher (Primary / Secondary / Subject-Specific)"],
+    "courseInterests": ["Education & Teaching", "Environment & Sustainability"]
+  },
+  {
+    "name": "BEng Civil Engineering",
+    "description": "Civil Engineers plan, design and construct infrastructure such as roads, bridges, dams and buildings.",
+    "yearOfStudy": "4",
+    "minimumAPS": "32",
+    "programType": "Undergraduate",
+    "NQFLevel": "8",
+    "qualificationType": "Bachelor of Engineering",
+    "varsity": "uj",
+    "faculty": "Engineering and the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BEng Civil Engineering",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BEng Civil Engineering",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BEng Civil Engineering",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": ["Civil / Structural Engineer"],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Construction & Building",
+      "Mathematics"
+    ]
+  },
+  {
+    "name": "BEng Electrical and Electronic Engineering",
+    "description": "Electrical and Electronic Engineers work on electronic design and software system design for a wide range of industries.",
+    "yearOfStudy": "4",
+    "minimumAPS": "32",
+    "programType": "Undergraduate",
+    "NQFLevel": "8",
+    "qualificationType": "Bachelor of Engineering",
+    "varsity": "uj",
+    "faculty": "Engineering and the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BEng Electrical and Electronic Engineering",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BEng Electrical and Electronic Engineering",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BEng Electrical and Electronic Engineering",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Electrical / Electronics Engineer",
+      "Robotics / Control Systems Engineer"
+    ],
+    "courseInterests": ["Engineering & Technology", "Electronics", "Physics"]
+  },
+  {
+    "name": "BEng Mechanical Engineering",
+    "description": "Mechanical Engineers are involved in designing, manufacturing and maintaining industrial machines and engines.",
+    "yearOfStudy": "4",
+    "minimumAPS": "32",
+    "programType": "Undergraduate",
+    "NQFLevel": "8",
+    "qualificationType": "Bachelor of Engineering",
+    "varsity": "uj",
+    "faculty": "Engineering and the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BEng Mechanical Engineering",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BEng Mechanical Engineering",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BEng Mechanical Engineering",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": ["Mechanical Engineer"],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Manufacturing & Production",
+      "Physics"
+    ]
+  },
+  {
+    "name": "BEngTech Chemical Engineering",
+    "description": "Chemical Engineering Technology graduates design and manage industrial chemical processes for the manufacturing sector.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor of Engineering Technology",
     "varsity": "uj",
     "faculty": "Engineering and the Built Environment",
     "courseSubjects": [
       {
         "minimumRequiredMark": "50",
         "isRequired": true,
-        "courseName": "Bachelor of Engineering Technology (Civil)",
-        "subject": "English"
+        "courseName": "BEngTech Chemical Engineering",
+        "subject": "English HL"
       },
       {
         "minimumRequiredMark": "60",
         "isRequired": true,
-        "courseName": "Bachelor of Engineering Technology (Civil)",
+        "courseName": "BEngTech Chemical Engineering",
         "subject": "Mathematics"
       },
       {
         "minimumRequiredMark": "60",
         "isRequired": true,
-        "courseName": "Bachelor of Engineering Technology (Civil)",
+        "courseName": "BEngTech Chemical Engineering",
         "subject": "Physical Sciences"
       }
+    ],
+    "courseCareers": ["Chemical Engineer"],
+    "courseInterests": [
+      "Chemistry",
+      "Engineering & Technology",
+      "Manufacturing & Production"
     ]
   },
   {
+    "name": "BEngTech Civil Engineering",
+    "description": "Civil Engineering Technology graduates plan, design and construct infrastructure projects across the country.",
+    "yearOfStudy": "3",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor of Engineering Technology",
+    "varsity": "uj",
+    "faculty": "Engineering and the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEngTech Civil Engineering",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BEngTech Civil Engineering",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BEngTech Civil Engineering",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": ["Civil / Structural Engineer"],
+    "courseInterests": ["Engineering & Technology", "Construction & Building"]
+  },
+  {
+    "name": "BEngTech Electrical Engineering",
+    "description": "Electrical Engineering Technology graduates specialise in electronic design and software system design.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor of Engineering Technology",
+    "varsity": "uj",
+    "faculty": "Engineering and the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEngTech Electrical Engineering",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BEngTech Electrical Engineering",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BEngTech Electrical Engineering",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": ["Electrical / Electronics Engineer"],
+    "courseInterests": ["Engineering & Technology", "Electronics"]
+  },
+  {
+    "name": "BEngTech Industrial Engineering",
+    "description": "Industrial Engineering Technology graduates design and implement systems in organisations to maximise production efficiency.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor of Engineering Technology",
+    "varsity": "uj",
+    "faculty": "Engineering and the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEngTech Industrial Engineering",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BEngTech Industrial Engineering",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BEngTech Industrial Engineering",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": ["Industrial / Manufacturing Engineer"],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Manufacturing & Production"
+    ]
+  },
+  {
+    "name": "BEngTech Mechanical Engineering",
+    "description": "Mechanical Engineering Technology graduates design, manufacture and maintain industrial machines and engines.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor of Engineering Technology",
+    "varsity": "uj",
+    "faculty": "Engineering and the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEngTech Mechanical Engineering",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BEngTech Mechanical Engineering",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BEngTech Mechanical Engineering",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": ["Mechanical Engineer"],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Manufacturing & Production"
+    ]
+  },
+  {
+    "name": "BEngTech Mining Engineering",
+    "description": "Mining Engineering Technology graduates select and manage the correct method of mining in specific geological environments.",
+    "yearOfStudy": "3",
+    "minimumAPS": "23",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor of Engineering Technology",
+    "varsity": "uj",
+    "faculty": "Engineering and the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEngTech Mining Engineering",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BEngTech Mining Engineering",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BEngTech Mining Engineering",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": ["Mining / Geotechnical Engineer"],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Environment & Sustainability"
+    ]
+  },
+  {
+    "name": "BEngTech Extraction Metallurgy",
+    "description": "Extraction Metallurgy graduates manage metallurgical plants designed to recover and refine metals or other valuable constituents in mine ores.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor of Engineering Technology",
+    "varsity": "uj",
+    "faculty": "Engineering and the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEngTech Extraction Metallurgy",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BEngTech Extraction Metallurgy",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BEngTech Extraction Metallurgy",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": ["Materials Scientist", "Mining / Geotechnical Engineer"],
+    "courseInterests": [
+      "Chemistry",
+      "Engineering & Technology",
+      "Manufacturing & Production"
+    ]
+  },
+  {
+    "name": "BEngTech Physical Metallurgy",
+    "description": "Physical Metallurgy graduates assess the suitability of metals for their use in metallic goods.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor of Engineering Technology",
+    "varsity": "uj",
+    "faculty": "Engineering and the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEngTech Physical Metallurgy",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BEngTech Physical Metallurgy",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BEngTech Physical Metallurgy",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": ["Materials Scientist"],
+    "courseInterests": ["Chemistry", "Engineering & Technology"]
+  },
+  {
     "name": "Bachelor of Mine Surveying",
-    "description": "Advise surveying mining engineers about geological areas that can be profitably mined[cite: 668].",
+    "description": "Mine Surveyors advise mining engineers about geological areas that can be profitably mined.",
     "yearOfStudy": "3",
     "minimumAPS": "23",
     "programType": "Undergraduate",
@@ -1126,7 +2156,7 @@
         "minimumRequiredMark": "50",
         "isRequired": true,
         "courseName": "Bachelor of Mine Surveying",
-        "subject": "English"
+        "subject": "English HL"
       },
       {
         "minimumRequiredMark": "60",
@@ -1136,20 +2166,25 @@
       },
       {
         "minimumRequiredMark": "60",
-        "isRequired": true,
+        "isRequired": false,
         "courseName": "Bachelor of Mine Surveying",
         "subject": "Physical Sciences"
       }
-    ]
+    ],
+    "courseCareers": [
+      "Mine Surveyor / Survey Technologist",
+      "GIS Specialist / Geomatics Engineer"
+    ],
+    "courseInterests": ["Engineering & Technology", "Mathematics"]
   },
   {
     "name": "BSc Construction",
-    "description": "Students are employed in the construction industry as Quantity Surveyors and Construction Managers[cite: 668].",
+    "description": "BSc Construction graduates are employed in the construction industry as Quantity Surveyors and Construction Managers.",
     "yearOfStudy": "3",
     "minimumAPS": "30",
     "programType": "Undergraduate",
     "NQFLevel": "7",
-    "qualificationType": "Bachelor's Degree",
+    "qualificationType": "Bachelor of Science",
     "varsity": "uj",
     "faculty": "Engineering and the Built Environment",
     "courseSubjects": [
@@ -1157,7 +2192,7 @@
         "minimumRequiredMark": "50",
         "isRequired": true,
         "courseName": "BSc Construction",
-        "subject": "English"
+        "subject": "English HL"
       },
       {
         "minimumRequiredMark": "60",
@@ -1167,15 +2202,17 @@
       },
       {
         "minimumRequiredMark": "60",
-        "isRequired": true,
+        "isRequired": false,
         "courseName": "BSc Construction",
         "subject": "Physical Sciences"
       }
-    ]
+    ],
+    "courseCareers": ["Quantity Surveyor / Cost Estimator"],
+    "courseInterests": ["Construction & Building", "Engineering & Technology"]
   },
   {
     "name": "Bachelor of Urban and Regional Planning",
-    "description": "The allocation and spatial organisation of land uses to ensure coordinated and harmonious development and to create successful and sustainable human settlements[cite: 668].",
+    "description": "Urban and Regional Planners are responsible for the allocation and spatial organisation of land uses to ensure coordinated and harmonious development and sustainable human settlements.",
     "yearOfStudy": "3",
     "minimumAPS": "27",
     "programType": "Undergraduate",
@@ -1188,7 +2225,7 @@
         "minimumRequiredMark": "50",
         "isRequired": true,
         "courseName": "Bachelor of Urban and Regional Planning",
-        "subject": "English"
+        "subject": "English HL"
       },
       {
         "minimumRequiredMark": "60",
@@ -1202,11 +2239,17 @@
         "courseName": "Bachelor of Urban and Regional Planning",
         "subject": "Geography"
       }
+    ],
+    "courseCareers": ["Urban / Town / Regional Planner"],
+    "courseInterests": [
+      "Urban Planning",
+      "Environment & Sustainability",
+      "Social Sciences"
     ]
   },
   {
-    "name": "Diploma in Management Services",
-    "description": "Advise on improving the efficiency and the productivity of an organisation[cite: 670].",
+    "name": "Diploma Management Services",
+    "description": "Management Services graduates advise on improving the efficiency and productivity of an organisation.",
     "yearOfStudy": "3",
     "minimumAPS": "19",
     "programType": "Undergraduate",
@@ -1218,30 +2261,65 @@
       {
         "minimumRequiredMark": "50",
         "isRequired": true,
-        "courseName": "Diploma in Management Services",
-        "subject": "English"
+        "courseName": "Diploma Management Services",
+        "subject": "English HL"
       },
       {
         "minimumRequiredMark": "40",
         "isRequired": false,
-        "courseName": "Diploma in Management Services",
+        "courseName": "Diploma Management Services",
         "subject": "Mathematics"
       },
       {
         "minimumRequiredMark": "60",
         "isRequired": false,
-        "courseName": "Diploma in Management Services",
+        "courseName": "Diploma Management Services",
         "subject": "Mathematical Literacy"
       }
-    ]
+    ],
+    "courseCareers": ["Operations Manager", "Management Consultant"],
+    "courseInterests": ["Leadership & Management", "Engineering & Technology"]
+  },
+  {
+    "name": "Diploma Operations Management",
+    "description": "Operations Management graduates plan, organise and control operational activities in an organisation.",
+    "yearOfStudy": "3",
+    "minimumAPS": "20",
+    "programType": "Undergraduate",
+    "NQFLevel": "6",
+    "qualificationType": "Diploma",
+    "varsity": "uj",
+    "faculty": "Engineering and the Built Environment",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Diploma Operations Management",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Diploma Operations Management",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Diploma Operations Management",
+        "subject": "Mathematical Literacy"
+      }
+    ],
+    "courseCareers": ["Operations Manager"],
+    "courseInterests": ["Leadership & Management", "Engineering & Technology"]
   },
   {
     "name": "Bachelor of Biokinetics",
-    "description": "Biokineticists treat both orthopaedic injuries and chronic diseases, like hypertension, using exercise as their main treatment modality[cite: 700].",
+    "description": "Biokineticists treat orthopaedic injuries and chronic diseases using exercise as the main treatment modality, also focusing on health promotion, wellness and disease prevention.",
     "yearOfStudy": "4",
     "minimumAPS": "31",
     "programType": "Undergraduate",
-    "NQFLevel": "8",
+    "NQFLevel": "7",
     "qualificationType": "Bachelor's Degree",
     "varsity": "uj",
     "faculty": "Health Sciences",
@@ -1250,7 +2328,7 @@
         "minimumRequiredMark": "60",
         "isRequired": true,
         "courseName": "Bachelor of Biokinetics",
-        "subject": "English"
+        "subject": "English HL"
       },
       {
         "minimumRequiredMark": "50",
@@ -1264,15 +2342,24 @@
         "courseName": "Bachelor of Biokinetics",
         "subject": "Mathematical Literacy"
       }
+    ],
+    "courseCareers": [
+      "Physiotherapist / Biokineticist",
+      "Sports Scientist / Coach / Manager"
+    ],
+    "courseInterests": [
+      "Health & Wellness",
+      "Sports & Recreation",
+      "Biology & Life Sciences"
     ]
   },
   {
-    "name": "Bachelor of Diagnostic Radiography",
-    "description": "Radiographers use x-ray equipment and Magnetic Resonance Imaging equipment to produce images that assist in the diagnosis of injuries and diseases[cite: 702].",
+    "name": "Bachelor Diagnostic Radiography",
+    "description": "Radiographers use x-ray equipment and Magnetic Resonance Imaging equipment to produce images that assist in the diagnosis of injuries and diseases.",
     "yearOfStudy": "4",
     "minimumAPS": "31",
     "programType": "Undergraduate",
-    "NQFLevel": "8",
+    "NQFLevel": "7",
     "qualificationType": "Bachelor's Degree",
     "varsity": "uj",
     "faculty": "Health Sciences",
@@ -1280,73 +2367,376 @@
       {
         "minimumRequiredMark": "60",
         "isRequired": true,
-        "courseName": "Bachelor of Diagnostic Radiography",
-        "subject": "English"
+        "courseName": "Bachelor Diagnostic Radiography",
+        "subject": "English HL"
       },
       {
         "minimumRequiredMark": "50",
         "isRequired": true,
-        "courseName": "Bachelor of Diagnostic Radiography",
+        "courseName": "Bachelor Diagnostic Radiography",
         "subject": "Mathematics"
       },
       {
         "minimumRequiredMark": "50",
         "isRequired": true,
-        "courseName": "Bachelor of Diagnostic Radiography",
+        "courseName": "Bachelor Diagnostic Radiography",
         "subject": "Physical Sciences"
       },
       {
         "minimumRequiredMark": "60",
         "isRequired": true,
-        "courseName": "Bachelor of Diagnostic Radiography",
+        "courseName": "Bachelor Diagnostic Radiography",
         "subject": "Life Sciences"
       }
+    ],
+    "courseCareers": ["Radiographer / Medical Imaging Specialist"],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Physics",
+      "Biology & Life Sciences"
     ]
   },
   {
-    "name": "Bachelor of Chiropractic",
-    "description": "Chiropractors treat conditions and injuries that are nerve, muscle or joint related[cite: 707].",
+    "name": "Bachelor Diagnostic Ultrasound",
+    "description": "Diagnostic Ultrasound practitioners use high-frequency sound waves to produce images of body structures.",
+    "yearOfStudy": "4",
+    "minimumAPS": "31",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uj",
+    "faculty": "Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor Diagnostic Ultrasound",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor Diagnostic Ultrasound",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor Diagnostic Ultrasound",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor Diagnostic Ultrasound",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": ["Radiographer / Medical Imaging Specialist"],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Physics",
+      "Biology & Life Sciences"
+    ]
+  },
+  {
+    "name": "Bachelor Nuclear Medicine",
+    "description": "Nuclear Medicine practitioners use small amounts of radioactive substances (radio-nuclides) to diagnose and treat diseases.",
+    "yearOfStudy": "4",
+    "minimumAPS": "31",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uj",
+    "faculty": "Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor Nuclear Medicine",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor Nuclear Medicine",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor Nuclear Medicine",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor Nuclear Medicine",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": ["Radiographer / Medical Imaging Specialist"],
+    "courseInterests": ["Medicine & Healthcare", "Physics"]
+  },
+  {
+    "name": "Bachelor Radiation Therapy",
+    "description": "Radiation therapists use high-energy radiation such as x-rays, gamma rays, protons or neutrons to treat cancer.",
+    "yearOfStudy": "4",
+    "minimumAPS": "31",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uj",
+    "faculty": "Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor Radiation Therapy",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor Radiation Therapy",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor Radiation Therapy",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor Radiation Therapy",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": ["Radiographer / Medical Imaging Specialist"],
+    "courseInterests": ["Medicine & Healthcare", "Physics"]
+  },
+  {
+    "name": "BHSc Chiropractic",
+    "description": "Chiropractors treat conditions and injuries that are nerve, muscle or joint related.",
     "yearOfStudy": "4",
     "minimumAPS": "26",
     "programType": "Undergraduate",
-    "NQFLevel": "8",
-    "qualificationType": "Bachelor's Degree",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor of Health Sciences",
     "varsity": "uj",
     "faculty": "Health Sciences",
     "courseSubjects": [
       {
         "minimumRequiredMark": "60",
         "isRequired": true,
-        "courseName": "Bachelor of Chiropractic",
-        "subject": "English"
+        "courseName": "BHSc Chiropractic",
+        "subject": "English HL"
       },
       {
         "minimumRequiredMark": "50",
         "isRequired": true,
-        "courseName": "Bachelor of Chiropractic",
+        "courseName": "BHSc Chiropractic",
         "subject": "Mathematics"
       },
       {
         "minimumRequiredMark": "50",
         "isRequired": true,
-        "courseName": "Bachelor of Chiropractic",
+        "courseName": "BHSc Chiropractic",
         "subject": "Physical Sciences"
       },
       {
         "minimumRequiredMark": "50",
         "isRequired": true,
-        "courseName": "Bachelor of Chiropractic",
+        "courseName": "BHSc Chiropractic",
         "subject": "Life Sciences"
       }
+    ],
+    "courseCareers": [
+      "Allied Health Practitioner (Chiropractor, Podiatrist, Homeopath, etc.)"
+    ],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Health & Wellness",
+      "Biology & Life Sciences"
     ]
   },
   {
-    "name": "Bachelor of Nursing",
-    "description": "The student will qualify as a professional nurse and midwife who will be to assess health needs and provide care for patients, community memebers and mothers and babies[cite: 720].",
+    "name": "BHSc Complementary Medicine",
+    "description": "Complementary Medicine graduates work as Acupuncturists, health and wellness industry practitioners and patient-services co-ordinators within multidisciplinary practices.",
+    "yearOfStudy": "4",
+    "minimumAPS": "26",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor of Health Sciences",
+    "varsity": "uj",
+    "faculty": "Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BHSc Complementary Medicine",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BHSc Complementary Medicine",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BHSc Complementary Medicine",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BHSc Complementary Medicine",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Allied Health Practitioner (Chiropractor, Podiatrist, Homeopath, etc.)"
+    ],
+    "courseInterests": ["Medicine & Healthcare", "Health & Wellness"]
+  },
+  {
+    "name": "BHSc Emergency Medical Care",
+    "description": "Emergency Care Practitioners are specialists in emergency care and rescue, focusing on the management of critically ill or injured patients.",
+    "yearOfStudy": "4",
+    "minimumAPS": "26",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor of Health Sciences",
+    "varsity": "uj",
+    "faculty": "Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BHSc Emergency Medical Care",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BHSc Emergency Medical Care",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BHSc Emergency Medical Care",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BHSc Emergency Medical Care",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": ["Paramedic / Emergency Care Practitioner"],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Health & Wellness",
+      "Community Service"
+    ]
+  },
+  {
+    "name": "BHSc Medical Laboratory Science",
+    "description": "Medical Laboratory Scientists analyse clinical specimens submitted by medical practitioners and interpret the results.",
     "yearOfStudy": "4",
     "minimumAPS": "30",
     "programType": "Undergraduate",
-    "NQFLevel": "8",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor of Health Sciences",
+    "varsity": "uj",
+    "faculty": "Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BHSc Medical Laboratory Science",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BHSc Medical Laboratory Science",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BHSc Medical Laboratory Science",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BHSc Medical Laboratory Science",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": ["Laboratory Scientist"],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Chemistry",
+      "Medicine & Healthcare"
+    ]
+  },
+  {
+    "name": "BHSc Podiatry",
+    "description": "Podiatrists are health care professionals who examine, diagnose, prevent and treat conditions of the human foot, lower limb and associated structures.",
+    "yearOfStudy": "4",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor of Health Sciences",
+    "varsity": "uj",
+    "faculty": "Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BHSc Podiatry",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BHSc Podiatry",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BHSc Podiatry",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BHSc Podiatry",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Allied Health Practitioner (Chiropractor, Podiatrist, Homeopath, etc.)"
+    ],
+    "courseInterests": ["Medicine & Healthcare", "Health & Wellness"]
+  },
+  {
+    "name": "Bachelor of Nursing",
+    "description": "Nursing graduates qualify as professional nurses and midwives who assess health needs and provide holistic care for patients and communities.",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
     "qualificationType": "Bachelor's Degree",
     "varsity": "uj",
     "faculty": "Health Sciences",
@@ -1355,7 +2745,7 @@
         "minimumRequiredMark": "60",
         "isRequired": true,
         "courseName": "Bachelor of Nursing",
-        "subject": "English"
+        "subject": "English HL"
       },
       {
         "minimumRequiredMark": "50",
@@ -1375,15 +2765,21 @@
         "courseName": "Bachelor of Nursing",
         "subject": "Life Sciences"
       }
+    ],
+    "courseCareers": ["Nurse / Midwife"],
+    "courseInterests": [
+      "Nursing & Caregiving",
+      "Medicine & Healthcare",
+      "Community Service"
     ]
   },
   {
     "name": "Bachelor of Optometry",
-    "description": "Graduates can pursue careers as optometrists providing primary eye care, specialising in eyes examination to identify and address a spectrum of visual related irregularities[cite: 721].",
+    "description": "Optometry graduates provide primary eye care, specialising in identifying and addressing vision defects, abnormalities and ocular disease.",
     "yearOfStudy": "4",
     "minimumAPS": "31",
     "programType": "Undergraduate",
-    "NQFLevel": "8",
+    "NQFLevel": "7",
     "qualificationType": "Bachelor's Degree",
     "varsity": "uj",
     "faculty": "Health Sciences",
@@ -1392,7 +2788,7 @@
         "minimumRequiredMark": "60",
         "isRequired": true,
         "courseName": "Bachelor of Optometry",
-        "subject": "English"
+        "subject": "English HL"
       },
       {
         "minimumRequiredMark": "60",
@@ -1412,32 +2808,181 @@
         "courseName": "Bachelor of Optometry",
         "subject": "Life Sciences"
       }
+    ],
+    "courseCareers": ["Optometrist"],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Biology & Life Sciences",
+      "Physics"
     ]
   },
   {
-    "name": "Bachelor of Social Work",
-    "description": "Social Worker in Private Sector, Welfare Organisations and Government or Non-Governmental Organisations[cite: 764].",
+    "name": "Bachelor of Environmental Health",
+    "description": "Environmental Health Practitioners, Occupational Health and Safety Officers identify, monitor and control physical, chemical and biological hazards harmful to human health.",
     "yearOfStudy": "4",
-    "minimumAPS": "31",
+    "minimumAPS": "24",
     "programType": "Undergraduate",
-    "NQFLevel": "8",
+    "NQFLevel": "7",
     "qualificationType": "Bachelor's Degree",
     "varsity": "uj",
-    "faculty": "Humanities",
+    "faculty": "Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Environmental Health",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Environmental Health",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Environmental Health",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Environmental Health",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Waste & Water Resource Manager",
+      "Environmental Manager / Analyst"
+    ],
+    "courseInterests": [
+      "Environment & Sustainability",
+      "Public Health",
+      "Biology & Life Sciences"
+    ]
+  },
+  {
+    "name": "BHSc Sport and Exercise Sciences",
+    "description": "Sport and Exercise Sciences graduates work as sport scientists, sport coaches, fitness instructors and performance analysts.",
+    "yearOfStudy": "3",
+    "minimumAPS": "27",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor of Health Sciences",
+    "varsity": "uj",
+    "faculty": "Health Sciences",
     "courseSubjects": [
       {
         "minimumRequiredMark": "60",
         "isRequired": true,
-        "courseName": "Bachelor of Social Work",
-        "subject": "English"
+        "courseName": "BHSc Sport and Exercise Sciences",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "BHSc Sport and Exercise Sciences",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BHSc Sport and Exercise Sciences",
+        "subject": "Mathematical Literacy"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BHSc Sport and Exercise Sciences",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BHSc Sport and Exercise Sciences",
+        "subject": "Life Sciences"
       }
+    ],
+    "courseCareers": [
+      "Sports Scientist / Coach / Manager",
+      "Physiotherapist / Biokineticist"
+    ],
+    "courseInterests": [
+      "Sports & Recreation",
+      "Health & Wellness",
+      "Biology & Life Sciences"
     ]
   },
   {
-    "name": "Bachelor of Arts",
-    "description": "Anthropologist, Ethicist, Social Responsibility Officer, Manager of Multicultural and Gender Affairs, General Manager, Teacher, Human Resources Development, Public Governance[cite: 766].",
+    "name": "BCom Sport Management",
+    "description": "Sport Management graduates work as Sport Managers, Sport Marketers, Administrators, Events Organisers and Sport Promoters.",
     "yearOfStudy": "3",
-    "minimumAPS": "27",
+    "minimumAPS": "23",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor of Commerce",
+    "varsity": "uj",
+    "faculty": "Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom Sport Management",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom Sport Management",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": ["Sports Scientist / Coach / Manager"],
+    "courseInterests": [
+      "Sports & Recreation",
+      "Business & Entrepreneurship",
+      "Leadership & Management"
+    ]
+  },
+  {
+    "name": "Diploma Sport Management",
+    "description": "Sport Management diploma graduates work as Sports Administrators, Facilities Managers, Professional Coaches and Sports Sponsorship Managers.",
+    "yearOfStudy": "3",
+    "minimumAPS": "21",
+    "programType": "Undergraduate",
+    "NQFLevel": "6",
+    "qualificationType": "Diploma",
+    "varsity": "uj",
+    "faculty": "Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "Diploma Sport Management",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Diploma Sport Management",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Diploma Sport Management",
+        "subject": "Mathematical Literacy"
+      }
+    ],
+    "courseCareers": ["Sports Scientist / Coach / Manager", "Event Manager"],
+    "courseInterests": ["Sports & Recreation", "Business & Entrepreneurship"]
+  },
+  {
+    "name": "Bachelor of Social Work",
+    "description": "Social Workers provide support and services in private sector, welfare organisations and government or non-governmental organisations.",
+    "yearOfStudy": "4",
+    "minimumAPS": "31",
     "programType": "Undergraduate",
     "NQFLevel": "7",
     "qualificationType": "Bachelor's Degree",
@@ -1447,14 +2992,198 @@
       {
         "minimumRequiredMark": "60",
         "isRequired": true,
-        "courseName": "Bachelor of Arts",
-        "subject": "English"
+        "courseName": "Bachelor of Social Work",
+        "subject": "English HL"
       }
+    ],
+    "courseCareers": [
+      "Social Worker / Development Practitioner",
+      "Welfare / Rehabilitation Officer"
+    ],
+    "courseInterests": [
+      "Community Service",
+      "Social Sciences",
+      "Psychology & Mental Health"
     ]
   },
   {
-    "name": "Diploma in Public Relations and Communication",
-    "description": "A PR Practitioner is involved with an organisation’s communication strategy[cite: 781].",
+    "name": "Bachelor of Arts",
+    "description": "The Bachelor of Arts degree offers a wide range of major combinations across the humanities and social sciences, preparing graduates for careers in journalism, social development, public governance and the arts.",
+    "yearOfStudy": "3",
+    "minimumAPS": "27",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor of Arts",
+    "varsity": "uj",
+    "faculty": "Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts",
+        "subject": "English HL"
+      }
+    ],
+    "courseCareers": [
+      "Journalist / Editor / Content Creator",
+      "Translator / Interpreter / Linguist",
+      "Social Worker / Development Practitioner"
+    ],
+    "courseInterests": [
+      "Social Sciences",
+      "Languages & Linguistics",
+      "Communication",
+      "History & Heritage"
+    ]
+  },
+  {
+    "name": "BA Language Practice",
+    "description": "Language Practice graduates work as translators, text editors, interpreters, language planners, lexicographers, terminologists and journalists.",
+    "yearOfStudy": "3",
+    "minimumAPS": "27",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor of Arts",
+    "varsity": "uj",
+    "faculty": "Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BA Language Practice",
+        "subject": "English HL"
+      }
+    ],
+    "courseCareers": [
+      "Translator / Interpreter / Linguist",
+      "Copywriter / Technical Writer",
+      "Journalist / Editor / Content Creator"
+    ],
+    "courseInterests": [
+      "Languages & Linguistics",
+      "Communication",
+      "Creative Writing"
+    ]
+  },
+  {
+    "name": "BA Politics, Economics and Technology",
+    "description": "This degree specialises in the intersection of politics, economics and technology, preparing data analysts, researchers and business development professionals.",
+    "yearOfStudy": "3",
+    "minimumAPS": "27",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor of Arts",
+    "varsity": "uj",
+    "faculty": "Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BA Politics, Economics and Technology",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BA Politics, Economics and Technology",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Policy Analyst / Researcher",
+      "Data Scientist / Analyst",
+      "Financial Analyst / Manager"
+    ],
+    "courseInterests": [
+      "Politics & Governance",
+      "Economics & Finance",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "name": "BA Community Development and Leadership",
+    "description": "Community Development and Leadership graduates work in municipalities, government departments and NGOs focusing on development work.",
+    "yearOfStudy": "3",
+    "minimumAPS": "27",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor of Arts",
+    "varsity": "uj",
+    "faculty": "Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BA Community Development and Leadership",
+        "subject": "English HL"
+      }
+    ],
+    "courseCareers": [
+      "Government / Public Administrator",
+      "Social Worker / Development Practitioner"
+    ],
+    "courseInterests": [
+      "Community Service",
+      "Leadership & Management",
+      "Social Sciences"
+    ]
+  },
+  {
+    "name": "BA Development Studies (Extended)",
+    "description": "Development Studies graduates work as social development practitioners, researchers of social change, activists, and in enterprise and organisational development.",
+    "yearOfStudy": "4",
+    "minimumAPS": "24",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor of Arts",
+    "varsity": "uj",
+    "faculty": "Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BA Development Studies (Extended)",
+        "subject": "English HL"
+      }
+    ],
+    "courseCareers": [
+      "Policy Analyst / Researcher",
+      "Social Worker / Development Practitioner"
+    ],
+    "courseInterests": [
+      "Social Sciences",
+      "Community Service",
+      "Politics & Governance"
+    ]
+  },
+  {
+    "name": "BA Strategic Communication (Extended)",
+    "description": "Strategic Communication graduates work as brand managers, social media strategists, digital marketing managers, advertising and PR specialists.",
+    "yearOfStudy": "4",
+    "minimumAPS": "24",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor of Arts",
+    "varsity": "uj",
+    "faculty": "Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BA Strategic Communication (Extended)",
+        "subject": "English HL"
+      }
+    ],
+    "courseCareers": [
+      "Marketing Manager / Strategist",
+      "Public Relations Officer / Spokesperson",
+      "Social Media Strategist"
+    ],
+    "courseInterests": ["Communication", "Media", "Business & Entrepreneurship"]
+  },
+  {
+    "name": "Diploma Public Relations and Communication",
+    "description": "Public Relations and Communication graduates are involved with an organisation's communication strategy.",
     "yearOfStudy": "3",
     "minimumAPS": "25",
     "programType": "Undergraduate",
@@ -1466,19 +3195,24 @@
       {
         "minimumRequiredMark": "60",
         "isRequired": true,
-        "courseName": "Diploma in Public Relations and Communication",
-        "subject": "English"
+        "courseName": "Diploma Public Relations and Communication",
+        "subject": "English HL"
       }
-    ]
+    ],
+    "courseCareers": [
+      "Public Relations Officer / Spokesperson",
+      "Marketing Manager / Strategist"
+    ],
+    "courseInterests": ["Communication", "Media", "Business & Entrepreneurship"]
   },
   {
     "name": "BA (Law)",
-    "description": "Legal Advisor, Career in Public Administration[cite: 819].",
+    "description": "The BA (Law) prepares graduates as Legal Advisors and for careers in public administration, combining arts and legal studies.",
     "yearOfStudy": "3",
     "minimumAPS": "31",
     "programType": "Undergraduate",
     "NQFLevel": "7",
-    "qualificationType": "Bachelor's Degree",
+    "qualificationType": "Bachelor of Arts",
     "varsity": "uj",
     "faculty": "Law",
     "courseSubjects": [
@@ -1486,7 +3220,7 @@
         "minimumRequiredMark": "60",
         "isRequired": true,
         "courseName": "BA (Law)",
-        "subject": "English"
+        "subject": "English HL"
       },
       {
         "minimumRequiredMark": "40",
@@ -1500,16 +3234,26 @@
         "courseName": "BA (Law)",
         "subject": "Mathematical Literacy"
       }
+    ],
+    "courseCareers": [
+      "Lawyer / Attorney / Advocate",
+      "Legal Advisor / Compliance Officer",
+      "Government / Public Administrator"
+    ],
+    "courseInterests": [
+      "Human Rights & Law",
+      "Politics & Governance",
+      "Social Sciences"
     ]
   },
   {
     "name": "BCom (Law)",
-    "description": "Legal Advisor, Career in Commerce[cite: 819].",
+    "description": "The BCom (Law) prepares graduates as Legal Advisors for careers in commerce, combining business and legal studies.",
     "yearOfStudy": "3",
     "minimumAPS": "31",
     "programType": "Undergraduate",
     "NQFLevel": "7",
-    "qualificationType": "Bachelor's Degree",
+    "qualificationType": "Bachelor of Commerce",
     "varsity": "uj",
     "faculty": "Law",
     "courseSubjects": [
@@ -1517,7 +3261,7 @@
         "minimumRequiredMark": "60",
         "isRequired": true,
         "courseName": "BCom (Law)",
-        "subject": "English"
+        "subject": "English HL"
       },
       {
         "minimumRequiredMark": "50",
@@ -1525,16 +3269,25 @@
         "courseName": "BCom (Law)",
         "subject": "Mathematics"
       }
+    ],
+    "courseCareers": [
+      "Lawyer / Attorney / Advocate",
+      "Legal Advisor / Compliance Officer"
+    ],
+    "courseInterests": [
+      "Human Rights & Law",
+      "Economics & Finance",
+      "Business & Entrepreneurship"
     ]
   },
   {
     "name": "LLB",
-    "description": "Advocate, Attorney, State Advocate, Legal Advisor, Magistrate, Public Prosecutor[cite: 819].",
+    "description": "The LLB degree prepares Advocates, Attorneys, State Advocates, Magistrates and Public Prosecutors for the legal profession.",
     "yearOfStudy": "4",
     "minimumAPS": "31",
     "programType": "Undergraduate",
     "NQFLevel": "8",
-    "qualificationType": "Bachelor's Degree",
+    "qualificationType": "Bachelor of Laws",
     "varsity": "uj",
     "faculty": "Law",
     "courseSubjects": [
@@ -1542,7 +3295,7 @@
         "minimumRequiredMark": "60",
         "isRequired": true,
         "courseName": "LLB",
-        "subject": "English"
+        "subject": "English HL"
       },
       {
         "minimumRequiredMark": "40",
@@ -1556,16 +3309,26 @@
         "courseName": "LLB",
         "subject": "Mathematical Literacy"
       }
+    ],
+    "courseCareers": [
+      "Lawyer / Attorney / Advocate",
+      "Magistrate / Public Prosecutor",
+      "Legal Advisor / Compliance Officer"
+    ],
+    "courseInterests": [
+      "Human Rights & Law",
+      "Criminal Justice",
+      "Politics & Governance"
     ]
   },
   {
     "name": "BSc Information Technology",
-    "description": "Systems Analyst, Network Manager, Programmer, Web Developer, Web Master, Database Administrator, Software Engineer, Computer Graphics Designer, Information Technology Manager, Researcher[cite: 841].",
+    "description": "BSc IT graduates work as Systems Analysts, Network Managers, Programmers, Web Developers, Database Administrators and IT Managers.",
     "yearOfStudy": "3",
     "minimumAPS": "30",
     "programType": "Undergraduate",
     "NQFLevel": "7",
-    "qualificationType": "Bachelor's Degree",
+    "qualificationType": "Bachelor of Science",
     "varsity": "uj",
     "faculty": "Science",
     "courseSubjects": [
@@ -1573,7 +3336,7 @@
         "minimumRequiredMark": "60",
         "isRequired": true,
         "courseName": "BSc Information Technology",
-        "subject": "English"
+        "subject": "English HL"
       },
       {
         "minimumRequiredMark": "70",
@@ -1581,16 +3344,27 @@
         "courseName": "BSc Information Technology",
         "subject": "Mathematics"
       }
+    ],
+    "courseCareers": [
+      "Software Developer / Engineer",
+      "Web Developer / Designer",
+      "Database Administrator",
+      "IT Manager / Support Specialist"
+    ],
+    "courseInterests": [
+      "Computer Programming",
+      "Data & Analytics",
+      "Engineering & Technology"
     ]
   },
   {
     "name": "BSc Computer Science and Informatics",
-    "description": "Systems Analyst, Network Manager, Programmer, Web Developer, Web Master, Database Administrator, Software Engineer, Computer Graphics Designer, Information Technology Manager, Researcher[cite: 842].",
+    "description": "Computer Science and Informatics graduates work as Computer Scientists, Software Engineers, Web Developers and Database Administrators.",
     "yearOfStudy": "3",
     "minimumAPS": "30",
     "programType": "Undergraduate",
     "NQFLevel": "7",
-    "qualificationType": "Bachelor's Degree",
+    "qualificationType": "Bachelor of Science",
     "varsity": "uj",
     "faculty": "Science",
     "courseSubjects": [
@@ -1598,7 +3372,7 @@
         "minimumRequiredMark": "60",
         "isRequired": true,
         "courseName": "BSc Computer Science and Informatics",
-        "subject": "English"
+        "subject": "English HL"
       },
       {
         "minimumRequiredMark": "70",
@@ -1606,84 +3380,61 @@
         "courseName": "BSc Computer Science and Informatics",
         "subject": "Mathematics"
       }
+    ],
+    "courseCareers": [
+      "Computer Scientist / Programmer",
+      "Software Developer / Engineer",
+      "Data Scientist / Analyst"
+    ],
+    "courseInterests": [
+      "Computer Programming",
+      "Data & Analytics",
+      "Mathematics"
     ]
   },
   {
-    "name": "BSc Life and Environmental Sciences (Biochemistry and Botany)",
-    "description": "Analyst, Technologist or Researcher at Sasol, Eskom, Pharmaceutical Companies, Mining Companies or in Health Industry[cite: 846].",
+    "name": "BSc Computer Science and Informatics specialising in AI",
+    "description": "This specialisation in Artificial Intelligence prepares Security Architects, Knowledge Managers, Cyber Crime Investigators and AI specialists.",
     "yearOfStudy": "3",
-    "minimumAPS": "30",
+    "minimumAPS": "34",
     "programType": "Undergraduate",
     "NQFLevel": "7",
-    "qualificationType": "Bachelor's Degree",
+    "qualificationType": "Bachelor of Science",
     "varsity": "uj",
     "faculty": "Science",
     "courseSubjects": [
       {
         "minimumRequiredMark": "60",
         "isRequired": true,
-        "courseName": "BSc Life and Environmental Sciences (Biochemistry and Botany)",
-        "subject": "English"
+        "courseName": "BSc Computer Science and Informatics specialising in AI",
+        "subject": "English HL"
       },
       {
-        "minimumRequiredMark": "60",
+        "minimumRequiredMark": "80",
         "isRequired": true,
-        "courseName": "BSc Life and Environmental Sciences (Biochemistry and Botany)",
+        "courseName": "BSc Computer Science and Informatics specialising in AI",
         "subject": "Mathematics"
-      },
-      {
-        "minimumRequiredMark": "50",
-        "isRequired": true,
-        "courseName": "BSc Life and Environmental Sciences (Biochemistry and Botany)",
-        "subject": "Physical Sciences"
-      },
-      {
-        "minimumRequiredMark": "50",
-        "isRequired": true,
-        "courseName": "BSc Life and Environmental Sciences (Biochemistry and Botany)",
-        "subject": "Life Sciences"
       }
-    ]
-  },
-  {
-    "name": "BSc Mathematical Sciences (Applied Mathematics and Computer Science)",
-    "description": "Computer Programmer, Systems Analyst, Mathematical Modulator[cite: 858].",
-    "yearOfStudy": "3",
-    "minimumAPS": "31",
-    "programType": "Undergraduate",
-    "NQFLevel": "7",
-    "qualificationType": "Bachelor's Degree",
-    "varsity": "uj",
-    "faculty": "Science",
-    "courseSubjects": [
-      {
-        "minimumRequiredMark": "60",
-        "isRequired": true,
-        "courseName": "BSc Mathematical Sciences (Applied Mathematics and Computer Science)",
-        "subject": "English"
-      },
-      {
-        "minimumRequiredMark": "70",
-        "isRequired": true,
-        "courseName": "BSc Mathematical Sciences (Applied Mathematics and Computer Science)",
-        "subject": "Mathematics"
-      },
-      {
-        "minimumRequiredMark": "50",
-        "isRequired": true,
-        "courseName": "BSc Mathematical Sciences (Applied Mathematics and Computer Science)",
-        "subject": "Physical Sciences"
-      }
+    ],
+    "courseCareers": [
+      "AI / Machine Learning Engineer",
+      "Cybersecurity Analyst",
+      "Computer Scientist / Programmer"
+    ],
+    "courseInterests": [
+      "Artificial Intelligence",
+      "Computer Programming",
+      "Data & Analytics"
     ]
   },
   {
     "name": "BSc Actuarial Science",
-    "description": "Actuary, Actuarial Analyst, Quantitative Analyst, Risk Manager, Investment Manager, Credit Ratings Analyst, Statistician, Academic[cite: 863].",
+    "description": "Actuarial Science graduates work as Actuaries, Actuarial Analysts, Quantitative Analysts, Risk Managers and Investment Managers.",
     "yearOfStudy": "3",
     "minimumAPS": "33",
     "programType": "Undergraduate",
     "NQFLevel": "7",
-    "qualificationType": "Bachelor's Degree",
+    "qualificationType": "Bachelor of Science",
     "varsity": "uj",
     "faculty": "Science",
     "courseSubjects": [
@@ -1691,7 +3442,7 @@
         "minimumRequiredMark": "60",
         "isRequired": true,
         "courseName": "BSc Actuarial Science",
-        "subject": "English"
+        "subject": "English HL"
       },
       {
         "minimumRequiredMark": "80",
@@ -1699,11 +3450,262 @@
         "courseName": "BSc Actuarial Science",
         "subject": "Mathematics"
       }
+    ],
+    "courseCareers": [
+      "Actuary / Actuarial Analyst",
+      "Risk Manager",
+      "Financial Analyst / Manager"
+    ],
+    "courseInterests": [
+      "Mathematics",
+      "Economics & Finance",
+      "Data & Analytics"
     ]
   },
   {
-    "name": "Diploma in Analytical Chemistry (Extended)",
-    "description": "Analytical Chemists analyse raw materials and final products to gauge their quality levels[cite: 889].",
+    "name": "BSc Mathematics and Mathematical Statistics (Financial Orientation)",
+    "description": "This degree with financial orientation prepares Financial Analysts, Economists and Research Statisticians.",
+    "yearOfStudy": "3",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor of Science",
+    "varsity": "uj",
+    "faculty": "Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc Mathematics and Mathematical Statistics (Financial Orientation)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "BSc Mathematics and Mathematical Statistics (Financial Orientation)",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Financial Analyst / Manager",
+      "Actuary / Actuarial Analyst",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Mathematics",
+      "Economics & Finance",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "name": "BSc Computational Science",
+    "description": "Computational Science graduates are software specialists in high-tech industry and designers of medical monitors.",
+    "yearOfStudy": "3",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor of Science",
+    "varsity": "uj",
+    "faculty": "Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc Computational Science",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "80",
+        "isRequired": true,
+        "courseName": "BSc Computational Science",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc Computational Science",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Computer Scientist / Programmer",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": ["Mathematics", "Computer Programming", "Physics"]
+  },
+  {
+    "name": "BSc Chemistry and Physics",
+    "description": "Chemistry and Physics graduates work as Chemists, Physicists, Laboratory Scientists and Forensic Researchers.",
+    "yearOfStudy": "3",
+    "minimumAPS": "31",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor of Science",
+    "varsity": "uj",
+    "faculty": "Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc Chemistry and Physics",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "BSc Chemistry and Physics",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc Chemistry and Physics",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Chemist / Analytical Chemist",
+      "Physicist / Astronomer",
+      "Laboratory Scientist"
+    ],
+    "courseInterests": ["Chemistry", "Physics", "Research & Science"]
+  },
+  {
+    "name": "BSc Botany and Zoology",
+    "description": "Botany and Zoology graduates work as Biologists, Nature Conservationists, Environmentalists, Ecologists and Geneticists.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor of Science",
+    "varsity": "uj",
+    "faculty": "Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc Botany and Zoology",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BSc Botany and Zoology",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Botany and Zoology",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Botany and Zoology",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Biologist / Biochemist / Biotechnologist",
+      "Nature Conservationist / Ecologist"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Nature & Outdoors",
+      "Environment & Sustainability"
+    ]
+  },
+  {
+    "name": "BSc Geography and Environmental Management",
+    "description": "Geography and Environmental Management graduates work as Location Analysts, Town Planners, GIS Specialists and Environmental Rehabilitation Managers.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor of Science",
+    "varsity": "uj",
+    "faculty": "Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc Geography and Environmental Management",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc Geography and Environmental Management",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Geography and Environmental Management",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Environmental Manager / Analyst",
+      "GIS Specialist / Geomatics Engineer",
+      "Urban / Town / Regional Planner"
+    ],
+    "courseInterests": [
+      "Environment & Sustainability",
+      "Nature & Outdoors",
+      "Urban Planning"
+    ]
+  },
+  {
+    "name": "BSc Geology and Geography",
+    "description": "Geology and Geography graduates work as Geographers, Geologists, Mineralogists, Regional Planners and GIS Specialists.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor of Science",
+    "varsity": "uj",
+    "faculty": "Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc Geology and Geography",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc Geology and Geography",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc Geology and Geography",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Geology and Geography",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Geologist / Geographer",
+      "Environmental Manager / Analyst"
+    ],
+    "courseInterests": [
+      "Environment & Sustainability",
+      "Nature & Outdoors",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "Diploma Analytical Chemistry (Extended)",
+    "description": "Analytical Chemistry graduates analyse raw materials and final products to gauge their quality levels.",
     "yearOfStudy": "4",
     "minimumAPS": "22",
     "programType": "Undergraduate",
@@ -1715,21 +3717,112 @@
       {
         "minimumRequiredMark": "50",
         "isRequired": true,
-        "courseName": "Diploma in Analytical Chemistry (Extended)",
-        "subject": "English"
+        "courseName": "Diploma Analytical Chemistry (Extended)",
+        "subject": "English HL"
       },
       {
         "minimumRequiredMark": "40",
-        "isRequired": true,
-        "courseName": "Diploma in Analytical Chemistry (Extended)",
+        "isRequired": false,
+        "courseName": "Diploma Analytical Chemistry (Extended)",
         "subject": "Mathematics"
       },
       {
         "minimumRequiredMark": "50",
         "isRequired": true,
-        "courseName": "Diploma in Analytical Chemistry (Extended)",
+        "courseName": "Diploma Analytical Chemistry (Extended)",
         "subject": "Physical Sciences"
       }
+    ],
+    "courseCareers": ["Chemist / Analytical Chemist", "Laboratory Scientist"],
+    "courseInterests": ["Chemistry", "Research & Science"]
+  },
+  {
+    "name": "Diploma Biotechnology (Extended)",
+    "description": "Biotechnology graduates manipulate living cells for application in baking, brewing, chemical, agricultural and pharmaceutical fields.",
+    "yearOfStudy": "4",
+    "minimumAPS": "23",
+    "programType": "Undergraduate",
+    "NQFLevel": "6",
+    "qualificationType": "Diploma",
+    "varsity": "uj",
+    "faculty": "Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Diploma Biotechnology (Extended)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Diploma Biotechnology (Extended)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Diploma Biotechnology (Extended)",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Diploma Biotechnology (Extended)",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Biologist / Biochemist / Biotechnologist",
+      "Laboratory Scientist"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Chemistry",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "Diploma Food Technology (Extended)",
+    "description": "Food Technology graduates research the production, processing, preservation, packing and distribution of food.",
+    "yearOfStudy": "4",
+    "minimumAPS": "22",
+    "programType": "Undergraduate",
+    "NQFLevel": "6",
+    "qualificationType": "Diploma",
+    "varsity": "uj",
+    "faculty": "Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Diploma Food Technology (Extended)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Diploma Food Technology (Extended)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Diploma Food Technology (Extended)",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Diploma Food Technology (Extended)",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": ["Food Scientist / Technologist"],
+    "courseInterests": [
+      "Culinary Arts",
+      "Biology & Life Sciences",
+      "Research & Science"
     ]
   }
 ]

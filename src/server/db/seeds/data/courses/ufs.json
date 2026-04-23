@@ -1,0 +1,4326 @@
+[
+  {
+    "name": "Bachelor of Commerce (BCom)",
+    "description": "Undergraduate programme offered by Faculty of Business & Management Sciences at the University of the Free State.",
+    "yearOfStudy": "3",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Business & Management Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce (BCom)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce (BCom)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce (BCom)",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Accountant / Chartered Accountant",
+      "Financial Analyst / Manager",
+      "Business Manager / Executive",
+      "Management Consultant",
+      "Entrepreneur / Startup Founder"
+    ],
+    "courseInterests": [
+      "Business & Entrepreneurship",
+      "Economics & Finance",
+      "Leadership & Management",
+      "Mathematics",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "name": "BCom with specialisation in Economics",
+    "description": "Undergraduate programme offered by Faculty of Business & Management Sciences at the University of the Free State.",
+    "yearOfStudy": "3",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Business & Management Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom with specialisation in Economics",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom with specialisation in Economics",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom with specialisation in Economics",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Financial Analyst / Manager",
+      "Policy Analyst / Researcher",
+      "Government / Public Administrator",
+      "Management Consultant",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Economics & Finance",
+      "Business & Entrepreneurship",
+      "Mathematics",
+      "Data & Analytics",
+      "Politics & Governance"
+    ]
+  },
+  {
+    "name": "BCom with specialisation in Finance",
+    "description": "Undergraduate programme offered by Faculty of Business & Management Sciences at the University of the Free State.",
+    "yearOfStudy": "3",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Business & Management Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom with specialisation in Finance",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom with specialisation in Finance",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom with specialisation in Finance",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Financial Analyst / Manager",
+      "Accountant / Chartered Accountant",
+      "Investment Advisor / Stockbroker",
+      "Risk Manager",
+      "Actuary / Actuarial Analyst"
+    ],
+    "courseInterests": [
+      "Economics & Finance",
+      "Mathematics",
+      "Data & Analytics",
+      "Business & Entrepreneurship",
+      "Leadership & Management"
+    ]
+  },
+  {
+    "name": "BCom with specialisation in Business and Financial Analytics",
+    "description": "Undergraduate programme offered by Faculty of Business & Management Sciences at the University of the Free State.",
+    "yearOfStudy": "3",
+    "minimumAPS": "34",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Business & Management Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom with specialisation in Business and Financial Analytics",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom with specialisation in Business and Financial Analytics",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BCom with specialisation in Business and Financial Analytics",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Data Scientist / Analyst",
+      "Financial Analyst / Manager",
+      "Business Manager / Executive",
+      "AI / Machine Learning Engineer",
+      "Management Consultant"
+    ],
+    "courseInterests": [
+      "Data & Analytics",
+      "Economics & Finance",
+      "Mathematics",
+      "Business & Entrepreneurship",
+      "Artificial Intelligence"
+    ]
+  },
+  {
+    "name": "BCom with specialisation in Marketing",
+    "description": "Undergraduate programme offered by Faculty of Business & Management Sciences at the University of the Free State.",
+    "yearOfStudy": "3",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Business & Management Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom with specialisation in Marketing",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom with specialisation in Marketing",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "BCom with specialisation in Marketing",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Marketing Manager / Strategist",
+      "Public Relations Officer / Spokesperson",
+      "Social Media Strategist",
+      "Entrepreneur / Startup Founder",
+      "Media Planner / Liaison"
+    ],
+    "courseInterests": [
+      "Business & Entrepreneurship",
+      "Communication",
+      "Digital Media",
+      "Media",
+      "Leadership & Management"
+    ]
+  },
+  {
+    "name": "BCom with specialisation in Business Management",
+    "description": "Undergraduate programme offered by Faculty of Business & Management Sciences at the University of the Free State.",
+    "yearOfStudy": "3",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Business & Management Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom with specialisation in Business Management",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom with specialisation in Business Management",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "BCom with specialisation in Business Management",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Business Manager / Executive",
+      "Operations Manager",
+      "Entrepreneur / Startup Founder",
+      "Management Consultant",
+      "Project Manager"
+    ],
+    "courseInterests": [
+      "Business & Entrepreneurship",
+      "Leadership & Management",
+      "Economics & Finance",
+      "Communication",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "name": "BCom with specialisation in Human Resource Management",
+    "description": "Undergraduate programme offered by Faculty of Business & Management Sciences at the University of the Free State.",
+    "yearOfStudy": "3",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Business & Management Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom with specialisation in Human Resource Management",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom with specialisation in Human Resource Management",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "BCom with specialisation in Human Resource Management",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "HR Manager / Consultant",
+      "Recruitment Specialist",
+      "Organisational Development Consultant",
+      "Training & Development Officer",
+      "Labour Relations Officer"
+    ],
+    "courseInterests": [
+      "Business & Entrepreneurship",
+      "Leadership & Management",
+      "Social Sciences",
+      "Community Service",
+      "Communication"
+    ]
+  },
+  {
+    "name": "BCom (Law)",
+    "description": "Undergraduate programme offered by Faculty of Business & Management Sciences at the University of the Free State.",
+    "yearOfStudy": "3",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Business & Management Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom (Law)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom (Law)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom (Law)",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Lawyer / Attorney / Advocate",
+      "Legal Advisor / Compliance Officer",
+      "Business Manager / Executive",
+      "Financial Analyst / Manager",
+      "Government / Public Administrator"
+    ],
+    "courseInterests": [
+      "Human Rights & Law",
+      "Business & Entrepreneurship",
+      "Economics & Finance",
+      "Leadership & Management",
+      "Politics & Governance"
+    ]
+  },
+  {
+    "name": "Bachelor of Administration (BAdmin) (3-year)",
+    "description": "Undergraduate programme offered by Faculty of Business & Management Sciences at the University of the Free State.",
+    "yearOfStudy": "3",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Business & Management Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Administration (BAdmin) (3-year)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Administration (BAdmin) (3-year)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "30",
+        "isRequired": true,
+        "courseName": "Bachelor of Administration (BAdmin) (3-year)",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Government / Public Administrator",
+      "Policy Analyst / Researcher",
+      "Operations Manager",
+      "Management Consultant",
+      "Labour Relations Officer"
+    ],
+    "courseInterests": [
+      "Politics & Governance",
+      "Leadership & Management",
+      "Business & Entrepreneurship",
+      "Community Service",
+      "Social Sciences"
+    ]
+  },
+  {
+    "name": "Bachelor of Accounting (BAcc)",
+    "description": "Undergraduate programme offered by Faculty of Business & Management Sciences at the University of the Free State.",
+    "yearOfStudy": "3",
+    "minimumAPS": "34",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Business & Management Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Accounting (BAcc)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Accounting (BAcc)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Accounting (BAcc)",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Accountant / Chartered Accountant",
+      "Auditor",
+      "Financial Analyst / Manager",
+      "Tax Consultant",
+      "Risk Manager"
+    ],
+    "courseInterests": [
+      "Economics & Finance",
+      "Mathematics",
+      "Business & Entrepreneurship",
+      "Data & Analytics",
+      "Leadership & Management"
+    ]
+  },
+  {
+    "name": "BCom (Accounting)",
+    "description": "Undergraduate programme offered by Faculty of Business & Management Sciences at the University of the Free State.",
+    "yearOfStudy": "3",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Business & Management Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom (Accounting)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom (Accounting)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom (Accounting)",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Accountant / Chartered Accountant",
+      "Auditor",
+      "Financial Analyst / Manager",
+      "Tax Consultant",
+      "Business Manager / Executive"
+    ],
+    "courseInterests": [
+      "Economics & Finance",
+      "Mathematics",
+      "Business & Entrepreneurship",
+      "Data & Analytics",
+      "Leadership & Management"
+    ]
+  },
+  {
+    "name": "BCom with specialisation in Management",
+    "description": "Undergraduate programme offered by Faculty of Business & Management Sciences at the University of the Free State.",
+    "yearOfStudy": "3",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Business & Management Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom with specialisation in Management",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom with specialisation in Management",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom with specialisation in Management",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Business Manager / Executive",
+      "Operations Manager",
+      "Management Consultant",
+      "Entrepreneur / Startup Founder",
+      "Project Manager"
+    ],
+    "courseInterests": [
+      "Business & Entrepreneurship",
+      "Leadership & Management",
+      "Economics & Finance",
+      "Communication",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "name": "Bachelor of Administration (BAdmin) (3-year)",
+    "description": "Undergraduate programme offered by Faculty of Business & Management Sciences at the University of the Free State.",
+    "yearOfStudy": "3",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Business & Management Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Administration (BAdmin) (3-year)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Administration (BAdmin) (3-year)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "30",
+        "isRequired": true,
+        "courseName": "Bachelor of Administration (BAdmin) (3-year)",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Government / Public Administrator",
+      "Policy Analyst / Researcher",
+      "Operations Manager",
+      "Management Consultant",
+      "Labour Relations Officer"
+    ],
+    "courseInterests": [
+      "Politics & Governance",
+      "Leadership & Management",
+      "Business & Entrepreneurship",
+      "Community Service",
+      "Social Sciences"
+    ]
+  },
+  {
+    "name": "BEd Foundation Phase specialising in Afrikaans HL",
+    "description": "Undergraduate programme offered by Faculty of Education at the University of the Free State.",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Foundation Phase specialising in Afrikaans HL",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Foundation Phase specialising in Afrikaans HL",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Foundation Phase specialising in Afrikaans HL",
+        "subject": "Afrikaans HL"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Early Childhood Educator",
+      "Curriculum Developer",
+      "Education Specialist / School Principal",
+      "Trainer / Coach / Tutor"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Languages & Linguistics",
+      "Community Service",
+      "Communication",
+      "Social Sciences"
+    ]
+  },
+  {
+    "name": "BEd Foundation Phase specialising in Sesotho HL",
+    "description": "Undergraduate programme offered by Faculty of Education at the University of the Free State.",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Foundation Phase specialising in Sesotho HL",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Foundation Phase specialising in Sesotho HL",
+        "subject": "Sesotho HL"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Early Childhood Educator",
+      "Curriculum Developer",
+      "Education Specialist / School Principal",
+      "Trainer / Coach / Tutor"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Languages & Linguistics",
+      "Community Service",
+      "Communication",
+      "Social Sciences"
+    ]
+  },
+  {
+    "name": "BEd Foundation Phase specialising in isiZulu HL",
+    "description": "Undergraduate programme offered by Faculty of Education at the University of the Free State.",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Foundation Phase specialising in isiZulu HL",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BEd Foundation Phase specialising in isiZulu HL",
+        "subject": "Afrikaans HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BEd Foundation Phase specialising in isiZulu HL",
+        "subject": "Sesotho HL"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Early Childhood Educator",
+      "Curriculum Developer",
+      "Education Specialist / School Principal",
+      "Trainer / Coach / Tutor"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Languages & Linguistics",
+      "Community Service",
+      "Communication",
+      "Social Sciences"
+    ]
+  },
+  {
+    "name": "BEd Foundation Phase specialising in English HL",
+    "description": "Undergraduate programme offered by Faculty of Education at the University of the Free State.",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Foundation Phase specialising in English HL",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Foundation Phase specialising in English HL",
+        "subject": "Afrikaans HL"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Early Childhood Educator",
+      "Curriculum Developer",
+      "Education Specialist / School Principal",
+      "Trainer / Coach / Tutor"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Languages & Linguistics",
+      "Community Service",
+      "Communication",
+      "Social Sciences"
+    ]
+  },
+  {
+    "name": "BEd Intermediate Phase: Mathematics, Natural Sciences, Technology and Afrikaans HL",
+    "description": "Undergraduate programme offered by Faculty of Education at the University of the Free State.",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Intermediate Phase: Mathematics, Natural Sciences, Technology and Afrikaans HL",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Intermediate Phase: Mathematics, Natural Sciences, Technology and Afrikaans HL",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Intermediate Phase: Mathematics, Natural Sciences, Technology and Afrikaans HL",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Intermediate Phase: Mathematics, Natural Sciences, Technology and Afrikaans HL",
+        "subject": "Afrikaans HL"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Curriculum Developer",
+      "Education Specialist / School Principal",
+      "Trainer / Coach / Tutor",
+      "Early Childhood Educator"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Mathematics",
+      "Engineering & Technology",
+      "Languages & Linguistics",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "BEd Intermediate Phase: Life Skills, Social Sciences and Afrikaans HL",
+    "description": "Undergraduate programme offered by Faculty of Education at the University of the Free State.",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Intermediate Phase: Life Skills, Social Sciences and Afrikaans HL",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Intermediate Phase: Life Skills, Social Sciences and Afrikaans HL",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Intermediate Phase: Life Skills, Social Sciences and Afrikaans HL",
+        "subject": "Afrikaans HL"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Curriculum Developer",
+      "Social Worker / Development Practitioner",
+      "Education Specialist / School Principal",
+      "Early Childhood Educator"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Languages & Linguistics",
+      "Social Sciences",
+      "Community Service",
+      "Health & Wellness"
+    ]
+  },
+  {
+    "name": "BEd Intermediate Phase: Mathematics, Natural Sciences, Technology and English HL",
+    "description": "Undergraduate programme offered by Faculty of Education at the University of the Free State.",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Intermediate Phase: Mathematics, Natural Sciences, Technology and English HL",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Intermediate Phase: Mathematics, Natural Sciences, Technology and English HL",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Intermediate Phase: Mathematics, Natural Sciences, Technology and English HL",
+        "subject": "Afrikaans FAL"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Curriculum Developer",
+      "Education Specialist / School Principal",
+      "Trainer / Coach / Tutor",
+      "Research & Science"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Mathematics",
+      "Engineering & Technology",
+      "Research & Science",
+      "Languages & Linguistics"
+    ]
+  },
+  {
+    "name": "BEd Intermediate Phase: Life Skills, Social Sciences and English HL",
+    "description": "Undergraduate programme offered by Faculty of Education at the University of the Free State.",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Intermediate Phase: Life Skills, Social Sciences and English HL",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Intermediate Phase: Life Skills, Social Sciences and English HL",
+        "subject": "Afrikaans FAL"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Curriculum Developer",
+      "Social Worker / Development Practitioner",
+      "Education Specialist / School Principal",
+      "Early Childhood Educator"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Languages & Linguistics",
+      "Social Sciences",
+      "Community Service",
+      "Health & Wellness"
+    ]
+  },
+  {
+    "name": "BEd Intermediate Phase: Mathematics, Natural Sciences, Technology and Sesotho HL",
+    "description": "Undergraduate programme offered by Faculty of Education at the University of the Free State.",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Intermediate Phase: Mathematics, Natural Sciences, Technology and Sesotho HL",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Intermediate Phase: Mathematics, Natural Sciences, Technology and Sesotho HL",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Intermediate Phase: Mathematics, Natural Sciences, Technology and Sesotho HL",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Intermediate Phase: Mathematics, Natural Sciences, Technology and Sesotho HL",
+        "subject": "Sesotho HL"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Curriculum Developer",
+      "Education Specialist / School Principal",
+      "Trainer / Coach / Tutor",
+      "Research & Science"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Mathematics",
+      "Engineering & Technology",
+      "Languages & Linguistics",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "BEd Intermediate Phase: Life Skills, Social Sciences and isiZulu HL",
+    "description": "Undergraduate programme offered by Faculty of Education at the University of the Free State.",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Intermediate Phase: Life Skills, Social Sciences and isiZulu HL",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Intermediate Phase: Life Skills, Social Sciences and isiZulu HL",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Curriculum Developer",
+      "Education Specialist / School Principal",
+      "Early Childhood Educator",
+      "Social Worker / Development Practitioner"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Languages & Linguistics",
+      "Social Sciences",
+      "Community Service",
+      "Health & Wellness"
+    ]
+  },
+  {
+    "name": "BEd Intermediate Phase: Life Skills, Social Sciences and Sesotho HL",
+    "description": "Undergraduate programme offered by Faculty of Education at the University of the Free State.",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Intermediate Phase: Life Skills, Social Sciences and Sesotho HL",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Intermediate Phase: Life Skills, Social Sciences and Sesotho HL",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Intermediate Phase: Life Skills, Social Sciences and Sesotho HL",
+        "subject": "Sesotho HL"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Curriculum Developer",
+      "Education Specialist / School Principal",
+      "Early Childhood Educator",
+      "Social Worker / Development Practitioner"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Languages & Linguistics",
+      "Social Sciences",
+      "Community Service",
+      "Health & Wellness"
+    ]
+  },
+  {
+    "name": "BEd Intermediate Phase: Mathematics, Natural Sciences, Technology and isiZulu HL",
+    "description": "Undergraduate programme offered by Faculty of Education at the University of the Free State.",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Intermediate Phase: Mathematics, Natural Sciences, Technology and isiZulu HL",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Intermediate Phase: Mathematics, Natural Sciences, Technology and isiZulu HL",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Intermediate Phase: Mathematics, Natural Sciences, Technology and isiZulu HL",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Curriculum Developer",
+      "Education Specialist / School Principal",
+      "Trainer / Coach / Tutor",
+      "Research & Science"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Mathematics",
+      "Engineering & Technology",
+      "Languages & Linguistics",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "BEd Senior & FET Phase: Accounting and Business Studies",
+    "description": "Undergraduate programme offered by Faculty of Education at the University of the Free State.",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Senior & FET Phase: Accounting and Business Studies",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Senior & FET Phase: Accounting and Business Studies",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Senior & FET Phase: Accounting and Business Studies",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Senior & FET Phase: Accounting and Business Studies",
+        "subject": "Accounting"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Senior & FET Phase: Accounting and Business Studies",
+        "subject": "Business Studies"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Curriculum Developer",
+      "Education Specialist / School Principal",
+      "Trainer / Coach / Tutor",
+      "Accountant / Chartered Accountant"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Economics & Finance",
+      "Business & Entrepreneurship",
+      "Leadership & Management",
+      "Mathematics"
+    ]
+  },
+  {
+    "name": "BEd Senior & FET Phase: EMS and Accounting/Business Studies",
+    "description": "Undergraduate programme offered by Faculty of Education at the University of the Free State.",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Senior & FET Phase: EMS and Accounting/Business Studies",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Senior & FET Phase: EMS and Accounting/Business Studies",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Senior & FET Phase: EMS and Accounting/Business Studies",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Senior & FET Phase: EMS and Accounting/Business Studies",
+        "subject": "Accounting"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BEd Senior & FET Phase: EMS and Accounting/Business Studies",
+        "subject": "Economics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BEd Senior & FET Phase: EMS and Accounting/Business Studies",
+        "subject": "Business Studies"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Curriculum Developer",
+      "Education Specialist / School Principal",
+      "Accountant / Chartered Accountant",
+      "Financial Analyst / Manager"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Economics & Finance",
+      "Business & Entrepreneurship",
+      "Mathematics",
+      "Leadership & Management"
+    ]
+  },
+  {
+    "name": "BEd Senior & FET Phase: Technology and Engineering Graphics and Design",
+    "description": "Undergraduate programme offered by Faculty of Education at the University of the Free State.",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Senior & FET Phase: Technology and Engineering Graphics and Design",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Senior & FET Phase: Technology and Engineering Graphics and Design",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Senior & FET Phase: Technology and Engineering Graphics and Design",
+        "subject": "Engineering Graphics and Design"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Curriculum Developer",
+      "Education Specialist / School Principal",
+      "Trainer / Coach / Tutor"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Engineering & Technology",
+      "Graphic Design",
+      "Construction & Building",
+      "Mathematics"
+    ]
+  },
+  {
+    "name": "BEd Senior & FET Phase: Natural Sciences and Mathematics/Mathematics and Life Sciences",
+    "description": "Undergraduate programme offered by Faculty of Education at the University of the Free State.",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Senior & FET Phase: Natural Sciences and Mathematics/Mathematics and Life Sciences",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Senior & FET Phase: Natural Sciences and Mathematics/Mathematics and Life Sciences",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BEd Senior & FET Phase: Natural Sciences and Mathematics/Mathematics and Life Sciences",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BEd Senior & FET Phase: Natural Sciences and Mathematics/Mathematics and Life Sciences",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BEd Senior & FET Phase: Natural Sciences and Mathematics/Mathematics and Life Sciences",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Curriculum Developer",
+      "Education Specialist / School Principal",
+      "Researcher / Research Mathematician",
+      "Trainer / Coach / Tutor"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Mathematics",
+      "Research & Science",
+      "Biology & Life Sciences",
+      "Physics"
+    ]
+  },
+  {
+    "name": "BEd Senior & FET Phase: Technology and Life Sciences",
+    "description": "Undergraduate programme offered by Faculty of Education at the University of the Free State.",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Senior & FET Phase: Technology and Life Sciences",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Senior & FET Phase: Technology and Life Sciences",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BEd Senior & FET Phase: Technology and Life Sciences",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Curriculum Developer",
+      "Education Specialist / School Principal",
+      "Trainer / Coach / Tutor"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Biology & Life Sciences",
+      "Engineering & Technology",
+      "Research & Science",
+      "Environment & Sustainability"
+    ]
+  },
+  {
+    "name": "BEd Senior & FET Phase: Sesotho HL and English FAL",
+    "description": "Undergraduate programme offered by Faculty of Education at the University of the Free State.",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Senior & FET Phase: Sesotho HL and English FAL",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Senior & FET Phase: Sesotho HL and English FAL",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Senior & FET Phase: Sesotho HL and English FAL",
+        "subject": "Sesotho HL"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Curriculum Developer",
+      "Translator / Interpreter / Linguist",
+      "Education Specialist / School Principal",
+      "Trainer / Coach / Tutor"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Languages & Linguistics",
+      "Communication",
+      "Social Sciences",
+      "Community Service"
+    ]
+  },
+  {
+    "name": "BEd Senior & FET Phase: isiZulu HL and English FAL",
+    "description": "Undergraduate programme offered by Faculty of Education at the University of the Free State.",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Senior & FET Phase: isiZulu HL and English FAL",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Senior & FET Phase: isiZulu HL and English FAL",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Curriculum Developer",
+      "Translator / Interpreter / Linguist",
+      "Education Specialist / School Principal",
+      "Trainer / Coach / Tutor"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Languages & Linguistics",
+      "Communication",
+      "Social Sciences",
+      "Community Service"
+    ]
+  },
+  {
+    "name": "BEd Senior & FET Phase: Mathematics and Physical Sciences",
+    "description": "Undergraduate programme offered by Faculty of Education at the University of the Free State.",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Senior & FET Phase: Mathematics and Physical Sciences",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Senior & FET Phase: Mathematics and Physical Sciences",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BEd Senior & FET Phase: Mathematics and Physical Sciences",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BEd Senior & FET Phase: Mathematics and Physical Sciences",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Curriculum Developer",
+      "Education Specialist / School Principal",
+      "Researcher / Research Mathematician",
+      "Trainer / Coach / Tutor"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Mathematics",
+      "Physics",
+      "Research & Science",
+      "Engineering & Technology"
+    ]
+  },
+  {
+    "name": "BEd Senior & FET Phase: Sesotho HL and History",
+    "description": "Undergraduate programme offered by Faculty of Education at the University of the Free State.",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Senior & FET Phase: Sesotho HL and History",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Senior & FET Phase: Sesotho HL and History",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Senior & FET Phase: Sesotho HL and History",
+        "subject": "Sesotho HL"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Curriculum Developer",
+      "Translator / Interpreter / Linguist",
+      "Education Specialist / School Principal",
+      "Policy Analyst / Researcher"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Languages & Linguistics",
+      "History & Heritage",
+      "Social Sciences",
+      "Community Service"
+    ]
+  },
+  {
+    "name": "BEd Senior & FET Phase: isiZulu HL and History",
+    "description": "Undergraduate programme offered by Faculty of Education at the University of the Free State.",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Senior & FET Phase: isiZulu HL and History",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Senior & FET Phase: isiZulu HL and History",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Curriculum Developer",
+      "Translator / Interpreter / Linguist",
+      "Education Specialist / School Principal",
+      "Policy Analyst / Researcher"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Languages & Linguistics",
+      "History & Heritage",
+      "Social Sciences",
+      "Community Service"
+    ]
+  },
+  {
+    "name": "BEd Senior & FET Phase: English and History",
+    "description": "Undergraduate programme offered by Faculty of Education at the University of the Free State.",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Senior & FET Phase: English and History",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Senior & FET Phase: English and History",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Curriculum Developer",
+      "Journalist / Editor / Content Creator",
+      "Education Specialist / School Principal",
+      "Translator / Interpreter / Linguist"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Languages & Linguistics",
+      "History & Heritage",
+      "Communication",
+      "Creative Writing"
+    ]
+  },
+  {
+    "name": "BEd Senior & FET Phase: Afrikaans HL and English",
+    "description": "Undergraduate programme offered by Faculty of Education at the University of the Free State.",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Senior & FET Phase: Afrikaans HL and English",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Senior & FET Phase: Afrikaans HL and English",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Senior & FET Phase: Afrikaans HL and English",
+        "subject": "Afrikaans HL"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Curriculum Developer",
+      "Translator / Interpreter / Linguist",
+      "Education Specialist / School Principal",
+      "Copywriter / Technical Writer"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Languages & Linguistics",
+      "Communication",
+      "Creative Writing",
+      "Social Sciences"
+    ]
+  },
+  {
+    "name": "BEd Senior & FET Phase: Geography and Life Sciences",
+    "description": "Undergraduate programme offered by Faculty of Education at the University of the Free State.",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Senior & FET Phase: Geography and Life Sciences",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Senior & FET Phase: Geography and Life Sciences",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BEd Senior & FET Phase: Geography and Life Sciences",
+        "subject": "Geography"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BEd Senior & FET Phase: Geography and Life Sciences",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Curriculum Developer",
+      "Environmental Manager / Analyst",
+      "Nature Conservationist / Ecologist",
+      "Education Specialist / School Principal"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Environment & Sustainability",
+      "Biology & Life Sciences",
+      "Nature & Outdoors",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "Bachelor of Medicine and Bachelor of Surgery (MB ChB)",
+    "description": "Undergraduate programme offered by Faculty of Health Sciences at the University of the Free State.",
+    "yearOfStudy": "6",
+    "minimumAPS": "36",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Medicine and Bachelor of Surgery (MB ChB)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Medicine and Bachelor of Surgery (MB ChB)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Medicine and Bachelor of Surgery (MB ChB)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Medicine and Bachelor of Surgery (MB ChB)",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Medicine and Bachelor of Surgery (MB ChB)",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Medical Doctor / Specialist",
+      "Researcher / Research Mathematician",
+      "Allied Health Practitioner (Chiropractor, Podiatrist, Homeopath, etc.)",
+      "Public Health",
+      "Nutritionist / Dietitian"
+    ],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Biology & Life Sciences",
+      "Research & Science",
+      "Chemistry",
+      "Health & Wellness"
+    ]
+  },
+  {
+    "name": "Bachelor of Medical Science specialising in Radiation Science (BMedSc)",
+    "description": "Undergraduate programme offered by Faculty of Health Sciences at the University of the Free State.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Medical Science specialising in Radiation Science (BMedSc)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Medical Science specialising in Radiation Science (BMedSc)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Medical Science specialising in Radiation Science (BMedSc)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Medical Science specialising in Radiation Science (BMedSc)",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Medical Science specialising in Radiation Science (BMedSc)",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Radiographer / Medical Imaging Specialist",
+      "Medical Doctor / Specialist",
+      "Laboratory Scientist",
+      "Allied Health Practitioner (Chiropractor, Podiatrist, Homeopath, etc.)",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Physics",
+      "Biology & Life Sciences",
+      "Research & Science",
+      "Engineering & Technology"
+    ]
+  },
+  {
+    "name": "Bachelor of Optometry (BOptom)",
+    "description": "Undergraduate programme offered by Faculty of Health Sciences at the University of the Free State.",
+    "yearOfStudy": "4",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Optometry (BOptom)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Optometry (BOptom)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Optometry (BOptom)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Optometry (BOptom)",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Optometry (BOptom)",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Optometrist",
+      "Allied Health Practitioner (Chiropractor, Podiatrist, Homeopath, etc.)",
+      "Medical Doctor / Specialist",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Biology & Life Sciences",
+      "Health & Wellness",
+      "Research & Science",
+      "Physics"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Physiotherapy (BSc Physiotherapy)",
+    "description": "Undergraduate programme offered by Faculty of Health Sciences at the University of the Free State.",
+    "yearOfStudy": "4",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Physiotherapy (BSc Physiotherapy)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Physiotherapy (BSc Physiotherapy)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Physiotherapy (BSc Physiotherapy)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Physiotherapy (BSc Physiotherapy)",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Physiotherapy (BSc Physiotherapy)",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Physiotherapist / Biokineticist",
+      "Sports Scientist / Coach / Manager",
+      "Allied Health Practitioner (Chiropractor, Podiatrist, Homeopath, etc.)",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Health & Wellness",
+      "Sports & Recreation",
+      "Biology & Life Sciences",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "Bachelor of Science in Dietetics (BSc Dietetics)",
+    "description": "Undergraduate programme offered by Faculty of Health Sciences at the University of the Free State.",
+    "yearOfStudy": "4",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Dietetics (BSc Dietetics)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Dietetics (BSc Dietetics)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Dietetics (BSc Dietetics)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Dietetics (BSc Dietetics)",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Science in Dietetics (BSc Dietetics)",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Nutritionist / Dietitian",
+      "Allied Health Practitioner (Chiropractor, Podiatrist, Homeopath, etc.)",
+      "Researcher / Research Mathematician",
+      "Food Scientist / Technologist"
+    ],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Health & Wellness",
+      "Biology & Life Sciences",
+      "Chemistry",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "Bachelor of Occupational Therapy (BOccTher)",
+    "description": "Undergraduate programme offered by Faculty of Health Sciences at the University of the Free State.",
+    "yearOfStudy": "4",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Occupational Therapy (BOccTher)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Occupational Therapy (BOccTher)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Occupational Therapy (BOccTher)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Occupational Therapy (BOccTher)",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Occupational Therapy (BOccTher)",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Occupational Therapist",
+      "Allied Health Practitioner (Chiropractor, Podiatrist, Homeopath, etc.)",
+      "Physiotherapist / Biokineticist",
+      "Counsellor / Therapist",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Health & Wellness",
+      "Psychology & Mental Health",
+      "Biology & Life Sciences",
+      "Community Service"
+    ]
+  },
+  {
+    "name": "Bachelor of Biokinetics (BBiok)",
+    "description": "Undergraduate programme offered by Faculty of Health Sciences at the University of the Free State.",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Biokinetics (BBiok)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Biokinetics (BBiok)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Biokinetics (BBiok)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Biokinetics (BBiok)",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Biokinetics (BBiok)",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Physiotherapist / Biokineticist",
+      "Sports Scientist / Coach / Manager",
+      "Allied Health Practitioner (Chiropractor, Podiatrist, Homeopath, etc.)",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Sports & Recreation",
+      "Health & Wellness",
+      "Biology & Life Sciences",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "Bachelor of Sport Coaching (BSportCoach)",
+    "description": "Undergraduate programme offered by Faculty of Health Sciences at the University of the Free State.",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Sport Coaching (BSportCoach)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Sport Coaching (BSportCoach)",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Sports Scientist / Coach / Manager",
+      "Trainer / Coach / Tutor",
+      "Physiotherapist / Biokineticist",
+      "Teacher (Primary / Secondary / Subject-Specific)"
+    ],
+    "courseInterests": [
+      "Sports & Recreation",
+      "Health & Wellness",
+      "Education & Teaching",
+      "Leadership & Management",
+      "Community Service"
+    ]
+  },
+  {
+    "name": "Bachelor of Nursing",
+    "description": "Undergraduate programme offered by Faculty of Health Sciences at the University of the Free State.",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Nursing",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Nursing",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Bachelor of Nursing",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "Bachelor of Nursing",
+        "subject": "Mathematical Literacy"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Nursing",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Nursing",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Nurse / Midwife",
+      "Allied Health Practitioner (Chiropractor, Podiatrist, Homeopath, etc.)",
+      "Counsellor / Therapist",
+      "Medical Doctor / Specialist",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Nursing & Caregiving",
+      "Medicine & Healthcare",
+      "Health & Wellness",
+      "Biology & Life Sciences",
+      "Community Service"
+    ]
+  },
+  {
+    "name": "Bachelor of Laws (LLB) \u2013 four years",
+    "description": "Undergraduate programme offered by Faculty of Law at the University of the Free State.",
+    "yearOfStudy": "4",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Law",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "Bachelor of Laws (LLB) \u2013 four years",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "Bachelor of Laws (LLB) \u2013 four years",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Laws (LLB) \u2013 four years",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "Bachelor of Laws (LLB) \u2013 four years",
+        "subject": "Mathematical Literacy"
+      }
+    ],
+    "courseCareers": [
+      "Lawyer / Attorney / Advocate",
+      "Magistrate / Public Prosecutor",
+      "Legal Advisor / Compliance Officer",
+      "Government / Public Administrator",
+      "Labour Relations Officer"
+    ],
+    "courseInterests": [
+      "Human Rights & Law",
+      "Politics & Governance",
+      "Social Sciences",
+      "Leadership & Management",
+      "Community Service"
+    ]
+  },
+  {
+    "name": "BSc specialising in Biological Sciences: Biochemistry and Botany",
+    "description": "Undergraduate programme offered by Faculty of Natural & Agricultural Sciences at the University of the Free State.",
+    "yearOfStudy": "3",
+    "minimumAPS": "32",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc specialising in Biological Sciences: Biochemistry and Botany",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc specialising in Biological Sciences: Biochemistry and Botany",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc specialising in Biological Sciences: Biochemistry and Botany",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc specialising in Biological Sciences: Biochemistry and Botany",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc specialising in Biological Sciences: Biochemistry and Botany",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Biologist / Biochemist / Biotechnologist",
+      "Laboratory Scientist",
+      "Researcher / Research Mathematician",
+      "Environmental / Ecological Scientist",
+      "Food Scientist / Technologist"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Chemistry",
+      "Research & Science",
+      "Environment & Sustainability",
+      "Nature & Outdoors"
+    ]
+  },
+  {
+    "name": "BSc specialising in Biological Sciences: Biochemistry and Microbiology",
+    "description": "Undergraduate programme offered by Faculty of Natural & Agricultural Sciences at the University of the Free State.",
+    "yearOfStudy": "3",
+    "minimumAPS": "32",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc specialising in Biological Sciences: Biochemistry and Microbiology",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc specialising in Biological Sciences: Biochemistry and Microbiology",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc specialising in Biological Sciences: Biochemistry and Microbiology",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc specialising in Biological Sciences: Biochemistry and Microbiology",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc specialising in Biological Sciences: Biochemistry and Microbiology",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Biologist / Biochemist / Biotechnologist",
+      "Geneticist / Microbiologist",
+      "Laboratory Scientist",
+      "Researcher / Research Mathematician",
+      "Food Scientist / Technologist"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Chemistry",
+      "Research & Science",
+      "Medicine & Healthcare",
+      "Health & Wellness"
+    ]
+  },
+  {
+    "name": "BSc specialising in Biological Sciences: Biochemistry and Genetics",
+    "description": "Undergraduate programme offered by Faculty of Natural & Agricultural Sciences at the University of the Free State.",
+    "yearOfStudy": "3",
+    "minimumAPS": "32",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc specialising in Biological Sciences: Biochemistry and Genetics",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc specialising in Biological Sciences: Biochemistry and Genetics",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc specialising in Biological Sciences: Biochemistry and Genetics",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc specialising in Biological Sciences: Biochemistry and Genetics",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc specialising in Biological Sciences: Biochemistry and Genetics",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Geneticist / Microbiologist",
+      "Biologist / Biochemist / Biotechnologist",
+      "Laboratory Scientist",
+      "Researcher / Research Mathematician",
+      "Medical Doctor / Specialist"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Chemistry",
+      "Research & Science",
+      "Medicine & Healthcare",
+      "Health & Wellness"
+    ]
+  },
+  {
+    "name": "BSc specialising in Biological Sciences: Genetics and Microbiology",
+    "description": "Undergraduate programme offered by Faculty of Natural & Agricultural Sciences at the University of the Free State.",
+    "yearOfStudy": "3",
+    "minimumAPS": "32",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc specialising in Biological Sciences: Genetics and Microbiology",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc specialising in Biological Sciences: Genetics and Microbiology",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc specialising in Biological Sciences: Genetics and Microbiology",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc specialising in Biological Sciences: Genetics and Microbiology",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc specialising in Biological Sciences: Genetics and Microbiology",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Geneticist / Microbiologist",
+      "Laboratory Scientist",
+      "Biologist / Biochemist / Biotechnologist",
+      "Researcher / Research Mathematician",
+      "Medical Doctor / Specialist"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Chemistry",
+      "Research & Science",
+      "Medicine & Healthcare",
+      "Health & Wellness"
+    ]
+  },
+  {
+    "name": "BSc specialising in Forensic Science",
+    "description": "Undergraduate programme offered by Faculty of Natural & Agricultural Sciences at the University of the Free State.",
+    "yearOfStudy": "3",
+    "minimumAPS": "34",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc specialising in Forensic Science",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc specialising in Forensic Science",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "BSc specialising in Forensic Science",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "BSc specialising in Forensic Science",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc specialising in Forensic Science",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Laboratory Scientist",
+      "Researcher / Research Mathematician",
+      "Lawyer / Attorney / Advocate",
+      "Government / Public Administrator",
+      "Magistrate / Public Prosecutor"
+    ],
+    "courseInterests": [
+      "Criminal Justice",
+      "Biology & Life Sciences",
+      "Chemistry",
+      "Research & Science",
+      "Physics"
+    ]
+  },
+  {
+    "name": "BSc specialising in Mathematical Sciences: Mathematics and Applied Mathematics",
+    "description": "Undergraduate programme offered by Faculty of Natural & Agricultural Sciences at the University of the Free State.",
+    "yearOfStudy": "3",
+    "minimumAPS": "32",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc specialising in Mathematical Sciences: Mathematics and Applied Mathematics",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc specialising in Mathematical Sciences: Mathematics and Applied Mathematics",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "BSc specialising in Mathematical Sciences: Mathematics and Applied Mathematics",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc specialising in Mathematical Sciences: Mathematics and Applied Mathematics",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Researcher / Research Mathematician",
+      "Data Scientist / Analyst",
+      "Actuary / Actuarial Analyst",
+      "AI / Machine Learning Engineer",
+      "Software Developer / Engineer"
+    ],
+    "courseInterests": [
+      "Mathematics",
+      "Physics",
+      "Research & Science",
+      "Data & Analytics",
+      "Engineering & Technology"
+    ]
+  },
+  {
+    "name": "BSc specialising in Mathematical Sciences: Mathematics and Mathematical Statistics",
+    "description": "Undergraduate programme offered by Faculty of Natural & Agricultural Sciences at the University of the Free State.",
+    "yearOfStudy": "3",
+    "minimumAPS": "32",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc specialising in Mathematical Sciences: Mathematics and Mathematical Statistics",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc specialising in Mathematical Sciences: Mathematics and Mathematical Statistics",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "BSc specialising in Mathematical Sciences: Mathematics and Mathematical Statistics",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc specialising in Mathematical Sciences: Mathematics and Mathematical Statistics",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Data Scientist / Analyst",
+      "Actuary / Actuarial Analyst",
+      "Researcher / Research Mathematician",
+      "AI / Machine Learning Engineer",
+      "Financial Analyst / Manager"
+    ],
+    "courseInterests": [
+      "Mathematics",
+      "Data & Analytics",
+      "Research & Science",
+      "Economics & Finance",
+      "Artificial Intelligence"
+    ]
+  },
+  {
+    "name": "BSc specialising in Actuarial Science",
+    "description": "Undergraduate programme offered by Faculty of Natural & Agricultural Sciences at the University of the Free State.",
+    "yearOfStudy": "3",
+    "minimumAPS": "34",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc specialising in Actuarial Science",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc specialising in Actuarial Science",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "BSc specialising in Actuarial Science",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Actuary / Actuarial Analyst",
+      "Risk Manager",
+      "Financial Analyst / Manager",
+      "Investment Advisor / Stockbroker",
+      "Data Scientist / Analyst"
+    ],
+    "courseInterests": [
+      "Mathematics",
+      "Economics & Finance",
+      "Data & Analytics",
+      "Research & Science",
+      "Business & Entrepreneurship"
+    ]
+  },
+  {
+    "name": "BSc specialising in Chemical Sciences: Chemistry and Physics",
+    "description": "Undergraduate programme offered by Faculty of Natural & Agricultural Sciences at the University of the Free State.",
+    "yearOfStudy": "3",
+    "minimumAPS": "32",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc specialising in Chemical Sciences: Chemistry and Physics",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc specialising in Chemical Sciences: Chemistry and Physics",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc specialising in Chemical Sciences: Chemistry and Physics",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc specialising in Chemical Sciences: Chemistry and Physics",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Chemist / Analytical Chemist",
+      "Physicist / Astronomer",
+      "Materials Scientist",
+      "Laboratory Scientist",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Chemistry",
+      "Physics",
+      "Research & Science",
+      "Engineering & Technology",
+      "Environment & Sustainability"
+    ]
+  },
+  {
+    "name": "BSc specialising in Chemical Sciences: Chemistry and Biochemistry",
+    "description": "Undergraduate programme offered by Faculty of Natural & Agricultural Sciences at the University of the Free State.",
+    "yearOfStudy": "3",
+    "minimumAPS": "32",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc specialising in Chemical Sciences: Chemistry and Biochemistry",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc specialising in Chemical Sciences: Chemistry and Biochemistry",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc specialising in Chemical Sciences: Chemistry and Biochemistry",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc specialising in Chemical Sciences: Chemistry and Biochemistry",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc specialising in Chemical Sciences: Chemistry and Biochemistry",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Chemist / Analytical Chemist",
+      "Biologist / Biochemist / Biotechnologist",
+      "Laboratory Scientist",
+      "Food Scientist / Technologist",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Chemistry",
+      "Biology & Life Sciences",
+      "Research & Science",
+      "Medicine & Healthcare",
+      "Environment & Sustainability"
+    ]
+  },
+  {
+    "name": "BSc specialising in Physical Sciences: Physics and Astrophysics",
+    "description": "Undergraduate programme offered by Faculty of Natural & Agricultural Sciences at the University of the Free State.",
+    "yearOfStudy": "3",
+    "minimumAPS": "32",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc specialising in Physical Sciences: Physics and Astrophysics",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc specialising in Physical Sciences: Physics and Astrophysics",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "BSc specialising in Physical Sciences: Physics and Astrophysics",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc specialising in Physical Sciences: Physics and Astrophysics",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Physicist / Astronomer",
+      "Researcher / Research Mathematician",
+      "Materials Scientist",
+      "Data Scientist / Analyst",
+      "Energy Engineer"
+    ],
+    "courseInterests": [
+      "Physics",
+      "Astronomy",
+      "Research & Science",
+      "Mathematics",
+      "Engineering & Technology"
+    ]
+  },
+  {
+    "name": "BSc specialising in Physical Sciences with Engineering Subjects: Physics and Engineering Subjects",
+    "description": "Undergraduate programme offered by Faculty of Natural & Agricultural Sciences at the University of the Free State.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc specialising in Physical Sciences with Engineering Subjects: Physics and Engineering Subjects",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc specialising in Physical Sciences with Engineering Subjects: Physics and Engineering Subjects",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "BSc specialising in Physical Sciences with Engineering Subjects: Physics and Engineering Subjects",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc specialising in Physical Sciences with Engineering Subjects: Physics and Engineering Subjects",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Mechanical Engineer",
+      "Electrical / Electronics Engineer",
+      "Physicist / Astronomer",
+      "Energy Engineer",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Physics",
+      "Engineering & Technology",
+      "Mathematics",
+      "Electronics",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "BSc specialising in Geography: Geography and Environmental Science",
+    "description": "Undergraduate programme offered by Faculty of Natural & Agricultural Sciences at the University of the Free State.",
+    "yearOfStudy": "3",
+    "minimumAPS": "32",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc specialising in Geography: Geography and Environmental Science",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc specialising in Geography: Geography and Environmental Science",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc specialising in Geography: Geography and Environmental Science",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc specialising in Geography: Geography and Environmental Science",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Geologist / Geographer",
+      "Environmental Manager / Analyst",
+      "Nature Conservationist / Ecologist",
+      "GIS Specialist / Geomatics Engineer",
+      "Waste & Water Resource Manager"
+    ],
+    "courseInterests": [
+      "Environment & Sustainability",
+      "Nature & Outdoors",
+      "Research & Science",
+      "Geology",
+      "Geography"
+    ]
+  },
+  {
+    "name": "BSc specialising in Geology: Geology Specialisation",
+    "description": "Undergraduate programme offered by Faculty of Natural & Agricultural Sciences at the University of the Free State.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc specialising in Geology: Geology Specialisation",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc specialising in Geology: Geology Specialisation",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc specialising in Geology: Geology Specialisation",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc specialising in Geology: Geology Specialisation",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Geologist / Geographer",
+      "Mining / Geotechnical Engineer",
+      "Environmental / Ecological Scientist",
+      "GIS Specialist / Geomatics Engineer",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Environment & Sustainability",
+      "Research & Science",
+      "Physics",
+      "Chemistry",
+      "Nature & Outdoors"
+    ]
+  },
+  {
+    "name": "BSc in Information Technology: Computer Science and Mathematics",
+    "description": "Undergraduate programme offered by Faculty of Natural & Agricultural Sciences at the University of the Free State.",
+    "yearOfStudy": "3",
+    "minimumAPS": "32",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc in Information Technology: Computer Science and Mathematics",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc in Information Technology: Computer Science and Mathematics",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "BSc in Information Technology: Computer Science and Mathematics",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc in Information Technology: Computer Science and Mathematics",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Software Developer / Engineer",
+      "Computer Scientist / Programmer",
+      "Data Scientist / Analyst",
+      "AI / Machine Learning Engineer",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Computer Programming",
+      "Mathematics",
+      "Artificial Intelligence",
+      "Data & Analytics",
+      "Engineering & Technology"
+    ]
+  },
+  {
+    "name": "BSc in Information Technology: Data Science",
+    "description": "Undergraduate programme offered by Faculty of Natural & Agricultural Sciences at the University of the Free State.",
+    "yearOfStudy": "3",
+    "minimumAPS": "32",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc in Information Technology: Data Science",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc in Information Technology: Data Science",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": true,
+        "courseName": "BSc in Information Technology: Data Science",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc in Information Technology: Data Science",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Data Scientist / Analyst",
+      "AI / Machine Learning Engineer",
+      "Software Developer / Engineer",
+      "Database Administrator",
+      "Financial Analyst / Manager"
+    ],
+    "courseInterests": [
+      "Data & Analytics",
+      "Artificial Intelligence",
+      "Computer Programming",
+      "Mathematics",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "Bachelor of Computer Information Systems",
+    "description": "Undergraduate programme offered by Faculty of Natural & Agricultural Sciences at the University of the Free State.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Computer Information Systems",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Computer Information Systems",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Computer Information Systems",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "IT Manager / Support Specialist",
+      "Database Administrator",
+      "Software Developer / Engineer",
+      "Computer Scientist / Programmer",
+      "Business Manager / Executive"
+    ],
+    "courseInterests": [
+      "Computer Programming",
+      "Data & Analytics",
+      "Business & Entrepreneurship",
+      "Engineering & Technology",
+      "Digital Media"
+    ]
+  },
+  {
+    "name": "Bachelor of Sustainable Food Systems",
+    "description": "Undergraduate programme offered by Faculty of Natural & Agricultural Sciences at the University of the Free State.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Sustainable Food Systems",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Sustainable Food Systems",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "30",
+        "isRequired": true,
+        "courseName": "Bachelor of Sustainable Food Systems",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Food Scientist / Technologist",
+      "Environmental Manager / Analyst",
+      "Nature Conservationist / Ecologist",
+      "Researcher / Research Mathematician",
+      "Government / Public Administrator"
+    ],
+    "courseInterests": [
+      "Environment & Sustainability",
+      "Biology & Life Sciences",
+      "Research & Science",
+      "Community Service",
+      "Nature & Outdoors"
+    ]
+  },
+  {
+    "name": "Bachelor of Agriculture: Animal Production Management",
+    "description": "Undergraduate programme offered by Faculty of Natural & Agricultural Sciences at the University of the Free State.",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Agriculture: Animal Production Management",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Agriculture: Animal Production Management",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "Bachelor of Agriculture: Animal Production Management",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Environmental / Ecological Scientist",
+      "Nature Conservationist / Ecologist",
+      "Food Scientist / Technologist",
+      "Researcher / Research Mathematician",
+      "Government / Public Administrator"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Environment & Sustainability",
+      "Nature & Outdoors",
+      "Research & Science",
+      "Community Service"
+    ]
+  },
+  {
+    "name": "Bachelor of Agriculture: Agricultural Economics",
+    "description": "Undergraduate programme offered by Faculty of Natural & Agricultural Sciences at the University of the Free State.",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Agriculture: Agricultural Economics",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Agriculture: Agricultural Economics",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Agriculture: Agricultural Economics",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Policy Analyst / Researcher",
+      "Financial Analyst / Manager",
+      "Government / Public Administrator",
+      "Researcher / Research Mathematician",
+      "Environmental Manager / Analyst"
+    ],
+    "courseInterests": [
+      "Economics & Finance",
+      "Environment & Sustainability",
+      "Research & Science",
+      "Nature & Outdoors",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "name": "BSc in Agriculture: Animal Science",
+    "description": "Undergraduate programme offered by Faculty of Natural & Agricultural Sciences at the University of the Free State.",
+    "yearOfStudy": "4",
+    "minimumAPS": "32",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc in Agriculture: Animal Science",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc in Agriculture: Animal Science",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc in Agriculture: Animal Science",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BSc in Agriculture: Animal Science",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BSc in Agriculture: Animal Science",
+        "subject": "Agricultural Sciences"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc in Agriculture: Animal Science",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Environmental / Ecological Scientist",
+      "Nature Conservationist / Ecologist",
+      "Researcher / Research Mathematician",
+      "Food Scientist / Technologist",
+      "Veterinary Specialist"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Nature & Outdoors",
+      "Research & Science",
+      "Environment & Sustainability",
+      "Chemistry"
+    ]
+  },
+  {
+    "name": "BSc in Agricultural Economics",
+    "description": "Undergraduate programme offered by Faculty of Natural & Agricultural Sciences at the University of the Free State.",
+    "yearOfStudy": "4",
+    "minimumAPS": "32",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc in Agricultural Economics",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc in Agricultural Economics",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc in Agricultural Economics",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Policy Analyst / Researcher",
+      "Financial Analyst / Manager",
+      "Government / Public Administrator",
+      "Researcher / Research Mathematician",
+      "Environmental Manager / Analyst"
+    ],
+    "courseInterests": [
+      "Economics & Finance",
+      "Environment & Sustainability",
+      "Research & Science",
+      "Data & Analytics",
+      "Nature & Outdoors"
+    ]
+  },
+  {
+    "name": "Bachelor of Architecture (BArch)",
+    "description": "Undergraduate programme offered by Faculty of Natural & Agricultural Sciences at the University of the Free State.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Architecture (BArch)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Architecture (BArch)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Architecture (BArch)",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Architect / Landscape Architect",
+      "Urban / Town / Regional Planner",
+      "Interior / Spatial Designer",
+      "Construction Manager",
+      "Set / Exhibition Designer"
+    ],
+    "courseInterests": [
+      "Construction & Building",
+      "Graphic Design",
+      "Urban Planning",
+      "Environment & Sustainability",
+      "Visual Arts"
+    ]
+  },
+  {
+    "name": "BSc in Construction Economics and Management (full-time)",
+    "description": "Undergraduate programme offered by Faculty of Natural & Agricultural Sciences at the University of the Free State.",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc in Construction Economics and Management (full-time)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc in Construction Economics and Management (full-time)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc in Construction Economics and Management (full-time)",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Quantity Surveyor / Cost Estimator",
+      "Construction Manager",
+      "Project Manager",
+      "Urban / Town / Regional Planner",
+      "Architect / Landscape Architect"
+    ],
+    "courseInterests": [
+      "Construction & Building",
+      "Engineering & Technology",
+      "Mathematics",
+      "Urban Planning",
+      "Leadership & Management"
+    ]
+  },
+  {
+    "name": "BSc specialising in Building Sciences: Quantity Surveying (Compact Learning)",
+    "description": "Undergraduate programme offered by Faculty of Natural & Agricultural Sciences at the University of the Free State.",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc specialising in Building Sciences: Quantity Surveying (Compact Learning)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc specialising in Building Sciences: Quantity Surveying (Compact Learning)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc specialising in Building Sciences: Quantity Surveying (Compact Learning)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc specialising in Building Sciences: Quantity Surveying (Compact Learning)",
+        "subject": "Economics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc specialising in Building Sciences: Quantity Surveying (Compact Learning)",
+        "subject": "Business Studies"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc specialising in Building Sciences: Quantity Surveying (Compact Learning)",
+        "subject": "Accounting"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc specialising in Building Sciences: Quantity Surveying (Compact Learning)",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Quantity Surveyor / Cost Estimator",
+      "Construction Manager",
+      "Project Manager",
+      "Urban / Town / Regional Planner"
+    ],
+    "courseInterests": [
+      "Construction & Building",
+      "Engineering & Technology",
+      "Mathematics",
+      "Urban Planning",
+      "Economics & Finance"
+    ]
+  },
+  {
+    "name": "BSc specialising in Biological Sciences: Botany and Life Sciences",
+    "description": "Undergraduate programme offered by Faculty of Natural & Agricultural Sciences at the University of the Free State.",
+    "yearOfStudy": "3",
+    "minimumAPS": "32",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc specialising in Biological Sciences: Botany and Life Sciences",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc specialising in Biological Sciences: Botany and Life Sciences",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc specialising in Biological Sciences: Botany and Life Sciences",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc specialising in Biological Sciences: Botany and Life Sciences",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc specialising in Biological Sciences: Botany and Life Sciences",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Biologist / Biochemist / Biotechnologist",
+      "Environmental / Ecological Scientist",
+      "Nature Conservationist / Ecologist",
+      "Researcher / Research Mathematician",
+      "Food Scientist / Technologist"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Environment & Sustainability",
+      "Nature & Outdoors",
+      "Research & Science",
+      "Chemistry"
+    ]
+  },
+  {
+    "name": "BSc specialising in Computer Sciences: Computer Science and Chemistry",
+    "description": "Undergraduate programme offered by Faculty of Natural & Agricultural Sciences at the University of the Free State.",
+    "yearOfStudy": "3",
+    "minimumAPS": "32",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Natural & Agricultural Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc specialising in Computer Sciences: Computer Science and Chemistry",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc specialising in Computer Sciences: Computer Science and Chemistry",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc specialising in Computer Sciences: Computer Science and Chemistry",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc specialising in Computer Sciences: Computer Science and Chemistry",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Software Developer / Engineer",
+      "Computer Scientist / Programmer",
+      "Chemist / Analytical Chemist",
+      "Data Scientist / Analyst",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Computer Programming",
+      "Chemistry",
+      "Mathematics",
+      "Research & Science",
+      "Data & Analytics"
+    ]
+  },
+  {
+    "name": "Higher Certificate in Music Performance",
+    "description": "Undergraduate programme offered by Faculty of Humanities at the University of the Free State.",
+    "yearOfStudy": "1",
+    "minimumAPS": "20",
+    "programType": "Undergraduate",
+    "NQFLevel": "5",
+    "qualificationType": "Higher Certificate",
+    "varsity": "ufs",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Higher Certificate in Music Performance",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Higher Certificate in Music Performance",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": ["Music"],
+    "courseInterests": [
+      "Music",
+      "Arts & Crafts",
+      "Creative Writing",
+      "Drama & Theatre",
+      "Visual Arts"
+    ]
+  },
+  {
+    "name": "Diploma in Music",
+    "description": "Undergraduate programme offered by Faculty of Humanities at the University of the Free State.",
+    "yearOfStudy": "2",
+    "minimumAPS": "25",
+    "programType": "Undergraduate",
+    "NQFLevel": "6",
+    "qualificationType": "Diploma",
+    "varsity": "ufs",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Diploma in Music",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Diploma in Music",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": ["Music"],
+    "courseInterests": [
+      "Music",
+      "Arts & Crafts",
+      "Creative Writing",
+      "Drama & Theatre",
+      "Visual Arts"
+    ]
+  },
+  {
+    "name": "BA (Language Practice)",
+    "description": "Undergraduate programme offered by Faculty of Humanities at the University of the Free State.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BA (Language Practice)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "65",
+        "isRequired": true,
+        "courseName": "BA (Language Practice)",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Translator / Interpreter / Linguist",
+      "Copywriter / Technical Writer",
+      "Journalist / Editor / Content Creator",
+      "Public Relations Officer / Spokesperson",
+      "Teacher (Primary / Secondary / Subject-Specific)"
+    ],
+    "courseInterests": [
+      "Languages & Linguistics",
+      "Communication",
+      "Creative Writing",
+      "Media",
+      "Education & Teaching"
+    ]
+  },
+  {
+    "name": "BA (Governance and Political Transformation)",
+    "description": "Undergraduate programme offered by Faculty of Humanities at the University of the Free State.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BA (Governance and Political Transformation)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BA (Governance and Political Transformation)",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Government / Public Administrator",
+      "Policy Analyst / Researcher",
+      "Foreign Service Officer",
+      "Labour Relations Officer",
+      "Legal Advisor / Compliance Officer"
+    ],
+    "courseInterests": [
+      "Politics & Governance",
+      "Social Sciences",
+      "History & Heritage",
+      "Human Rights & Law",
+      "Leadership & Management"
+    ]
+  },
+  {
+    "name": "BA (Integrated Organisational Communication)",
+    "description": "Undergraduate programme offered by Faculty of Humanities at the University of the Free State.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BA (Integrated Organisational Communication)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BA (Integrated Organisational Communication)",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Public Relations Officer / Spokesperson",
+      "Marketing Manager / Strategist",
+      "Media Planner / Liaison",
+      "Copywriter / Technical Writer",
+      "Social Media Strategist"
+    ],
+    "courseInterests": [
+      "Communication",
+      "Media",
+      "Digital Media",
+      "Leadership & Management",
+      "Creative Writing"
+    ]
+  },
+  {
+    "name": "BA (Journalism)",
+    "description": "Undergraduate programme offered by Faculty of Humanities at the University of the Free State.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BA (Journalism)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BA (Journalism)",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Journalist / Editor / Content Creator",
+      "Media Planner / Liaison",
+      "Public Relations Officer / Spokesperson",
+      "Social Media Strategist",
+      "Copywriter / Technical Writer"
+    ],
+    "courseInterests": [
+      "Communication",
+      "Media",
+      "Digital Media",
+      "Creative Writing",
+      "Film & Media"
+    ]
+  },
+  {
+    "name": "BA (Fine Arts)",
+    "description": "Undergraduate programme offered by Faculty of Humanities at the University of the Free State.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BA (Fine Arts)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BA (Fine Arts)",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Graphic / Visual Designer",
+      "Interior / Spatial Designer",
+      "Set / Exhibition Designer",
+      "Architect / Landscape Architect",
+      "Motion Graphics / Multimedia Artist"
+    ],
+    "courseInterests": [
+      "Visual Arts",
+      "Arts & Crafts",
+      "Graphic Design",
+      "Photography",
+      "Creative Writing"
+    ]
+  },
+  {
+    "name": "BA (Drama and Theatre Arts)",
+    "description": "Undergraduate programme offered by Faculty of Humanities at the University of the Free State.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BA (Drama and Theatre Arts)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BA (Drama and Theatre Arts)",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Journalist / Editor / Content Creator",
+      "Media Planner / Liaison",
+      "Copywriter / Technical Writer",
+      "Set / Exhibition Designer",
+      "Teacher (Primary / Secondary / Subject-Specific)"
+    ],
+    "courseInterests": [
+      "Drama & Theatre",
+      "Film & Media",
+      "Arts & Crafts",
+      "Communication",
+      "Creative Writing"
+    ]
+  },
+  {
+    "name": "BA General",
+    "description": "Undergraduate programme offered by Faculty of Humanities at the University of the Free State.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BA General",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BA General",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Government / Public Administrator",
+      "Policy Analyst / Researcher",
+      "Journalist / Editor / Content Creator",
+      "Researcher / Research Mathematician",
+      "Translator / Interpreter / Linguist"
+    ],
+    "courseInterests": [
+      "Social Sciences",
+      "Languages & Linguistics",
+      "History & Heritage",
+      "Communication",
+      "Philosophy & Ethics"
+    ]
+  },
+  {
+    "name": "BA specialising in Languages",
+    "description": "Undergraduate programme offered by Faculty of Humanities at the University of the Free State.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BA specialising in Languages",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BA specialising in Languages",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Translator / Interpreter / Linguist",
+      "Copywriter / Technical Writer",
+      "Journalist / Editor / Content Creator",
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Public Relations Officer / Spokesperson"
+    ],
+    "courseInterests": [
+      "Languages & Linguistics",
+      "Communication",
+      "Creative Writing",
+      "Education & Teaching",
+      "Social Sciences"
+    ]
+  },
+  {
+    "name": "Bachelor of Music",
+    "description": "Undergraduate programme offered by Faculty of Humanities at the University of the Free State.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Music",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Music",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": ["Music"],
+    "courseInterests": [
+      "Music",
+      "Arts & Crafts",
+      "Drama & Theatre",
+      "Education & Teaching",
+      "Creative Writing"
+    ]
+  },
+  {
+    "name": "Bachelor of Social Sciences (BSocSci)",
+    "description": "Undergraduate programme offered by Faculty of Humanities at the University of the Free State.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Social Sciences (BSocSci)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Social Sciences (BSocSci)",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Psychologist (Clinical / Educational / Industrial)",
+      "Social Worker / Development Practitioner",
+      "Counsellor / Therapist",
+      "Policy Analyst / Researcher",
+      "Government / Public Administrator"
+    ],
+    "courseInterests": [
+      "Social Sciences",
+      "Psychology & Mental Health",
+      "Community Service",
+      "Philosophy & Ethics",
+      "Human Rights & Law"
+    ]
+  },
+  {
+    "name": "Bachelor of Social Work",
+    "description": "Undergraduate programme offered by Faculty of Humanities at the University of the Free State.",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Social Work",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Social Work",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Social Worker / Development Practitioner",
+      "Counsellor / Therapist",
+      "Welfare / Rehabilitation Officer",
+      "Psychologist (Clinical / Educational / Industrial)",
+      "Government / Public Administrator"
+    ],
+    "courseInterests": [
+      "Community Service",
+      "Social Sciences",
+      "Psychology & Mental Health",
+      "Human Rights & Law",
+      "Public Health"
+    ]
+  },
+  {
+    "name": "BA General",
+    "description": "Undergraduate programme offered by Faculty of Humanities at the University of the Free State.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BA General",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BA General",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Government / Public Administrator",
+      "Policy Analyst / Researcher",
+      "Journalist / Editor / Content Creator",
+      "Researcher / Research Mathematician",
+      "Translator / Interpreter / Linguist"
+    ],
+    "courseInterests": [
+      "Social Sciences",
+      "Languages & Linguistics",
+      "History & Heritage",
+      "Communication",
+      "Philosophy & Ethics"
+    ]
+  },
+  {
+    "name": "Bachelor of Community Development (BCommDev)",
+    "description": "Undergraduate programme offered by Faculty of Humanities at the University of the Free State.",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Community Development (BCommDev)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Community Development (BCommDev)",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Social Worker / Development Practitioner",
+      "Government / Public Administrator",
+      "Community Development",
+      "Policy Analyst / Researcher",
+      "Welfare / Rehabilitation Officer"
+    ],
+    "courseInterests": [
+      "Community Service",
+      "Social Sciences",
+      "Leadership & Management",
+      "Human Rights & Law",
+      "Public Health"
+    ]
+  },
+  {
+    "name": "Bachelor of Social Sciences (BSocSci)",
+    "description": "Undergraduate programme offered by Faculty of Humanities at the University of the Free State.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Social Sciences (BSocSci)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Social Sciences (BSocSci)",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Psychologist (Clinical / Educational / Industrial)",
+      "Social Worker / Development Practitioner",
+      "Counsellor / Therapist",
+      "Policy Analyst / Researcher",
+      "Government / Public Administrator"
+    ],
+    "courseInterests": [
+      "Social Sciences",
+      "Psychology & Mental Health",
+      "Community Service",
+      "Philosophy & Ethics",
+      "Human Rights & Law"
+    ]
+  },
+  {
+    "name": "Bachelor of Divinity (BDiv)",
+    "description": "Undergraduate programme offered by Faculty of Theology & Religion at the University of the Free State.",
+    "yearOfStudy": "4",
+    "minimumAPS": "28",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "ufs",
+    "faculty": "Faculty of Theology & Religion",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Divinity (BDiv)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Divinity (BDiv)",
+        "subject": "English FAL"
+      }
+    ],
+    "courseCareers": [
+      "Government / Public Administrator",
+      "Counsellor / Therapist",
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Policy Analyst / Researcher",
+      "Community Development"
+    ],
+    "courseInterests": [
+      "Religion & Theology",
+      "Philosophy & Ethics",
+      "Community Service",
+      "Social Sciences",
+      "History & Heritage"
+    ]
+  }
+]

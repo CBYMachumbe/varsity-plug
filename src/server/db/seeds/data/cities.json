@@ -1,82 +1,90 @@
 [
-    {
-        "provinceName": "Gauteng",
-        "name": "Johannesburg"
-    },
-    {
-        "provinceName": "Gauteng",
-        "name": "Pretoria"
-    },
-    {
-        "provinceName": "KwaZulu-Natal",
-        "name": "Durban"
-    },
-    {
-        "provinceName": "Western Cape",
-        "name": "Cape Town"
-    },
-    {
-        "provinceName": "Eastern Cape",
-        "name": "Port Elizabeth"
-    },
-    {
-        "provinceName": "Free State",
-        "name": "Bloemfontein"
-    },
-    {
-        "provinceName": "Limpopo",
-        "name": "Polokwane"
-    },
-    {
-        "provinceName": "Mpumalanga",
-        "name": "Nelspruit"
-    },
-    {
-        "provinceName": "North West",
-        "name": "Rustenburg"
-    },
-    {
-        "provinceName": "Northern Cape",
-        "name": "Kimberley"
-    },
-    {
-        "provinceName": "Western Cape",
-        "name": "Stellenbosch"
-    },
-    {
-        "provinceName": "KwaZulu-Natal",
-        "name": "Pietermaritzburg"
-    },
-    {
-        "provinceName": "Eastern Cape",
-        "name": "Grahamstown"
-    },
-    {
-        "provinceName": "North West",
-        "name": "Potchefstroom"
-    },
-    {
-        "provinceName": "Eastern Cape",
-        "name": "East London"
-    },
-    {
-        "provinceName": "Western Cape",
-        "name": "Bellville"
-    },
-    {
-        "provinceName": "KwaZulu-Natal",
-        "name": "Westville"
-    },
-    {
-        "provinceName": "Gauteng",
-        "name": "Sandton"
-    },
-    {
-        "provinceName": "Gauteng",
-        "name": "Midrand"
-    },
-    {
-        "provinceName": "Free State",
-        "name": "Qwaqwa"
-    }
+  {
+    "provinceName": "Gauteng",
+    "name": "Johannesburg"
+  },
+  {
+    "provinceName": "Gauteng",
+    "name": "Pretoria"
+  },
+  {
+    "provinceName": "KwaZulu-Natal",
+    "name": "Durban"
+  },
+  {
+    "provinceName": "Western Cape",
+    "name": "Cape Town"
+  },
+  {
+    "provinceName": "Eastern Cape",
+    "name": "Port Elizabeth"
+  },
+  {
+    "provinceName": "Free State",
+    "name": "Bloemfontein"
+  },
+  {
+    "provinceName": "Limpopo",
+    "name": "Polokwane"
+  },
+  {
+    "provinceName": "Mpumalanga",
+    "name": "Nelspruit"
+  },
+  {
+    "provinceName": "North West",
+    "name": "Rustenburg"
+  },
+  {
+    "provinceName": "Northern Cape",
+    "name": "Kimberley"
+  },
+  {
+    "provinceName": "Western Cape",
+    "name": "Stellenbosch"
+  },
+  {
+    "provinceName": "KwaZulu-Natal",
+    "name": "Pietermaritzburg"
+  },
+  {
+    "provinceName": "Eastern Cape",
+    "name": "Grahamstown"
+  },
+  {
+    "provinceName": "North West",
+    "name": "Potchefstroom"
+  },
+  {
+    "provinceName": "Eastern Cape",
+    "name": "East London"
+  },
+  {
+    "provinceName": "Western Cape",
+    "name": "Bellville"
+  },
+  {
+    "provinceName": "KwaZulu-Natal",
+    "name": "Westville"
+  },
+  {
+    "provinceName": "Gauteng",
+    "name": "Sandton"
+  },
+  {
+    "provinceName": "Gauteng",
+    "name": "Midrand"
+  },
+  {
+    "provinceName": "Gauteng",
+    "name": "Soweto"
+  },
+  {
+    "provinceName": "North West",
+    "name": "Mafikeng"
+  },
+  {
+    "provinceName": "Gauteng",
+    "name": "Vanderbijlpark"
+  }
 ]

@@ -1,0 +1,3978 @@
+[
+  {
+    "name": "Bachelor of Social Work (HL)",
+    "description": "The Bachelor of Social Work prepares students to work with individuals, families, groups and communities to promote social change, development, cohesion and the empowerment of people. Graduates register as professional social workers and address social problems such as poverty, abuse, substance dependency and family breakdown.",
+    "yearOfStudy": "4",
+    "minimumAPS": "34",
+    "programType": "Undergraduate",
+    "NQFLevel": "8",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Social Work (HL)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Social Work (HL)",
+        "subject": "Afrikaans FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Bachelor of Social Work (HL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Social Work (HL)",
+        "subject": "Mathematical Literacy"
+      }
+    ],
+    "courseCareers": [
+      "Social Worker / Development Practitioner",
+      "Counsellor / Therapist",
+      "Welfare / Rehabilitation Officer",
+      "Psychologist (Clinical / Educational / Industrial)"
+    ],
+    "courseInterests": [
+      "Community Service",
+      "Psychology & Mental Health",
+      "Social Sciences",
+      "Health & Wellness"
+    ]
+  },
+  {
+    "name": "Bachelor of Social Work (FAL)",
+    "description": "The Bachelor of Social Work prepares students to work with individuals, families, groups and communities to promote social change, development, cohesion and the empowerment of people. Graduates register as professional social workers and address social problems such as poverty, abuse, substance dependency and family breakdown.",
+    "yearOfStudy": "4",
+    "minimumAPS": "34",
+    "programType": "Undergraduate",
+    "NQFLevel": "8",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "Bachelor of Social Work (FAL)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Social Work (FAL)",
+        "subject": "Afrikaans HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Bachelor of Social Work (FAL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Social Work (FAL)",
+        "subject": "Mathematical Literacy"
+      }
+    ],
+    "courseCareers": [
+      "Social Worker / Development Practitioner",
+      "Counsellor / Therapist",
+      "Welfare / Rehabilitation Officer",
+      "Psychologist (Clinical / Educational / Industrial)"
+    ],
+    "courseInterests": [
+      "Community Service",
+      "Psychology & Mental Health",
+      "Social Sciences",
+      "Health & Wellness"
+    ]
+  },
+  {
+    "name": "Bachelor of Community Development (HL)",
+    "description": "Community Development graduates work with communities to plan and implement projects that improve social and economic conditions. The degree combines theory of development with practical skills in facilitation, project management, advocacy and community-based research.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Community Development (HL)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "Bachelor of Community Development (HL)",
+        "subject": "Afrikaans FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Bachelor of Community Development (HL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Community Development (HL)",
+        "subject": "Mathematical Literacy"
+      }
+    ],
+    "courseCareers": [
+      "Social Worker / Development Practitioner",
+      "Government / Public Administrator",
+      "Policy Analyst / Researcher"
+    ],
+    "courseInterests": [
+      "Community Service",
+      "Social Sciences",
+      "Politics & Governance",
+      "Leadership & Management"
+    ]
+  },
+  {
+    "name": "Bachelor of Community Development (FAL)",
+    "description": "Community Development graduates work with communities to plan and implement projects that improve social and economic conditions. The degree combines theory of development with practical skills in facilitation, project management, advocacy and community-based research.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Community Development (FAL)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "Bachelor of Community Development (FAL)",
+        "subject": "Afrikaans HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Bachelor of Community Development (FAL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Community Development (FAL)",
+        "subject": "Mathematical Literacy"
+      }
+    ],
+    "courseCareers": [
+      "Social Worker / Development Practitioner",
+      "Government / Public Administrator",
+      "Policy Analyst / Researcher"
+    ],
+    "courseInterests": [
+      "Community Service",
+      "Social Sciences",
+      "Politics & Governance",
+      "Leadership & Management"
+    ]
+  },
+  {
+    "name": "BA Sport, Recreation and Exercise Science (HL)",
+    "description": "This degree prepares graduates for careers in sport management, recreation, coaching and community-based physical activity. It combines the human movement sciences with management, health promotion and programme planning.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BA Sport, Recreation and Exercise Science (HL)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "BA Sport, Recreation and Exercise Science (HL)",
+        "subject": "Afrikaans FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "BA Sport, Recreation and Exercise Science (HL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BA Sport, Recreation and Exercise Science (HL)",
+        "subject": "Mathematical Literacy"
+      }
+    ],
+    "courseCareers": [
+      "Sports Scientist / Coach / Manager",
+      "Event Manager",
+      "Trainer / Coach / Tutor"
+    ],
+    "courseInterests": [
+      "Sports & Recreation",
+      "Health & Wellness",
+      "Leadership & Management"
+    ]
+  },
+  {
+    "name": "BA Sport, Recreation and Exercise Science (FAL)",
+    "description": "This degree prepares graduates for careers in sport management, recreation, coaching and community-based physical activity. It combines the human movement sciences with management, health promotion and programme planning.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BA Sport, Recreation and Exercise Science (FAL)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "BA Sport, Recreation and Exercise Science (FAL)",
+        "subject": "Afrikaans HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "BA Sport, Recreation and Exercise Science (FAL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BA Sport, Recreation and Exercise Science (FAL)",
+        "subject": "Mathematical Literacy"
+      }
+    ],
+    "courseCareers": [
+      "Sports Scientist / Coach / Manager",
+      "Event Manager",
+      "Trainer / Coach / Tutor"
+    ],
+    "courseInterests": [
+      "Sports & Recreation",
+      "Health & Wellness",
+      "Leadership & Management"
+    ]
+  },
+  {
+    "name": "BSc Dietetics and Nutrition (HL)",
+    "description": "Dieticians apply food and nutrition science to promote health and manage disease. Graduates work in hospitals, clinics, the food industry, sports and community nutrition, translating evidence into dietary advice and interventions for individuals and populations.",
+    "yearOfStudy": "4",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "8",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Dietetics and Nutrition (HL)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "BSc Dietetics and Nutrition (HL)",
+        "subject": "Afrikaans FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Dietetics and Nutrition (HL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "BSc Dietetics and Nutrition (HL)",
+        "subject": "Mathematical Literacy"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Dietetics and Nutrition (HL)",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Nutritionist / Dietitian",
+      "Food Scientist / Technologist",
+      "Allied Health Practitioner (Chiropractor, Podiatrist, Homeopath, etc.)"
+    ],
+    "courseInterests": [
+      "Health & Wellness",
+      "Biology & Life Sciences",
+      "Public Health"
+    ]
+  },
+  {
+    "name": "BSc Dietetics and Nutrition (FAL)",
+    "description": "Dieticians apply food and nutrition science to promote health and manage disease. Graduates work in hospitals, clinics, the food industry, sports and community nutrition, translating evidence into dietary advice and interventions for individuals and populations.",
+    "yearOfStudy": "4",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "8",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Dietetics and Nutrition (FAL)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "BSc Dietetics and Nutrition (FAL)",
+        "subject": "Afrikaans HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Dietetics and Nutrition (FAL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "BSc Dietetics and Nutrition (FAL)",
+        "subject": "Mathematical Literacy"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Dietetics and Nutrition (FAL)",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Nutritionist / Dietitian",
+      "Food Scientist / Technologist",
+      "Allied Health Practitioner (Chiropractor, Podiatrist, Homeopath, etc.)"
+    ],
+    "courseInterests": [
+      "Health & Wellness",
+      "Biology & Life Sciences",
+      "Public Health"
+    ]
+  },
+  {
+    "name": "BSc Sport and Exercise Science (HL)",
+    "description": "This science-focused degree trains students in the physiology, biomechanics and psychology of human movement. Graduates pursue careers as biokineticists, strength and conditioning specialists and researchers in sport and health.",
+    "yearOfStudy": "3",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Sport and Exercise Science (HL)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "BSc Sport and Exercise Science (HL)",
+        "subject": "Afrikaans FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Sport and Exercise Science (HL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "BSc Sport and Exercise Science (HL)",
+        "subject": "Mathematical Literacy"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Sport and Exercise Science (HL)",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Sports Scientist / Coach / Manager",
+      "Physiotherapist / Biokineticist",
+      "Allied Health Practitioner (Chiropractor, Podiatrist, Homeopath, etc.)"
+    ],
+    "courseInterests": [
+      "Sports & Recreation",
+      "Health & Wellness",
+      "Biology & Life Sciences",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "BSc Sport and Exercise Science (FAL)",
+    "description": "This science-focused degree trains students in the physiology, biomechanics and psychology of human movement. Graduates pursue careers as biokineticists, strength and conditioning specialists and researchers in sport and health.",
+    "yearOfStudy": "3",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Sport and Exercise Science (FAL)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "BSc Sport and Exercise Science (FAL)",
+        "subject": "Afrikaans HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Sport and Exercise Science (FAL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "BSc Sport and Exercise Science (FAL)",
+        "subject": "Mathematical Literacy"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Sport and Exercise Science (FAL)",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Sports Scientist / Coach / Manager",
+      "Physiotherapist / Biokineticist",
+      "Allied Health Practitioner (Chiropractor, Podiatrist, Homeopath, etc.)"
+    ],
+    "courseInterests": [
+      "Sports & Recreation",
+      "Health & Wellness",
+      "Biology & Life Sciences",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "BSc Occupational Therapy (HL)",
+    "description": "Occupational therapists enable people who are limited by illness, injury or disability to engage in the activities of daily life. Graduates work in hospitals, schools, community settings and private practice, designing interventions that restore function and independence.",
+    "yearOfStudy": "4",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "8",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Occupational Therapy (HL)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "BSc Occupational Therapy (HL)",
+        "subject": "Afrikaans FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "BSc Occupational Therapy (HL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BSc Occupational Therapy (HL)",
+        "subject": "Mathematical Literacy"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Occupational Therapy (HL)",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Occupational Therapist",
+      "Allied Health Practitioner (Chiropractor, Podiatrist, Homeopath, etc.)",
+      "Physiotherapist / Biokineticist"
+    ],
+    "courseInterests": [
+      "Health & Wellness",
+      "Psychology & Mental Health",
+      "Biology & Life Sciences"
+    ]
+  },
+  {
+    "name": "BSc Occupational Therapy (FAL)",
+    "description": "Occupational therapists enable people who are limited by illness, injury or disability to engage in the activities of daily life. Graduates work in hospitals, schools, community settings and private practice, designing interventions that restore function and independence.",
+    "yearOfStudy": "4",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "8",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Occupational Therapy (FAL)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "BSc Occupational Therapy (FAL)",
+        "subject": "Afrikaans HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "BSc Occupational Therapy (FAL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BSc Occupational Therapy (FAL)",
+        "subject": "Mathematical Literacy"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Occupational Therapy (FAL)",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Occupational Therapist",
+      "Allied Health Practitioner (Chiropractor, Podiatrist, Homeopath, etc.)",
+      "Physiotherapist / Biokineticist"
+    ],
+    "courseInterests": [
+      "Health & Wellness",
+      "Psychology & Mental Health",
+      "Biology & Life Sciences"
+    ]
+  },
+  {
+    "name": "BSc Physiotherapy (HL)",
+    "description": "Physiotherapists treat injury, disability and disease through movement, exercise, manual therapy and education. Graduates work in hospitals, sports, rehabilitation and private practice, helping patients of all ages recover mobility and manage pain.",
+    "yearOfStudy": "4",
+    "minimumAPS": "39",
+    "programType": "Undergraduate",
+    "NQFLevel": "8",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Physiotherapy (HL)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "BSc Physiotherapy (HL)",
+        "subject": "Afrikaans FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Physiotherapy (HL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "BSc Physiotherapy (HL)",
+        "subject": "Mathematical Literacy"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Physiotherapy (HL)",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Physiotherapy (HL)",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Physiotherapist / Biokineticist",
+      "Sports Scientist / Coach / Manager",
+      "Allied Health Practitioner (Chiropractor, Podiatrist, Homeopath, etc.)"
+    ],
+    "courseInterests": [
+      "Health & Wellness",
+      "Sports & Recreation",
+      "Biology & Life Sciences"
+    ]
+  },
+  {
+    "name": "BSc Physiotherapy (FAL)",
+    "description": "Physiotherapists treat injury, disability and disease through movement, exercise, manual therapy and education. Graduates work in hospitals, sports, rehabilitation and private practice, helping patients of all ages recover mobility and manage pain.",
+    "yearOfStudy": "4",
+    "minimumAPS": "39",
+    "programType": "Undergraduate",
+    "NQFLevel": "8",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Physiotherapy (FAL)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "BSc Physiotherapy (FAL)",
+        "subject": "Afrikaans HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Physiotherapy (FAL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "BSc Physiotherapy (FAL)",
+        "subject": "Mathematical Literacy"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Physiotherapy (FAL)",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Physiotherapy (FAL)",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Physiotherapist / Biokineticist",
+      "Sports Scientist / Coach / Manager",
+      "Allied Health Practitioner (Chiropractor, Podiatrist, Homeopath, etc.)"
+    ],
+    "courseInterests": [
+      "Health & Wellness",
+      "Sports & Recreation",
+      "Biology & Life Sciences"
+    ]
+  },
+  {
+    "name": "Bachelor of Nursing and Midwifery (HL)",
+    "description": "This professional degree prepares graduates to register as nurses and midwives. It blends theory of health, nursing science and ethics with extensive clinical practice in hospitals, clinics and community settings.",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "8",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Nursing and Midwifery (HL)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "Bachelor of Nursing and Midwifery (HL)",
+        "subject": "Afrikaans FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Nursing and Midwifery (HL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "Bachelor of Nursing and Midwifery (HL)",
+        "subject": "Mathematical Literacy"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Nursing and Midwifery (HL)",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Nurse / Midwife",
+      "Medical Doctor / Specialist",
+      "Allied Health Practitioner (Chiropractor, Podiatrist, Homeopath, etc.)"
+    ],
+    "courseInterests": [
+      "Nursing & Caregiving",
+      "Health & Wellness",
+      "Public Health",
+      "Biology & Life Sciences"
+    ]
+  },
+  {
+    "name": "Bachelor of Nursing and Midwifery (FAL)",
+    "description": "This professional degree prepares graduates to register as nurses and midwives. It blends theory of health, nursing science and ethics with extensive clinical practice in hospitals, clinics and community settings.",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "8",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Health Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Nursing and Midwifery (FAL)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "Bachelor of Nursing and Midwifery (FAL)",
+        "subject": "Afrikaans HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Nursing and Midwifery (FAL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "Bachelor of Nursing and Midwifery (FAL)",
+        "subject": "Mathematical Literacy"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Nursing and Midwifery (FAL)",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Nurse / Midwife",
+      "Medical Doctor / Specialist",
+      "Allied Health Practitioner (Chiropractor, Podiatrist, Homeopath, etc.)"
+    ],
+    "courseInterests": [
+      "Nursing & Caregiving",
+      "Health & Wellness",
+      "Public Health",
+      "Biology & Life Sciences"
+    ]
+  },
+  {
+    "name": "Bachelor of Administration (HL)",
+    "description": "BAdmin prepares graduates for management roles in the public sector, NGOs and development agencies. The curriculum covers public administration, political science, economics and management, with a focus on governance and service delivery.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Economic & Financial Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Administration (HL)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "Bachelor of Administration (HL)",
+        "subject": "Afrikaans FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Bachelor of Administration (HL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Administration (HL)",
+        "subject": "Mathematical Literacy"
+      }
+    ],
+    "courseCareers": [
+      "Government / Public Administrator",
+      "Policy Analyst / Researcher",
+      "Operations Manager",
+      "Project Manager"
+    ],
+    "courseInterests": [
+      "Politics & Governance",
+      "Leadership & Management",
+      "Business & Entrepreneurship"
+    ]
+  },
+  {
+    "name": "Bachelor of Administration (FAL)",
+    "description": "BAdmin prepares graduates for management roles in the public sector, NGOs and development agencies. The curriculum covers public administration, political science, economics and management, with a focus on governance and service delivery.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Economic & Financial Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Administration (FAL)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "Bachelor of Administration (FAL)",
+        "subject": "Afrikaans HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Bachelor of Administration (FAL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Administration (FAL)",
+        "subject": "Mathematical Literacy"
+      }
+    ],
+    "courseCareers": [
+      "Government / Public Administrator",
+      "Policy Analyst / Researcher",
+      "Operations Manager",
+      "Project Manager"
+    ],
+    "courseInterests": [
+      "Politics & Governance",
+      "Leadership & Management",
+      "Business & Entrepreneurship"
+    ]
+  },
+  {
+    "name": "Bachelor of Commerce - BCom (3-year stream, HL)",
+    "description": "The general BCom is a flexible business degree that opens careers in management, marketing, finance, human resources and entrepreneurship. Students build a core in economics, accounting, statistics and management before choosing a major.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Economic & Financial Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce - BCom (3-year stream, HL)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce - BCom (3-year stream, HL)",
+        "subject": "Afrikaans FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce - BCom (3-year stream, HL)",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Business Manager / Executive",
+      "Financial Analyst / Manager",
+      "Marketing Manager / Strategist",
+      "Entrepreneur / Startup Founder",
+      "Operations Manager"
+    ],
+    "courseInterests": [
+      "Business & Entrepreneurship",
+      "Economics & Finance",
+      "Leadership & Management"
+    ]
+  },
+  {
+    "name": "Bachelor of Commerce - BCom (3-year stream, FAL)",
+    "description": "The general BCom is a flexible business degree that opens careers in management, marketing, finance, human resources and entrepreneurship. Students build a core in economics, accounting, statistics and management before choosing a major.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Economic & Financial Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce - BCom (3-year stream, FAL)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce - BCom (3-year stream, FAL)",
+        "subject": "Afrikaans HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce - BCom (3-year stream, FAL)",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Business Manager / Executive",
+      "Financial Analyst / Manager",
+      "Marketing Manager / Strategist",
+      "Entrepreneur / Startup Founder",
+      "Operations Manager"
+    ],
+    "courseInterests": [
+      "Business & Entrepreneurship",
+      "Economics & Finance",
+      "Leadership & Management"
+    ]
+  },
+  {
+    "name": "BCom Financial Accounting (HL)",
+    "description": "BCom Financial Accounting develops the technical and analytical skills needed for careers in financial reporting, auditing and finance. Graduates are well prepared to work as accountants or to continue to professional qualifications.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Economic & Financial Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom Financial Accounting (HL)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "BCom Financial Accounting (HL)",
+        "subject": "Afrikaans FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom Financial Accounting (HL)",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Accountant / Chartered Accountant",
+      "Financial Analyst / Manager",
+      "Auditor",
+      "Tax Consultant"
+    ],
+    "courseInterests": [
+      "Economics & Finance",
+      "Data & Analytics",
+      "Business & Entrepreneurship"
+    ]
+  },
+  {
+    "name": "BCom Financial Accounting (FAL)",
+    "description": "BCom Financial Accounting develops the technical and analytical skills needed for careers in financial reporting, auditing and finance. Graduates are well prepared to work as accountants or to continue to professional qualifications.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Economic & Financial Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom Financial Accounting (FAL)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "BCom Financial Accounting (FAL)",
+        "subject": "Afrikaans HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom Financial Accounting (FAL)",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Accountant / Chartered Accountant",
+      "Financial Analyst / Manager",
+      "Auditor",
+      "Tax Consultant"
+    ],
+    "courseInterests": [
+      "Economics & Finance",
+      "Data & Analytics",
+      "Business & Entrepreneurship"
+    ]
+  },
+  {
+    "name": "BCom Information Systems (HL)",
+    "description": "BCom Information Systems combines business and information technology. Graduates design, implement and manage the information systems that modern organisations rely on, working as analysts, consultants and IT managers.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Economic & Financial Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom Information Systems (HL)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "BCom Information Systems (HL)",
+        "subject": "Afrikaans FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom Information Systems (HL)",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "IT Manager / Support Specialist",
+      "Software / Systems Engineer",
+      "Data Scientist / Analyst",
+      "Database Administrator",
+      "Management Consultant"
+    ],
+    "courseInterests": [
+      "Computer Programming",
+      "Data & Analytics",
+      "Business & Entrepreneurship",
+      "Engineering & Technology"
+    ]
+  },
+  {
+    "name": "BCom Information Systems (FAL)",
+    "description": "BCom Information Systems combines business and information technology. Graduates design, implement and manage the information systems that modern organisations rely on, working as analysts, consultants and IT managers.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Economic & Financial Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom Information Systems (FAL)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "BCom Information Systems (FAL)",
+        "subject": "Afrikaans HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom Information Systems (FAL)",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "IT Manager / Support Specialist",
+      "Software / Systems Engineer",
+      "Data Scientist / Analyst",
+      "Database Administrator",
+      "Management Consultant"
+    ],
+    "courseInterests": [
+      "Computer Programming",
+      "Data & Analytics",
+      "Business & Entrepreneurship",
+      "Engineering & Technology"
+    ]
+  },
+  {
+    "name": "BCom Accounting (3-year stream, HL)",
+    "description": "BCom Accounting is the foundation degree for students aiming to become Chartered Accountants. The programme develops advanced skills in financial accounting, auditing, taxation and management accounting in preparation for professional study.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Economic & Financial Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom Accounting (3-year stream, HL)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "BCom Accounting (3-year stream, HL)",
+        "subject": "Afrikaans FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom Accounting (3-year stream, HL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BCom Accounting (3-year stream, HL)",
+        "subject": "Accounting"
+      }
+    ],
+    "courseCareers": [
+      "Accountant / Chartered Accountant",
+      "Auditor",
+      "Tax Consultant",
+      "Financial Analyst / Manager",
+      "Risk Manager"
+    ],
+    "courseInterests": [
+      "Economics & Finance",
+      "Data & Analytics",
+      "Mathematics"
+    ]
+  },
+  {
+    "name": "BCom Accounting (3-year stream, FAL)",
+    "description": "BCom Accounting is the foundation degree for students aiming to become Chartered Accountants. The programme develops advanced skills in financial accounting, auditing, taxation and management accounting in preparation for professional study.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Economic & Financial Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom Accounting (3-year stream, FAL)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "BCom Accounting (3-year stream, FAL)",
+        "subject": "Afrikaans HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom Accounting (3-year stream, FAL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BCom Accounting (3-year stream, FAL)",
+        "subject": "Accounting"
+      }
+    ],
+    "courseCareers": [
+      "Accountant / Chartered Accountant",
+      "Auditor",
+      "Tax Consultant",
+      "Financial Analyst / Manager",
+      "Risk Manager"
+    ],
+    "courseInterests": [
+      "Economics & Finance",
+      "Data & Analytics",
+      "Mathematics"
+    ]
+  },
+  {
+    "name": "Bachelor of Commerce - BCom (4-year stream, HL)",
+    "description": "The four-year extended BCom provides an additional foundation year for students who need extra academic support. It covers the same BCom curriculum as the three-year programme but spreads the first-year content over two years.",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Economic & Financial Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce - BCom (4-year stream, HL)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce - BCom (4-year stream, HL)",
+        "subject": "Afrikaans FAL"
+      },
+      {
+        "minimumRequiredMark": "30",
+        "isRequired": false,
+        "courseName": "Bachelor of Commerce - BCom (4-year stream, HL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "Bachelor of Commerce - BCom (4-year stream, HL)",
+        "subject": "Mathematical Literacy"
+      }
+    ],
+    "courseCareers": [
+      "Business Manager / Executive",
+      "Financial Analyst / Manager",
+      "Marketing Manager / Strategist",
+      "Entrepreneur / Startup Founder",
+      "Operations Manager"
+    ],
+    "courseInterests": [
+      "Business & Entrepreneurship",
+      "Economics & Finance",
+      "Leadership & Management"
+    ]
+  },
+  {
+    "name": "Bachelor of Commerce - BCom (4-year stream, FAL)",
+    "description": "The four-year extended BCom provides an additional foundation year for students who need extra academic support. It covers the same BCom curriculum as the three-year programme but spreads the first-year content over two years.",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Economic & Financial Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce - BCom (4-year stream, FAL)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "Bachelor of Commerce - BCom (4-year stream, FAL)",
+        "subject": "Afrikaans HL"
+      },
+      {
+        "minimumRequiredMark": "30",
+        "isRequired": false,
+        "courseName": "Bachelor of Commerce - BCom (4-year stream, FAL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "Bachelor of Commerce - BCom (4-year stream, FAL)",
+        "subject": "Mathematical Literacy"
+      }
+    ],
+    "courseCareers": [
+      "Business Manager / Executive",
+      "Financial Analyst / Manager",
+      "Marketing Manager / Strategist",
+      "Entrepreneur / Startup Founder",
+      "Operations Manager"
+    ],
+    "courseInterests": [
+      "Business & Entrepreneurship",
+      "Economics & Finance",
+      "Leadership & Management"
+    ]
+  },
+  {
+    "name": "BCom Accounting (4-year stream, HL)",
+    "description": "The extended four-year BCom Accounting provides additional academic support for students on the path to becoming Chartered Accountants. It covers financial accounting, auditing, taxation and management accounting with a foundational year built in.",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Economic & Financial Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "BCom Accounting (4-year stream, HL)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "BCom Accounting (4-year stream, HL)",
+        "subject": "Afrikaans FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom Accounting (4-year stream, HL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BCom Accounting (4-year stream, HL)",
+        "subject": "Accounting"
+      }
+    ],
+    "courseCareers": [
+      "Accountant / Chartered Accountant",
+      "Auditor",
+      "Tax Consultant",
+      "Financial Analyst / Manager",
+      "Risk Manager"
+    ],
+    "courseInterests": [
+      "Economics & Finance",
+      "Data & Analytics",
+      "Mathematics"
+    ]
+  },
+  {
+    "name": "BCom Accounting (4-year stream, FAL)",
+    "description": "The extended four-year BCom Accounting provides additional academic support for students on the path to becoming Chartered Accountants. It covers financial accounting, auditing, taxation and management accounting with a foundational year built in.",
+    "yearOfStudy": "4",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Economic & Financial Sciences",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "BCom Accounting (4-year stream, FAL)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "BCom Accounting (4-year stream, FAL)",
+        "subject": "Afrikaans HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom Accounting (4-year stream, FAL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BCom Accounting (4-year stream, FAL)",
+        "subject": "Accounting"
+      }
+    ],
+    "courseCareers": [
+      "Accountant / Chartered Accountant",
+      "Auditor",
+      "Tax Consultant",
+      "Financial Analyst / Manager",
+      "Risk Manager"
+    ],
+    "courseInterests": [
+      "Economics & Finance",
+      "Data & Analytics",
+      "Mathematics"
+    ]
+  },
+  {
+    "name": "Bachelor of Arts - BA (HL)",
+    "description": "The BA is a flexible humanities degree covering subjects such as languages, history, philosophy, psychology, political studies, anthropology and sociology. Students choose majors that align with interests in writing, research, teaching, media and social analysis.",
+    "yearOfStudy": "3",
+    "minimumAPS": "35",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts - BA (HL)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts - BA (HL)",
+        "subject": "Afrikaans FAL"
+      }
+    ],
+    "courseCareers": [
+      "Journalist / Editor / Content Creator",
+      "Translator / Interpreter / Linguist",
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Public Relations Officer / Spokesperson",
+      "Policy Analyst / Researcher"
+    ],
+    "courseInterests": [
+      "Languages & Linguistics",
+      "History & Heritage",
+      "Philosophy & Ethics",
+      "Social Sciences",
+      "Creative Writing"
+    ]
+  },
+  {
+    "name": "Bachelor of Theology - BTh (HL)",
+    "description": "The Bachelor of Theology prepares students for ministry, chaplaincy, religious education and related scholarship. The curriculum covers biblical studies, church history, systematic theology and applied ministry.",
+    "yearOfStudy": "3",
+    "minimumAPS": "35",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Theology - BTh (HL)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Theology - BTh (HL)",
+        "subject": "Afrikaans FAL"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Counsellor / Therapist",
+      "Journalist / Editor / Content Creator"
+    ],
+    "courseInterests": [
+      "Religion & Theology",
+      "Philosophy & Ethics",
+      "History & Heritage",
+      "Community Service"
+    ]
+  },
+  {
+    "name": "Bachelor of Library and Information Science - BLIS (HL)",
+    "description": "BLIS trains information professionals for libraries, archives, publishing houses and corporate knowledge-management teams. Graduates organise, curate and disseminate information in print and digital formats.",
+    "yearOfStudy": "3",
+    "minimumAPS": "35",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Library and Information Science - BLIS (HL)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Library and Information Science - BLIS (HL)",
+        "subject": "Afrikaans FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Bachelor of Library and Information Science - BLIS (HL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Library and Information Science - BLIS (HL)",
+        "subject": "Mathematical Literacy"
+      }
+    ],
+    "courseCareers": [
+      "Journalist / Editor / Content Creator",
+      "Database Administrator",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Languages & Linguistics",
+      "Data & Analytics",
+      "History & Heritage",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "Bachelor of Arts - BA (FAL)",
+    "description": "The BA is a flexible humanities degree covering subjects such as languages, history, philosophy, psychology, political studies, anthropology and sociology. Students choose majors that align with interests in writing, research, teaching, media and social analysis.",
+    "yearOfStudy": "3",
+    "minimumAPS": "35",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts - BA (FAL)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts - BA (FAL)",
+        "subject": "Afrikaans HL"
+      }
+    ],
+    "courseCareers": [
+      "Journalist / Editor / Content Creator",
+      "Translator / Interpreter / Linguist",
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Public Relations Officer / Spokesperson",
+      "Policy Analyst / Researcher"
+    ],
+    "courseInterests": [
+      "Languages & Linguistics",
+      "History & Heritage",
+      "Philosophy & Ethics",
+      "Social Sciences",
+      "Creative Writing"
+    ]
+  },
+  {
+    "name": "Bachelor of Theology - BTh (FAL)",
+    "description": "The Bachelor of Theology prepares students for ministry, chaplaincy, religious education and related scholarship. The curriculum covers biblical studies, church history, systematic theology and applied ministry.",
+    "yearOfStudy": "3",
+    "minimumAPS": "35",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Theology - BTh (FAL)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Theology - BTh (FAL)",
+        "subject": "Afrikaans HL"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Counsellor / Therapist",
+      "Journalist / Editor / Content Creator"
+    ],
+    "courseInterests": [
+      "Religion & Theology",
+      "Philosophy & Ethics",
+      "History & Heritage",
+      "Community Service"
+    ]
+  },
+  {
+    "name": "Bachelor of Library and Information Science - BLIS (FAL)",
+    "description": "BLIS trains information professionals for libraries, archives, publishing houses and corporate knowledge-management teams. Graduates organise, curate and disseminate information in print and digital formats.",
+    "yearOfStudy": "3",
+    "minimumAPS": "35",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Humanities",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Library and Information Science - BLIS (FAL)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Library and Information Science - BLIS (FAL)",
+        "subject": "Afrikaans HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Bachelor of Library and Information Science - BLIS (FAL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Library and Information Science - BLIS (FAL)",
+        "subject": "Mathematical Literacy"
+      }
+    ],
+    "courseCareers": [
+      "Journalist / Editor / Content Creator",
+      "Database Administrator",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Languages & Linguistics",
+      "Data & Analytics",
+      "History & Heritage",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "BSc Environmental and Water Science (HL)",
+    "description": "This degree trains scientists to understand, monitor and manage water resources and the wider environment. Graduates work in government, conservation and environmental consulting, tackling issues such as pollution, climate change and water security.",
+    "yearOfStudy": "3",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Environmental and Water Science (HL)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "BSc Environmental and Water Science (HL)",
+        "subject": "Afrikaans FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Environmental and Water Science (HL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Environmental and Water Science (HL)",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Environmental and Water Science (HL)",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Environmental / Ecological Scientist",
+      "Nature Conservationist / Ecologist",
+      "Waste & Water Resource Manager",
+      "Environmental Manager / Analyst"
+    ],
+    "courseInterests": [
+      "Environment & Sustainability",
+      "Biology & Life Sciences",
+      "Chemistry",
+      "Nature & Outdoors"
+    ]
+  },
+  {
+    "name": "BSc Environmental and Water Science (FAL)",
+    "description": "This degree trains scientists to understand, monitor and manage water resources and the wider environment. Graduates work in government, conservation and environmental consulting, tackling issues such as pollution, climate change and water security.",
+    "yearOfStudy": "3",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Environmental and Water Science (FAL)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "BSc Environmental and Water Science (FAL)",
+        "subject": "Afrikaans HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Environmental and Water Science (FAL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Environmental and Water Science (FAL)",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Environmental and Water Science (FAL)",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Environmental / Ecological Scientist",
+      "Nature Conservationist / Ecologist",
+      "Waste & Water Resource Manager",
+      "Environmental Manager / Analyst"
+    ],
+    "courseInterests": [
+      "Environment & Sustainability",
+      "Biology & Life Sciences",
+      "Chemistry",
+      "Nature & Outdoors"
+    ]
+  },
+  {
+    "name": "BSc Biotechnology (HL)",
+    "description": "Biotechnology applies living systems and organisms to develop products in health, agriculture and industry. The degree covers molecular biology, genetics, microbiology and biochemistry, preparing students for research and industry roles.",
+    "yearOfStudy": "3",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Biotechnology (HL)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "BSc Biotechnology (HL)",
+        "subject": "Afrikaans FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Biotechnology (HL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Biotechnology (HL)",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Biotechnology (HL)",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Biologist / Biochemist / Biotechnologist",
+      "Geneticist / Microbiologist",
+      "Laboratory Scientist",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Chemistry",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "BSc Biotechnology (FAL)",
+    "description": "Biotechnology applies living systems and organisms to develop products in health, agriculture and industry. The degree covers molecular biology, genetics, microbiology and biochemistry, preparing students for research and industry roles.",
+    "yearOfStudy": "3",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Biotechnology (FAL)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "BSc Biotechnology (FAL)",
+        "subject": "Afrikaans HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Biotechnology (FAL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Biotechnology (FAL)",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Biotechnology (FAL)",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Biologist / Biochemist / Biotechnologist",
+      "Geneticist / Microbiologist",
+      "Laboratory Scientist",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Chemistry",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "BSc Biodiversity and Conservation Biology (HL)",
+    "description": "This degree trains biologists to study, protect and manage biodiversity. Graduates work in conservation agencies, national parks, research institutes and environmental consultancies.",
+    "yearOfStudy": "3",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Biodiversity and Conservation Biology (HL)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "BSc Biodiversity and Conservation Biology (HL)",
+        "subject": "Afrikaans FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Biodiversity and Conservation Biology (HL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Biodiversity and Conservation Biology (HL)",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Biodiversity and Conservation Biology (HL)",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Nature Conservationist / Ecologist",
+      "Biologist / Biochemist / Biotechnologist",
+      "Environmental / Ecological Scientist"
+    ],
+    "courseInterests": [
+      "Nature & Outdoors",
+      "Biology & Life Sciences",
+      "Environment & Sustainability",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "BSc Biodiversity and Conservation Biology (FAL)",
+    "description": "This degree trains biologists to study, protect and manage biodiversity. Graduates work in conservation agencies, national parks, research institutes and environmental consultancies.",
+    "yearOfStudy": "3",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Biodiversity and Conservation Biology (FAL)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "BSc Biodiversity and Conservation Biology (FAL)",
+        "subject": "Afrikaans HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Biodiversity and Conservation Biology (FAL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Biodiversity and Conservation Biology (FAL)",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Biodiversity and Conservation Biology (FAL)",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Nature Conservationist / Ecologist",
+      "Biologist / Biochemist / Biotechnologist",
+      "Environmental / Ecological Scientist"
+    ],
+    "courseInterests": [
+      "Nature & Outdoors",
+      "Biology & Life Sciences",
+      "Environment & Sustainability",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "BSc Medical Bioscience (HL)",
+    "description": "Medical Bioscience covers the biological and chemical foundations of human health and disease. Graduates pursue research and laboratory careers in medical research, pharmaceuticals and public health, or continue to postgraduate study in the health sciences.",
+    "yearOfStudy": "3",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Medical Bioscience (HL)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "BSc Medical Bioscience (HL)",
+        "subject": "Afrikaans FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Medical Bioscience (HL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Medical Bioscience (HL)",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Biologist / Biochemist / Biotechnologist",
+      "Laboratory Scientist",
+      "Researcher / Research Mathematician",
+      "Medical Doctor / Specialist"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Medicine & Healthcare",
+      "Research & Science",
+      "Chemistry"
+    ]
+  },
+  {
+    "name": "BSc Medical Bioscience (FAL)",
+    "description": "Medical Bioscience covers the biological and chemical foundations of human health and disease. Graduates pursue research and laboratory careers in medical research, pharmaceuticals and public health, or continue to postgraduate study in the health sciences.",
+    "yearOfStudy": "3",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Medical Bioscience (FAL)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "BSc Medical Bioscience (FAL)",
+        "subject": "Afrikaans HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Medical Bioscience (FAL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Medical Bioscience (FAL)",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Biologist / Biochemist / Biotechnologist",
+      "Laboratory Scientist",
+      "Researcher / Research Mathematician",
+      "Medical Doctor / Specialist"
+    ],
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Medicine & Healthcare",
+      "Research & Science",
+      "Chemistry"
+    ]
+  },
+  {
+    "name": "BSc Chemical Sciences (HL)",
+    "description": "BSc Chemical Sciences develops deep knowledge of organic, inorganic, physical and analytical chemistry. Graduates work in chemical manufacturing, forensic science, pharmaceuticals and research.",
+    "yearOfStudy": "3",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Chemical Sciences (HL)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "BSc Chemical Sciences (HL)",
+        "subject": "Afrikaans FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Chemical Sciences (HL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Chemical Sciences (HL)",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Chemist / Analytical Chemist",
+      "Laboratory Scientist",
+      "Materials Scientist",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Chemistry",
+      "Research & Science",
+      "Manufacturing & Production"
+    ]
+  },
+  {
+    "name": "BSc Chemical Sciences (FAL)",
+    "description": "BSc Chemical Sciences develops deep knowledge of organic, inorganic, physical and analytical chemistry. Graduates work in chemical manufacturing, forensic science, pharmaceuticals and research.",
+    "yearOfStudy": "3",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Chemical Sciences (FAL)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "BSc Chemical Sciences (FAL)",
+        "subject": "Afrikaans HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Chemical Sciences (FAL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Chemical Sciences (FAL)",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Chemist / Analytical Chemist",
+      "Laboratory Scientist",
+      "Materials Scientist",
+      "Researcher / Research Mathematician"
+    ],
+    "courseInterests": [
+      "Chemistry",
+      "Research & Science",
+      "Manufacturing & Production"
+    ]
+  },
+  {
+    "name": "BSc Applied Geology (HL)",
+    "description": "Applied Geology trains graduates to study the Earth and its resources. They work in mining, petroleum, groundwater and engineering-geology sectors, as well as in environmental assessment and hazard management.",
+    "yearOfStudy": "3",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Applied Geology (HL)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "BSc Applied Geology (HL)",
+        "subject": "Afrikaans FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Applied Geology (HL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Applied Geology (HL)",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Geologist / Geographer",
+      "Mining / Geotechnical Engineer",
+      "Environmental / Ecological Scientist",
+      "Materials Scientist"
+    ],
+    "courseInterests": [
+      "Nature & Outdoors",
+      "Environment & Sustainability",
+      "Chemistry",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "BSc Applied Geology (FAL)",
+    "description": "Applied Geology trains graduates to study the Earth and its resources. They work in mining, petroleum, groundwater and engineering-geology sectors, as well as in environmental assessment and hazard management.",
+    "yearOfStudy": "3",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Applied Geology (FAL)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "BSc Applied Geology (FAL)",
+        "subject": "Afrikaans HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Applied Geology (FAL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Applied Geology (FAL)",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Geologist / Geographer",
+      "Mining / Geotechnical Engineer",
+      "Environmental / Ecological Scientist",
+      "Materials Scientist"
+    ],
+    "courseInterests": [
+      "Nature & Outdoors",
+      "Environment & Sustainability",
+      "Chemistry",
+      "Research & Science"
+    ]
+  },
+  {
+    "name": "BSc Physical Science (HL)",
+    "description": "BSc Physical Science focuses on physics and its applications, often combined with chemistry or mathematics. Graduates move into research, industry, education and technology-development roles.",
+    "yearOfStudy": "3",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Physical Science (HL)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "BSc Physical Science (HL)",
+        "subject": "Afrikaans FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc Physical Science (HL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Physical Science (HL)",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Physicist / Astronomer",
+      "Researcher / Research Mathematician",
+      "Materials Scientist",
+      "Teacher (Primary / Secondary / Subject-Specific)"
+    ],
+    "courseInterests": [
+      "Physics",
+      "Mathematics",
+      "Research & Science",
+      "Astronomy"
+    ]
+  },
+  {
+    "name": "BSc Physical Science (FAL)",
+    "description": "BSc Physical Science focuses on physics and its applications, often combined with chemistry or mathematics. Graduates move into research, industry, education and technology-development roles.",
+    "yearOfStudy": "3",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Physical Science (FAL)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "BSc Physical Science (FAL)",
+        "subject": "Afrikaans HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc Physical Science (FAL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Physical Science (FAL)",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Physicist / Astronomer",
+      "Researcher / Research Mathematician",
+      "Materials Scientist",
+      "Teacher (Primary / Secondary / Subject-Specific)"
+    ],
+    "courseInterests": [
+      "Physics",
+      "Mathematics",
+      "Research & Science",
+      "Astronomy"
+    ]
+  },
+  {
+    "name": "BSc Mathematical & Statistical Sciences (HL)",
+    "description": "This degree develops strong skills in pure and applied mathematics, statistics and data analysis. Graduates work as analysts, actuaries, researchers and data scientists in industry, finance and government.",
+    "yearOfStudy": "3",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Mathematical & Statistical Sciences (HL)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "BSc Mathematical & Statistical Sciences (HL)",
+        "subject": "Afrikaans FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc Mathematical & Statistical Sciences (HL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Mathematical & Statistical Sciences (HL)",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Mathematical & Statistical Sciences (HL)",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Mathematical & Statistical Sciences (HL)",
+        "subject": "Information Technology"
+      }
+    ],
+    "courseCareers": [
+      "Researcher / Research Mathematician",
+      "Data Scientist / Analyst",
+      "Actuary / Actuarial Analyst",
+      "Financial Analyst / Manager"
+    ],
+    "courseInterests": ["Mathematics", "Data & Analytics", "Research & Science"]
+  },
+  {
+    "name": "BSc Mathematical & Statistical Sciences (FAL)",
+    "description": "This degree develops strong skills in pure and applied mathematics, statistics and data analysis. Graduates work as analysts, actuaries, researchers and data scientists in industry, finance and government.",
+    "yearOfStudy": "3",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Mathematical & Statistical Sciences (FAL)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "BSc Mathematical & Statistical Sciences (FAL)",
+        "subject": "Afrikaans HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc Mathematical & Statistical Sciences (FAL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Mathematical & Statistical Sciences (FAL)",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Mathematical & Statistical Sciences (FAL)",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Mathematical & Statistical Sciences (FAL)",
+        "subject": "Information Technology"
+      }
+    ],
+    "courseCareers": [
+      "Researcher / Research Mathematician",
+      "Data Scientist / Analyst",
+      "Actuary / Actuarial Analyst",
+      "Financial Analyst / Manager"
+    ],
+    "courseInterests": ["Mathematics", "Data & Analytics", "Research & Science"]
+  },
+  {
+    "name": "BSc Computer Science (HL)",
+    "description": "BSc Computer Science covers programming, algorithms, data structures, systems and theory. Graduates become software engineers, data scientists, systems designers and researchers in the technology industry.",
+    "yearOfStudy": "3",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Computer Science (HL)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "BSc Computer Science (HL)",
+        "subject": "Afrikaans FAL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc Computer Science (HL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Computer Science (HL)",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Computer Science (HL)",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Computer Science (HL)",
+        "subject": "Information Technology"
+      }
+    ],
+    "courseCareers": [
+      "Software Developer / Engineer",
+      "Software / Systems Engineer",
+      "AI / Machine Learning Engineer",
+      "Data Scientist / Analyst",
+      "Cybersecurity Analyst",
+      "Web Developer / Designer"
+    ],
+    "courseInterests": [
+      "Computer Programming",
+      "Mathematics",
+      "Data & Analytics",
+      "Artificial Intelligence",
+      "Engineering & Technology"
+    ]
+  },
+  {
+    "name": "BSc Computer Science (FAL)",
+    "description": "BSc Computer Science covers programming, algorithms, data structures, systems and theory. Graduates become software engineers, data scientists, systems designers and researchers in the technology industry.",
+    "yearOfStudy": "3",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BSc Computer Science (FAL)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "BSc Computer Science (FAL)",
+        "subject": "Afrikaans HL"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BSc Computer Science (FAL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Computer Science (FAL)",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Computer Science (FAL)",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BSc Computer Science (FAL)",
+        "subject": "Information Technology"
+      }
+    ],
+    "courseCareers": [
+      "Software Developer / Engineer",
+      "Software / Systems Engineer",
+      "AI / Machine Learning Engineer",
+      "Data Scientist / Analyst",
+      "Cybersecurity Analyst",
+      "Web Developer / Designer"
+    ],
+    "courseInterests": [
+      "Computer Programming",
+      "Mathematics",
+      "Data & Analytics",
+      "Artificial Intelligence",
+      "Engineering & Technology"
+    ]
+  },
+  {
+    "name": "Bachelor of Pharmacy (HL)",
+    "description": "BPharm prepares students to register as pharmacists. Graduates dispense medicines, advise patients, manage pharmacies and work in industry, research and regulation.",
+    "yearOfStudy": "4",
+    "minimumAPS": "38",
+    "programType": "Undergraduate",
+    "NQFLevel": "8",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Pharmacy (HL)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "Bachelor of Pharmacy (HL)",
+        "subject": "Afrikaans FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Pharmacy (HL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Pharmacy (HL)",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Pharmacy (HL)",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Pharmacist",
+      "Medical Doctor / Specialist",
+      "Laboratory Scientist"
+    ],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Chemistry",
+      "Health & Wellness",
+      "Biology & Life Sciences"
+    ]
+  },
+  {
+    "name": "Bachelor of Pharmacy (FAL)",
+    "description": "BPharm prepares students to register as pharmacists. Graduates dispense medicines, advise patients, manage pharmacies and work in industry, research and regulation.",
+    "yearOfStudy": "4",
+    "minimumAPS": "38",
+    "programType": "Undergraduate",
+    "NQFLevel": "8",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Science",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Pharmacy (FAL)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "Bachelor of Pharmacy (FAL)",
+        "subject": "Afrikaans HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Pharmacy (FAL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Pharmacy (FAL)",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Pharmacy (FAL)",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Pharmacist",
+      "Medical Doctor / Specialist",
+      "Laboratory Scientist"
+    ],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Chemistry",
+      "Health & Wellness",
+      "Biology & Life Sciences"
+    ]
+  },
+  {
+    "name": "Bachelor of Dental Surgery - BDS (HL)",
+    "description": "BDS trains dentists to diagnose and treat diseases and conditions of the teeth, mouth and jaw. The programme combines basic sciences, dental sciences and extensive clinical practice, leading to registration as a dentist.",
+    "yearOfStudy": "5",
+    "minimumAPS": "40",
+    "programType": "Undergraduate",
+    "NQFLevel": "8",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Dentistry",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Dental Surgery - BDS (HL)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "Bachelor of Dental Surgery - BDS (HL)",
+        "subject": "Afrikaans FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Dental Surgery - BDS (HL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Dental Surgery - BDS (HL)",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Dental Surgery - BDS (HL)",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Dentist / Oral Health Specialist",
+      "Medical Doctor / Specialist"
+    ],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Biology & Life Sciences",
+      "Health & Wellness",
+      "Chemistry"
+    ]
+  },
+  {
+    "name": "Bachelor of Dental Surgery - BDS (FAL)",
+    "description": "BDS trains dentists to diagnose and treat diseases and conditions of the teeth, mouth and jaw. The programme combines basic sciences, dental sciences and extensive clinical practice, leading to registration as a dentist.",
+    "yearOfStudy": "5",
+    "minimumAPS": "40",
+    "programType": "Undergraduate",
+    "NQFLevel": "8",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Dentistry",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Dental Surgery - BDS (FAL)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "Bachelor of Dental Surgery - BDS (FAL)",
+        "subject": "Afrikaans HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Dental Surgery - BDS (FAL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Dental Surgery - BDS (FAL)",
+        "subject": "Physical Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Dental Surgery - BDS (FAL)",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Dentist / Oral Health Specialist",
+      "Medical Doctor / Specialist"
+    ],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Biology & Life Sciences",
+      "Health & Wellness",
+      "Chemistry"
+    ]
+  },
+  {
+    "name": "Bachelor of Oral Health - BOH (HL)",
+    "description": "Bachelor of Oral Health prepares graduates as oral hygienists and dental therapists. They deliver preventive and primary oral health care in clinics, schools and community settings.",
+    "yearOfStudy": "3",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Dentistry",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Oral Health - BOH (HL)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "Bachelor of Oral Health - BOH (HL)",
+        "subject": "Afrikaans FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Bachelor of Oral Health - BOH (HL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Oral Health - BOH (HL)",
+        "subject": "Mathematical Literacy"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Oral Health - BOH (HL)",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Dentist / Oral Health Specialist",
+      "Allied Health Practitioner (Chiropractor, Podiatrist, Homeopath, etc.)"
+    ],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Health & Wellness",
+      "Biology & Life Sciences",
+      "Community Service"
+    ]
+  },
+  {
+    "name": "Bachelor of Oral Health - BOH (FAL)",
+    "description": "Bachelor of Oral Health prepares graduates as oral hygienists and dental therapists. They deliver preventive and primary oral health care in clinics, schools and community settings.",
+    "yearOfStudy": "3",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Dentistry",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Oral Health - BOH (FAL)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "Bachelor of Oral Health - BOH (FAL)",
+        "subject": "Afrikaans HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Bachelor of Oral Health - BOH (FAL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "Bachelor of Oral Health - BOH (FAL)",
+        "subject": "Mathematical Literacy"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Oral Health - BOH (FAL)",
+        "subject": "Life Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Dentist / Oral Health Specialist",
+      "Allied Health Practitioner (Chiropractor, Podiatrist, Homeopath, etc.)"
+    ],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Health & Wellness",
+      "Biology & Life Sciences",
+      "Community Service"
+    ]
+  },
+  {
+    "name": "Bachelor of Laws - LLB (4-year programme, HL)",
+    "description": "The LLB is the professional qualification for attorneys and advocates in South Africa. The four-year undergraduate programme covers private law, public law, commercial law, procedure and legal skills.",
+    "yearOfStudy": "4",
+    "minimumAPS": "37",
+    "programType": "Undergraduate",
+    "NQFLevel": "8",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Law",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Laws - LLB (4-year programme, HL)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "Bachelor of Laws - LLB (4-year programme, HL)",
+        "subject": "Afrikaans FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Bachelor of Laws - LLB (4-year programme, HL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Laws - LLB (4-year programme, HL)",
+        "subject": "Mathematical Literacy"
+      }
+    ],
+    "courseCareers": [
+      "Lawyer / Attorney / Advocate",
+      "Magistrate / Public Prosecutor",
+      "Legal Advisor / Compliance Officer",
+      "Government / Public Administrator",
+      "Labour Relations Officer"
+    ],
+    "courseInterests": [
+      "Human Rights & Law",
+      "Politics & Governance",
+      "Philosophy & Ethics",
+      "Criminal Justice"
+    ]
+  },
+  {
+    "name": "Bachelor of Laws - LLB (4-year programme, FAL)",
+    "description": "The LLB is the professional qualification for attorneys and advocates in South Africa. The four-year undergraduate programme covers private law, public law, commercial law, procedure and legal skills.",
+    "yearOfStudy": "4",
+    "minimumAPS": "37",
+    "programType": "Undergraduate",
+    "NQFLevel": "8",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Law",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Laws - LLB (4-year programme, FAL)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "Bachelor of Laws - LLB (4-year programme, FAL)",
+        "subject": "Afrikaans HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Bachelor of Laws - LLB (4-year programme, FAL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Laws - LLB (4-year programme, FAL)",
+        "subject": "Mathematical Literacy"
+      }
+    ],
+    "courseCareers": [
+      "Lawyer / Attorney / Advocate",
+      "Magistrate / Public Prosecutor",
+      "Legal Advisor / Compliance Officer",
+      "Government / Public Administrator",
+      "Labour Relations Officer"
+    ],
+    "courseInterests": [
+      "Human Rights & Law",
+      "Politics & Governance",
+      "Philosophy & Ethics",
+      "Criminal Justice"
+    ]
+  },
+  {
+    "name": "BCom Law (HL)",
+    "description": "BCom Law combines commercial and business subjects with the foundations of South African law. Graduates work in compliance, legal advisory, tax and corporate roles, or continue to LLB.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Law",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom Law (HL)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "BCom Law (HL)",
+        "subject": "Afrikaans FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom Law (HL)",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Legal Advisor / Compliance Officer",
+      "Lawyer / Attorney / Advocate",
+      "Tax Consultant",
+      "Risk Manager",
+      "Business Manager / Executive"
+    ],
+    "courseInterests": [
+      "Human Rights & Law",
+      "Economics & Finance",
+      "Business & Entrepreneurship",
+      "Politics & Governance"
+    ]
+  },
+  {
+    "name": "BCom Law (FAL)",
+    "description": "BCom Law combines commercial and business subjects with the foundations of South African law. Graduates work in compliance, legal advisory, tax and corporate roles, or continue to LLB.",
+    "yearOfStudy": "3",
+    "minimumAPS": "30",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Law",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom Law (FAL)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "BCom Law (FAL)",
+        "subject": "Afrikaans HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BCom Law (FAL)",
+        "subject": "Mathematics"
+      }
+    ],
+    "courseCareers": [
+      "Legal Advisor / Compliance Officer",
+      "Lawyer / Attorney / Advocate",
+      "Tax Consultant",
+      "Risk Manager",
+      "Business Manager / Executive"
+    ],
+    "courseInterests": [
+      "Human Rights & Law",
+      "Economics & Finance",
+      "Business & Entrepreneurship",
+      "Politics & Governance"
+    ]
+  },
+  {
+    "name": "Bachelor of Arts in Law - BA (Law) (3-year programme, HL)",
+    "description": "BA (Law) blends humanities subjects with introductory law modules. It is well suited to students who want a broad undergraduate grounding before pursuing the LLB.",
+    "yearOfStudy": "3",
+    "minimumAPS": "37",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Law",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts in Law - BA (Law) (3-year programme, HL)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts in Law - BA (Law) (3-year programme, HL)",
+        "subject": "Afrikaans FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Bachelor of Arts in Law - BA (Law) (3-year programme, HL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Arts in Law - BA (Law) (3-year programme, HL)",
+        "subject": "Mathematical Literacy"
+      }
+    ],
+    "courseCareers": [
+      "Lawyer / Attorney / Advocate",
+      "Legal Advisor / Compliance Officer",
+      "Policy Analyst / Researcher",
+      "Journalist / Editor / Content Creator"
+    ],
+    "courseInterests": [
+      "Human Rights & Law",
+      "Languages & Linguistics",
+      "Politics & Governance",
+      "Philosophy & Ethics"
+    ]
+  },
+  {
+    "name": "Bachelor of Arts in Law - BA (Law) (3-year programme, FAL)",
+    "description": "BA (Law) blends humanities subjects with introductory law modules. It is well suited to students who want a broad undergraduate grounding before pursuing the LLB.",
+    "yearOfStudy": "3",
+    "minimumAPS": "37",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Law",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts in Law - BA (Law) (3-year programme, FAL)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "Bachelor of Arts in Law - BA (Law) (3-year programme, FAL)",
+        "subject": "Afrikaans HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "Bachelor of Arts in Law - BA (Law) (3-year programme, FAL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "Bachelor of Arts in Law - BA (Law) (3-year programme, FAL)",
+        "subject": "Mathematical Literacy"
+      }
+    ],
+    "courseCareers": [
+      "Lawyer / Attorney / Advocate",
+      "Legal Advisor / Compliance Officer",
+      "Policy Analyst / Researcher",
+      "Journalist / Editor / Content Creator"
+    ],
+    "courseInterests": [
+      "Human Rights & Law",
+      "Languages & Linguistics",
+      "Politics & Governance",
+      "Philosophy & Ethics"
+    ]
+  },
+  {
+    "name": "BEd Accounting (FET), EMS (SP) and Mathematics (SP) (HL)",
+    "description": "This BEd stream prepares teachers for the Further Education and Training phase in Accounting and for the Senior Phase in Economic and Management Sciences and Mathematics. It combines subject content with professional teaching practice.",
+    "yearOfStudy": "4",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Accounting (FET), EMS (SP) and Mathematics (SP) (HL)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "BEd Accounting (FET), EMS (SP) and Mathematics (SP) (HL)",
+        "subject": "Afrikaans FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BEd Accounting (FET), EMS (SP) and Mathematics (SP) (HL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "BEd Accounting (FET), EMS (SP) and Mathematics (SP) (HL)",
+        "subject": "Mathematical Literacy"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BEd Accounting (FET), EMS (SP) and Mathematics (SP) (HL)",
+        "subject": "Accounting"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BEd Accounting (FET), EMS (SP) and Mathematics (SP) (HL)",
+        "subject": "Business Studies"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BEd Accounting (FET), EMS (SP) and Mathematics (SP) (HL)",
+        "subject": "Economics"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Trainer / Coach / Tutor",
+      "Curriculum Developer",
+      "Education Specialist / School Principal"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Mathematics",
+      "Economics & Finance",
+      "Business & Entrepreneurship"
+    ]
+  },
+  {
+    "name": "BEd Accounting (FET), EMS (SP) and Mathematics (SP) (FAL)",
+    "description": "This BEd stream prepares teachers for the Further Education and Training phase in Accounting and for the Senior Phase in Economic and Management Sciences and Mathematics. It combines subject content with professional teaching practice.",
+    "yearOfStudy": "4",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Accounting (FET), EMS (SP) and Mathematics (SP) (FAL)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "BEd Accounting (FET), EMS (SP) and Mathematics (SP) (FAL)",
+        "subject": "Afrikaans HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BEd Accounting (FET), EMS (SP) and Mathematics (SP) (FAL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "BEd Accounting (FET), EMS (SP) and Mathematics (SP) (FAL)",
+        "subject": "Mathematical Literacy"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BEd Accounting (FET), EMS (SP) and Mathematics (SP) (FAL)",
+        "subject": "Accounting"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BEd Accounting (FET), EMS (SP) and Mathematics (SP) (FAL)",
+        "subject": "Business Studies"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BEd Accounting (FET), EMS (SP) and Mathematics (SP) (FAL)",
+        "subject": "Economics"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Trainer / Coach / Tutor",
+      "Curriculum Developer",
+      "Education Specialist / School Principal"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Mathematics",
+      "Economics & Finance",
+      "Business & Entrepreneurship"
+    ]
+  },
+  {
+    "name": "BEd Mathematics (SP), Mathematical Literacy (SP & FET) and Natural Science (SP) (HL)",
+    "description": "This BEd stream trains teachers of Mathematics, Mathematical Literacy and Natural Science for the Senior and Further Education and Training phases. Students gain subject expertise together with pedagogical and classroom practice skills.",
+    "yearOfStudy": "4",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Mathematics (SP), Mathematical Literacy (SP & FET) and Natural Science (SP) (HL)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "BEd Mathematics (SP), Mathematical Literacy (SP & FET) and Natural Science (SP) (HL)",
+        "subject": "Afrikaans FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BEd Mathematics (SP), Mathematical Literacy (SP & FET) and Natural Science (SP) (HL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "BEd Mathematics (SP), Mathematical Literacy (SP & FET) and Natural Science (SP) (HL)",
+        "subject": "Mathematical Literacy"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BEd Mathematics (SP), Mathematical Literacy (SP & FET) and Natural Science (SP) (HL)",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BEd Mathematics (SP), Mathematical Literacy (SP & FET) and Natural Science (SP) (HL)",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Trainer / Coach / Tutor",
+      "Curriculum Developer",
+      "Education Specialist / School Principal"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Mathematics",
+      "Biology & Life Sciences",
+      "Physics",
+      "Chemistry"
+    ]
+  },
+  {
+    "name": "BEd Mathematics (SP), Mathematical Literacy (SP & FET) and Natural Science (SP) (FAL)",
+    "description": "This BEd stream trains teachers of Mathematics, Mathematical Literacy and Natural Science for the Senior and Further Education and Training phases. Students gain subject expertise together with pedagogical and classroom practice skills.",
+    "yearOfStudy": "4",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Mathematics (SP), Mathematical Literacy (SP & FET) and Natural Science (SP) (FAL)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": true,
+        "courseName": "BEd Mathematics (SP), Mathematical Literacy (SP & FET) and Natural Science (SP) (FAL)",
+        "subject": "Afrikaans HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BEd Mathematics (SP), Mathematical Literacy (SP & FET) and Natural Science (SP) (FAL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "BEd Mathematics (SP), Mathematical Literacy (SP & FET) and Natural Science (SP) (FAL)",
+        "subject": "Mathematical Literacy"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BEd Mathematics (SP), Mathematical Literacy (SP & FET) and Natural Science (SP) (FAL)",
+        "subject": "Life Sciences"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BEd Mathematics (SP), Mathematical Literacy (SP & FET) and Natural Science (SP) (FAL)",
+        "subject": "Physical Sciences"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Trainer / Coach / Tutor",
+      "Curriculum Developer",
+      "Education Specialist / School Principal"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Mathematics",
+      "Biology & Life Sciences",
+      "Physics",
+      "Chemistry"
+    ]
+  },
+  {
+    "name": "BEd Languages (SP & FET) and Life Orientation (SP) (HL)",
+    "description": "This BEd stream trains language and Life Orientation teachers for the Senior and Further Education and Training phases. It combines language studies with the psychological and social content of Life Orientation teaching.",
+    "yearOfStudy": "4",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Languages (SP & FET) and Life Orientation (SP) (HL)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Languages (SP & FET) and Life Orientation (SP) (HL)",
+        "subject": "Afrikaans FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "BEd Languages (SP & FET) and Life Orientation (SP) (HL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BEd Languages (SP & FET) and Life Orientation (SP) (HL)",
+        "subject": "Mathematical Literacy"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Languages (SP & FET) and Life Orientation (SP) (HL)",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Trainer / Coach / Tutor",
+      "Counsellor / Therapist",
+      "Education Specialist / School Principal"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Languages & Linguistics",
+      "Psychology & Mental Health",
+      "Communication"
+    ]
+  },
+  {
+    "name": "BEd Languages (SP & FET) and Life Orientation (SP) (FAL)",
+    "description": "This BEd stream trains language and Life Orientation teachers for the Senior and Further Education and Training phases. It combines language studies with the psychological and social content of Life Orientation teaching.",
+    "yearOfStudy": "4",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BEd Languages (SP & FET) and Life Orientation (SP) (FAL)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Languages (SP & FET) and Life Orientation (SP) (FAL)",
+        "subject": "Afrikaans HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "BEd Languages (SP & FET) and Life Orientation (SP) (FAL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BEd Languages (SP & FET) and Life Orientation (SP) (FAL)",
+        "subject": "Mathematical Literacy"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Languages (SP & FET) and Life Orientation (SP) (FAL)",
+        "subject": "Life Orientation"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Trainer / Coach / Tutor",
+      "Counsellor / Therapist",
+      "Education Specialist / School Principal"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Languages & Linguistics",
+      "Psychology & Mental Health",
+      "Communication"
+    ]
+  },
+  {
+    "name": "BEd Languages (SP & FET) and Mathematics (SP) (HL)",
+    "description": "This BEd combines language teaching for the Senior and FET phases with Mathematics teaching for the Senior Phase. Graduates teach both a language and mathematics in secondary schools.",
+    "yearOfStudy": "4",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Languages (SP & FET) and Mathematics (SP) (HL)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Languages (SP & FET) and Mathematics (SP) (HL)",
+        "subject": "Afrikaans FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BEd Languages (SP & FET) and Mathematics (SP) (HL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "BEd Languages (SP & FET) and Mathematics (SP) (HL)",
+        "subject": "Mathematical Literacy"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Trainer / Coach / Tutor",
+      "Curriculum Developer",
+      "Education Specialist / School Principal"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Languages & Linguistics",
+      "Mathematics",
+      "Communication"
+    ]
+  },
+  {
+    "name": "BEd Languages (SP & FET) and Mathematics (SP) (FAL)",
+    "description": "This BEd combines language teaching for the Senior and FET phases with Mathematics teaching for the Senior Phase. Graduates teach both a language and mathematics in secondary schools.",
+    "yearOfStudy": "4",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BEd Languages (SP & FET) and Mathematics (SP) (FAL)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Languages (SP & FET) and Mathematics (SP) (FAL)",
+        "subject": "Afrikaans HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BEd Languages (SP & FET) and Mathematics (SP) (FAL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "70",
+        "isRequired": false,
+        "courseName": "BEd Languages (SP & FET) and Mathematics (SP) (FAL)",
+        "subject": "Mathematical Literacy"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Trainer / Coach / Tutor",
+      "Curriculum Developer",
+      "Education Specialist / School Principal"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Languages & Linguistics",
+      "Mathematics",
+      "Communication"
+    ]
+  },
+  {
+    "name": "BEd Languages (SP & FET) and Social Sciences (SP) (HL)",
+    "description": "This BEd stream trains teachers in languages for the Senior and FET phases together with Social Sciences (History and Geography) for the Senior Phase. Graduates teach across language and humanities classrooms.",
+    "yearOfStudy": "4",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Languages (SP & FET) and Social Sciences (SP) (HL)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Languages (SP & FET) and Social Sciences (SP) (HL)",
+        "subject": "Afrikaans FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "BEd Languages (SP & FET) and Social Sciences (SP) (HL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BEd Languages (SP & FET) and Social Sciences (SP) (HL)",
+        "subject": "Mathematical Literacy"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BEd Languages (SP & FET) and Social Sciences (SP) (HL)",
+        "subject": "History"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BEd Languages (SP & FET) and Social Sciences (SP) (HL)",
+        "subject": "Geography"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Trainer / Coach / Tutor",
+      "Curriculum Developer",
+      "Education Specialist / School Principal"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Languages & Linguistics",
+      "History & Heritage",
+      "Social Sciences"
+    ]
+  },
+  {
+    "name": "BEd Languages (SP & FET) and Social Sciences (SP) (FAL)",
+    "description": "This BEd stream trains teachers in languages for the Senior and FET phases together with Social Sciences (History and Geography) for the Senior Phase. Graduates teach across language and humanities classrooms.",
+    "yearOfStudy": "4",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": true,
+        "courseName": "BEd Languages (SP & FET) and Social Sciences (SP) (FAL)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Languages (SP & FET) and Social Sciences (SP) (FAL)",
+        "subject": "Afrikaans HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "BEd Languages (SP & FET) and Social Sciences (SP) (FAL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BEd Languages (SP & FET) and Social Sciences (SP) (FAL)",
+        "subject": "Mathematical Literacy"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BEd Languages (SP & FET) and Social Sciences (SP) (FAL)",
+        "subject": "History"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": false,
+        "courseName": "BEd Languages (SP & FET) and Social Sciences (SP) (FAL)",
+        "subject": "Geography"
+      }
+    ],
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Trainer / Coach / Tutor",
+      "Curriculum Developer",
+      "Education Specialist / School Principal"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Languages & Linguistics",
+      "History & Heritage",
+      "Social Sciences"
+    ]
+  },
+  {
+    "name": "BEd Foundation Phase Teaching (HL)",
+    "description": "BEd Foundation Phase Teaching prepares teachers for Grades R to 3. The programme balances subject knowledge in home language, first additional language and mathematics with child development, literacy and numeracy pedagogy.",
+    "yearOfStudy": "4",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Foundation Phase Teaching (HL)",
+        "subject": "English HL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Foundation Phase Teaching (HL)",
+        "subject": "Afrikaans FAL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "BEd Foundation Phase Teaching (HL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BEd Foundation Phase Teaching (HL)",
+        "subject": "Mathematical Literacy"
+      }
+    ],
+    "courseCareers": [
+      "Early Childhood Educator",
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Curriculum Developer",
+      "Education Specialist / School Principal"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Languages & Linguistics",
+      "Community Service",
+      "Communication"
+    ]
+  },
+  {
+    "name": "BEd Foundation Phase Teaching (FAL)",
+    "description": "BEd Foundation Phase Teaching prepares teachers for Grades R to 3. The programme balances subject knowledge in home language, first additional language and mathematics with child development, literacy and numeracy pedagogy.",
+    "yearOfStudy": "4",
+    "minimumAPS": "33",
+    "programType": "Undergraduate",
+    "NQFLevel": "7",
+    "qualificationType": "Bachelor's Degree",
+    "varsity": "uwc",
+    "faculty": "Faculty of Education",
+    "courseSubjects": [
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Foundation Phase Teaching (FAL)",
+        "subject": "English FAL"
+      },
+      {
+        "minimumRequiredMark": "50",
+        "isRequired": true,
+        "courseName": "BEd Foundation Phase Teaching (FAL)",
+        "subject": "Afrikaans HL"
+      },
+      {
+        "minimumRequiredMark": "40",
+        "isRequired": false,
+        "courseName": "BEd Foundation Phase Teaching (FAL)",
+        "subject": "Mathematics"
+      },
+      {
+        "minimumRequiredMark": "60",
+        "isRequired": false,
+        "courseName": "BEd Foundation Phase Teaching (FAL)",
+        "subject": "Mathematical Literacy"
+      }
+    ],
+    "courseCareers": [
+      "Early Childhood Educator",
+      "Teacher (Primary / Secondary / Subject-Specific)",
+      "Curriculum Developer",
+      "Education Specialist / School Principal"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Languages & Linguistics",
+      "Community Service",
+      "Communication"
+    ]
+  }
+]

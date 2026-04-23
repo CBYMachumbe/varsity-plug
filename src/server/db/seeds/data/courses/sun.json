@@ -1349,7 +1349,7 @@
     "name": "Diploma in Practical Music",
     "description": "NSC with at least 40% in each of four school subjects (excl LO). Grade VII practical standard. Contact: auditions@sun.ac.za",
     "yearOfStudy": "3",
-    "minimumAPS": "",
+    "minimumAPS": "16",
     "programType": "Undergraduate",
     "NQFLevel": "6",
     "qualificationType": "Diploma",
@@ -1362,15 +1362,21 @@
     "campus": "Stellenbosch",
     "courseSubjects": [
       {
-        "minimumRequiredMark": "0",
+        "minimumRequiredMark": "40",
         "isRequired": true,
         "courseName": "Diploma in Practical Music",
         "subject": "Music",
         "notes": "Grade VII practical classical music standard"
       }
     ],
-    "courseCareers": ["Teacher (Primary / Secondary / Subject-Specific)"],
-    "courseInterests": ["Music", "Arts & Crafts", "Education & Teaching"]
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)"
+    ],
+    "courseInterests": [
+      "Music",
+      "Arts & Crafts",
+      "Education & Teaching"
+    ]
   },
   {
     "name": "BA in Political, Philosophical and Economic Studies (PPE)",

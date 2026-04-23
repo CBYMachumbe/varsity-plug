@@ -2793,8 +2793,15 @@
         "subject": "English FAL"
       }
     ],
-    "courseCareers": ["Music", "Trainer / Coach / Tutor"],
-    "courseInterests": ["Music", "Arts & Crafts", "Education & Teaching"]
+    "courseCareers": [
+      "Music",
+      "Trainer / Coach / Tutor"
+    ],
+    "courseInterests": [
+      "Music",
+      "Arts & Crafts",
+      "Education & Teaching"
+    ]
   },
   {
     "name": "Bachelor of Drama (3 years)",

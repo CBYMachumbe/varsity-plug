@@ -2228,7 +2228,7 @@
     ]
   },
   {
-    "name": "Bachelor of Laws (LLB) \u2013 four years",
+    "name": "Bachelor of Laws (LLB) – four years",
     "description": "Undergraduate programme offered by Faculty of Law at the University of the Free State.",
     "yearOfStudy": "4",
     "minimumAPS": "33",
@@ -2241,25 +2241,25 @@
       {
         "minimumRequiredMark": "70",
         "isRequired": true,
-        "courseName": "Bachelor of Laws (LLB) \u2013 four years",
+        "courseName": "Bachelor of Laws (LLB) – four years",
         "subject": "English HL"
       },
       {
         "minimumRequiredMark": "70",
         "isRequired": true,
-        "courseName": "Bachelor of Laws (LLB) \u2013 four years",
+        "courseName": "Bachelor of Laws (LLB) – four years",
         "subject": "English FAL"
       },
       {
         "minimumRequiredMark": "50",
         "isRequired": false,
-        "courseName": "Bachelor of Laws (LLB) \u2013 four years",
+        "courseName": "Bachelor of Laws (LLB) – four years",
         "subject": "Mathematics"
       },
       {
         "minimumRequiredMark": "70",
         "isRequired": false,
-        "courseName": "Bachelor of Laws (LLB) \u2013 four years",
+        "courseName": "Bachelor of Laws (LLB) – four years",
         "subject": "Mathematical Literacy"
       }
     ],
@@ -3702,7 +3702,9 @@
         "subject": "English FAL"
       }
     ],
-    "courseCareers": ["Music"],
+    "courseCareers": [
+      "Music"
+    ],
     "courseInterests": [
       "Music",
       "Arts & Crafts",
@@ -3735,7 +3737,9 @@
         "subject": "English FAL"
       }
     ],
-    "courseCareers": ["Music"],
+    "courseCareers": [
+      "Music"
+    ],
     "courseInterests": [
       "Music",
       "Arts & Crafts",
@@ -4080,7 +4084,9 @@
         "subject": "English FAL"
       }
     ],
-    "courseCareers": ["Music"],
+    "courseCareers": [
+      "Music"
+    ],
     "courseInterests": [
       "Music",
       "Arts & Crafts",

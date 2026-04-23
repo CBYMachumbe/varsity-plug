@@ -421,7 +421,10 @@
         "subject": "Physical Sciences"
       }
     ],
-    "courseCareers": ["Materials Scientist", "Mining / Geotechnical Engineer"],
+    "courseCareers": [
+      "Materials Scientist",
+      "Mining / Geotechnical Engineer"
+    ],
     "courseInterests": [
       "Engineering & Technology",
       "Physics",
@@ -516,7 +519,11 @@
       "Telecommunications Engineer",
       "Robotics / Control Systems Engineer"
     ],
-    "courseInterests": ["Engineering & Technology", "Electronics", "Physics"]
+    "courseInterests": [
+      "Engineering & Technology",
+      "Electronics",
+      "Physics"
+    ]
   },
   {
     "name": "Bachelor of Engineering - Biomedical Engineering",
@@ -653,7 +660,11 @@
       "Mechanical Engineer",
       "Robotics / Control Systems Engineer"
     ],
-    "courseInterests": ["Engineering & Technology", "Physics", "Mathematics"]
+    "courseInterests": [
+      "Engineering & Technology",
+      "Physics",
+      "Mathematics"
+    ]
   },
   {
     "name": "Bachelor of Engineering - Industrial Engineering",
@@ -908,7 +919,10 @@
         "subject": "Mathematics"
       }
     ],
-    "courseCareers": ["Quantity Surveyor / Cost Estimator", "Project Manager"],
+    "courseCareers": [
+      "Quantity Surveyor / Cost Estimator",
+      "Project Manager"
+    ],
     "courseInterests": [
       "Construction & Building",
       "Leadership & Management",
@@ -960,7 +974,7 @@
     "name": "Bachelor of Health Sciences - Biomedical Sciences",
     "description": "",
     "yearOfStudy": "3",
-    "minimumAPS": "",
+    "minimumAPS": "30",
     "programType": "Undergraduate",
     "NQFLevel": "7",
     "qualificationType": "Bachelor's Degree",
@@ -1007,7 +1021,7 @@
     "name": "Bachelor of Health Sciences - Biokinetics",
     "description": "",
     "yearOfStudy": "3",
-    "minimumAPS": "",
+    "minimumAPS": "30",
     "programType": "Undergraduate",
     "NQFLevel": "7",
     "qualificationType": "Bachelor's Degree",
@@ -1053,7 +1067,7 @@
     "name": "Bachelor of Health Sciences - Health Systems Sciences",
     "description": "",
     "yearOfStudy": "3",
-    "minimumAPS": "",
+    "minimumAPS": "30",
     "programType": "Undergraduate",
     "NQFLevel": "7",
     "qualificationType": "Bachelor's Degree",
@@ -1099,7 +1113,7 @@
     "name": "Bachelor of Clinical Medical Practice (min English 4, MathLit 7)",
     "description": "",
     "yearOfStudy": "3",
-    "minimumAPS": "",
+    "minimumAPS": "30",
     "programType": "Undergraduate",
     "NQFLevel": "7",
     "qualificationType": "Bachelor's Degree",
@@ -1151,7 +1165,7 @@
     "name": "Bachelor of Medicine and Surgery (MBBCh)",
     "description": "",
     "yearOfStudy": "6",
-    "minimumAPS": "",
+    "minimumAPS": "30",
     "programType": "Undergraduate",
     "NQFLevel": "7",
     "qualificationType": "Bachelor's Degree",
@@ -1197,7 +1211,7 @@
     "name": "Bachelor of Dental Science (min Life Sciences 5 AND Physical Sciences 5)",
     "description": "",
     "yearOfStudy": "5",
-    "minimumAPS": "",
+    "minimumAPS": "30",
     "programType": "Undergraduate",
     "NQFLevel": "7",
     "qualificationType": "Bachelor's Degree",
@@ -1235,7 +1249,9 @@
         "subject": "Life Sciences"
       }
     ],
-    "courseCareers": ["Dentist / Oral Health Specialist"],
+    "courseCareers": [
+      "Dentist / Oral Health Specialist"
+    ],
     "courseInterests": [
       "Medicine & Healthcare",
       "Biology & Life Sciences",
@@ -1246,7 +1262,7 @@
     "name": "Bachelor of Oral Health Sciences (min English 4, MathLit 7)",
     "description": "",
     "yearOfStudy": "3",
-    "minimumAPS": "",
+    "minimumAPS": "30",
     "programType": "Undergraduate",
     "NQFLevel": "7",
     "qualificationType": "Bachelor's Degree",
@@ -1284,7 +1300,9 @@
         "subject": "Life Sciences"
       }
     ],
-    "courseCareers": ["Dentist / Oral Health Specialist"],
+    "courseCareers": [
+      "Dentist / Oral Health Specialist"
+    ],
     "courseInterests": [
       "Medicine & Healthcare",
       "Health & Wellness",
@@ -1295,7 +1313,7 @@
     "name": "Bachelor of Nursing",
     "description": "",
     "yearOfStudy": "4",
-    "minimumAPS": "",
+    "minimumAPS": "30",
     "programType": "Undergraduate",
     "NQFLevel": "7",
     "qualificationType": "Bachelor's Degree",
@@ -1327,7 +1345,9 @@
         "subject": "Life Sciences"
       }
     ],
-    "courseCareers": ["Nurse / Midwife"],
+    "courseCareers": [
+      "Nurse / Midwife"
+    ],
     "courseInterests": [
       "Nursing & Caregiving",
       "Health & Wellness",
@@ -1338,7 +1358,7 @@
     "name": "Bachelor of Pharmacy",
     "description": "",
     "yearOfStudy": "4",
-    "minimumAPS": "",
+    "minimumAPS": "30",
     "programType": "Undergraduate",
     "NQFLevel": "7",
     "qualificationType": "Bachelor's Degree",
@@ -1370,7 +1390,9 @@
         "subject": "Life Sciences"
       }
     ],
-    "courseCareers": ["Pharmacist"],
+    "courseCareers": [
+      "Pharmacist"
+    ],
     "courseInterests": [
       "Medicine & Healthcare",
       "Chemistry",
@@ -1381,7 +1403,7 @@
     "name": "Bachelor of Occupational Therapy",
     "description": "",
     "yearOfStudy": "4",
-    "minimumAPS": "",
+    "minimumAPS": "30",
     "programType": "Undergraduate",
     "NQFLevel": "7",
     "qualificationType": "Bachelor's Degree",
@@ -1413,7 +1435,9 @@
         "subject": "Life Sciences"
       }
     ],
-    "courseCareers": ["Occupational Therapist"],
+    "courseCareers": [
+      "Occupational Therapist"
+    ],
     "courseInterests": [
       "Health & Wellness",
       "Community Service",
@@ -1424,7 +1448,7 @@
     "name": "Bachelor of Physiotherapy",
     "description": "",
     "yearOfStudy": "4",
-    "minimumAPS": "",
+    "minimumAPS": "30",
     "programType": "Undergraduate",
     "NQFLevel": "7",
     "qualificationType": "Bachelor's Degree",
@@ -1495,7 +1519,11 @@
       "Social Worker / Development Practitioner",
       "Policy Analyst / Researcher"
     ],
-    "courseInterests": ["Social Sciences", "Communication", "Creative Writing"]
+    "courseInterests": [
+      "Social Sciences",
+      "Communication",
+      "Creative Writing"
+    ]
   },
   {
     "name": "Bachelor of Arts with Law (min APS 43, Math 3, MathLit 4)",
@@ -1573,7 +1601,11 @@
       "Motion Graphics / Multimedia Artist",
       "UX / UI Designer"
     ],
-    "courseInterests": ["Digital Media", "Graphic Design", "Visual Arts"]
+    "courseInterests": [
+      "Digital Media",
+      "Graphic Design",
+      "Visual Arts"
+    ]
   },
   {
     "name": "Bachelor of Arts in Theatre and Performance",
@@ -1603,7 +1635,11 @@
       "Journalist / Editor / Content Creator",
       "Set / Exhibition Designer"
     ],
-    "courseInterests": ["Drama & Theatre", "Arts & Crafts", "Communication"]
+    "courseInterests": [
+      "Drama & Theatre",
+      "Arts & Crafts",
+      "Communication"
+    ]
   },
   {
     "name": "Bachelor of Arts in Film and Television",
@@ -1634,7 +1670,11 @@
       "Media Planner / Liaison",
       "Motion Graphics / Multimedia Artist"
     ],
-    "courseInterests": ["Film & Media", "Digital Media", "Creative Writing"]
+    "courseInterests": [
+      "Film & Media",
+      "Digital Media",
+      "Creative Writing"
+    ]
   },
   {
     "name": "Bachelor of Arts in Fine Arts",
@@ -1660,8 +1700,15 @@
         "subject": "English FAL"
       }
     ],
-    "courseCareers": ["Graphic / Visual Designer", "Set / Exhibition Designer"],
-    "courseInterests": ["Visual Arts", "Arts & Crafts", "Graphic Design"]
+    "courseCareers": [
+      "Graphic / Visual Designer",
+      "Set / Exhibition Designer"
+    ],
+    "courseInterests": [
+      "Visual Arts",
+      "Arts & Crafts",
+      "Graphic Design"
+    ]
   },
   {
     "name": "Bachelor of Music",
@@ -1691,7 +1738,11 @@
       "Journalist / Editor / Content Creator",
       "Copywriter / Technical Writer"
     ],
-    "courseInterests": ["Music", "Arts & Crafts", "Education & Teaching"]
+    "courseInterests": [
+      "Music",
+      "Arts & Crafts",
+      "Education & Teaching"
+    ]
   },
   {
     "name": "Bachelor of Education - Foundation Phase Teaching (min Math 4, MathLit 5)",
@@ -1852,7 +1903,9 @@
         "subject": "Mathematics"
       }
     ],
-    "courseCareers": ["Counsellor / Therapist"],
+    "courseCareers": [
+      "Counsellor / Therapist"
+    ],
     "courseInterests": [
       "Health & Wellness",
       "Communication",
@@ -2357,7 +2410,11 @@
       "Data Scientist / Analyst",
       "Actuary / Actuarial Analyst"
     ],
-    "courseInterests": ["Mathematics", "Research & Science", "Data & Analytics"]
+    "courseInterests": [
+      "Mathematics",
+      "Research & Science",
+      "Data & Analytics"
+    ]
   },
   {
     "name": "Bachelor of Science - Physical Sciences (min Math 6, Physical Sciences 5)",
@@ -2400,7 +2457,11 @@
       "Physicist / Astronomer",
       "Laboratory Scientist"
     ],
-    "courseInterests": ["Physics", "Chemistry", "Research & Science"]
+    "courseInterests": [
+      "Physics",
+      "Chemistry",
+      "Research & Science"
+    ]
   },
   {
     "name": "Bachelor of Science - Chemistry with Chemical Engineering (min Math 6, Physical Sciences 6)",
@@ -2485,7 +2546,10 @@
         "subject": "Physical Sciences"
       }
     ],
-    "courseCareers": ["Materials Scientist", "Laboratory Scientist"],
+    "courseCareers": [
+      "Materials Scientist",
+      "Laboratory Scientist"
+    ],
     "courseInterests": [
       "Physics",
       "Engineering & Technology",
@@ -2532,6 +2596,10 @@
       "Physicist / Astronomer",
       "Researcher / Research Mathematician"
     ],
-    "courseInterests": ["Astronomy", "Physics", "Research & Science"]
+    "courseInterests": [
+      "Astronomy",
+      "Physics",
+      "Research & Science"
+    ]
   }
 ]

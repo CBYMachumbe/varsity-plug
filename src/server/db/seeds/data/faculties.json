@@ -1,35 +1,29 @@
 [
-  {
-    "name": "Science"
-  },
-  {
-    "name": "Law"
-  },
-  {
-    "name": "Engineering"
-  },
-  {
-    "name": "Economics"
-  },
-  {
-    "name": "Humanities"
-  },
-  {
-    "name": "Education"
-  },
-  {
-    "name": "Management"
-  },
-  {
-    "name": "Health Sciences"
-  },
-  {
-    "name": "Agriculture"
-  },
-  {
-    "name": "Arts"
-  },
-  { "name": "Engineering and the Built Environment" },
+  { "name": "Art, Design and Architecture" },
   { "name": "College of Business and Economics" },
-  { "name": "Art, Design and Architecture" }
+  { "name": "College of Science, Engineering and Technology" },
+  { "name": "Education" },
+  { "name": "Engineering and the Built Environment" },
+  { "name": "Faculty of Agriculture, Land & Environmental Sciences" },
+  { "name": "Faculty of Architecture & Built Environment" },
+  { "name": "Faculty of Business & Management Sciences" },
+  { "name": "Faculty of Commerce" },
+  { "name": "Faculty of Commerce, Law & Management" },
+  { "name": "Faculty of Computer Science & Information Technology" },
+  { "name": "Faculty of Dentistry" },
+  { "name": "Faculty of Economic & Financial Sciences" },
+  { "name": "Faculty of Education" },
+  { "name": "Faculty of Engineering & the Built Environment" },
+  { "name": "Faculty of Health Sciences" },
+  { "name": "Faculty of Humanities" },
+  { "name": "Faculty of Law" },
+  { "name": "Faculty of Natural & Agricultural Sciences" },
+  { "name": "Faculty of Pharmacy" },
+  { "name": "Faculty of Science" },
+  { "name": "Faculty of Theology & Religion" },
+  { "name": "Faculty of Veterinary Science" },
+  { "name": "Health Sciences" },
+  { "name": "Humanities" },
+  { "name": "Law" },
+  { "name": "Science" }
 ]

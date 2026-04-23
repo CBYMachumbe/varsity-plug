@@ -21,7 +21,10 @@
       "Sports Scientist / Coach / Manager",
       "Trainer / Coach / Tutor"
     ],
-    "courseInterests": ["Sports & Recreation", "Health & Wellness"]
+    "courseInterests": [
+      "Sports & Recreation",
+      "Health & Wellness"
+    ]
   },
   {
     "name": "Bachelor of Health Sciences in Sport Coaching and Human Movement Sciences",
@@ -828,7 +831,10 @@
       "Biologist / Biochemist / Biotechnologist",
       "Laboratory Scientist"
     ],
-    "courseInterests": ["Biology & Life Sciences", "Nature & Outdoors"]
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Nature & Outdoors"
+    ]
   },
   {
     "name": "Diploma in Plant Science with Crop Production",
@@ -1214,7 +1220,11 @@
       "Researcher / Research Mathematician",
       "Laboratory Scientist"
     ],
-    "courseInterests": ["Chemistry", "Mathematics", "Research & Science"]
+    "courseInterests": [
+      "Chemistry",
+      "Mathematics",
+      "Research & Science"
+    ]
   },
   {
     "name": "Bachelor of Science with Chemistry and Mathematics",
@@ -1251,7 +1261,11 @@
       "Researcher / Research Mathematician",
       "Laboratory Scientist"
     ],
-    "courseInterests": ["Chemistry", "Mathematics", "Research & Science"]
+    "courseInterests": [
+      "Chemistry",
+      "Mathematics",
+      "Research & Science"
+    ]
   },
   {
     "name": "Bachelor of Science with Applied Mathematics and Electronics",
@@ -1604,7 +1618,11 @@
       "Laboratory Scientist",
       "Chemist / Analytical Chemist"
     ],
-    "courseInterests": ["Research & Science", "Mathematics", "Chemistry"]
+    "courseInterests": [
+      "Research & Science",
+      "Mathematics",
+      "Chemistry"
+    ]
   },
   {
     "name": "Bachelor of Science in Information Technology",
@@ -1671,7 +1689,10 @@
       "IT Manager / Support Specialist",
       "Database Administrator"
     ],
-    "courseInterests": ["Computer Programming", "Engineering & Technology"]
+    "courseInterests": [
+      "Computer Programming",
+      "Engineering & Technology"
+    ]
   },
   {
     "name": "Bachelor of Science in Mathematical Sciences with Statistics and Mathematics",
@@ -1708,7 +1729,11 @@
       "Researcher / Research Mathematician",
       "Actuary / Actuarial Analyst"
     ],
-    "courseInterests": ["Mathematics", "Data & Analytics", "Research & Science"]
+    "courseInterests": [
+      "Mathematics",
+      "Data & Analytics",
+      "Research & Science"
+    ]
   },
   {
     "name": "Bachelor of Science in Mathematical Sciences with Mathematics",
@@ -1745,7 +1770,10 @@
       "Actuary / Actuarial Analyst",
       "Data Scientist / Analyst"
     ],
-    "courseInterests": ["Mathematics", "Research & Science"]
+    "courseInterests": [
+      "Mathematics",
+      "Research & Science"
+    ]
   },
   {
     "name": "Bachelor of Science in Mathematical Sciences with Applied Mathematics and Mathematics",
@@ -1782,7 +1810,10 @@
       "Actuary / Actuarial Analyst",
       "Data Scientist / Analyst"
     ],
-    "courseInterests": ["Mathematics", "Research & Science"]
+    "courseInterests": [
+      "Mathematics",
+      "Research & Science"
+    ]
   },
   {
     "name": "Bachelor of Science in Biological Sciences with Microbiology and Botany",
@@ -1942,7 +1973,10 @@
       "Geneticist / Microbiologist",
       "Laboratory Scientist"
     ],
-    "courseInterests": ["Biology & Life Sciences", "Research & Science"]
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Research & Science"
+    ]
   },
   {
     "name": "Bachelor of Science in Biological Sciences with Microbiology and Physiology",
@@ -1979,7 +2013,10 @@
       "Geneticist / Microbiologist",
       "Laboratory Scientist"
     ],
-    "courseInterests": ["Biology & Life Sciences", "Research & Science"]
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Research & Science"
+    ]
   },
   {
     "name": "Bachelor of Science in Biological Sciences with Zoology and Biochemistry",
@@ -2016,7 +2053,10 @@
       "Geneticist / Microbiologist",
       "Laboratory Scientist"
     ],
-    "courseInterests": ["Biology & Life Sciences", "Research & Science"]
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Research & Science"
+    ]
   },
   {
     "name": "Bachelor of Science in Biological Sciences with Zoology and Botany",
@@ -2053,7 +2093,10 @@
       "Geneticist / Microbiologist",
       "Laboratory Scientist"
     ],
-    "courseInterests": ["Biology & Life Sciences", "Research & Science"]
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Research & Science"
+    ]
   },
   {
     "name": "Bachelor of Science in Biological Sciences with Zoology and Microbiology",
@@ -2090,7 +2133,10 @@
       "Geneticist / Microbiologist",
       "Laboratory Scientist"
     ],
-    "courseInterests": ["Biology & Life Sciences", "Research & Science"]
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Research & Science"
+    ]
   },
   {
     "name": "Bachelor of Science in Biological Sciences with Zoology and Physiology",
@@ -2127,7 +2173,10 @@
       "Geneticist / Microbiologist",
       "Laboratory Scientist"
     ],
-    "courseInterests": ["Biology & Life Sciences", "Research & Science"]
+    "courseInterests": [
+      "Biology & Life Sciences",
+      "Research & Science"
+    ]
   },
   {
     "name": "Bachelor of Science in Environmental Sciences with Chemistry and Microbiology",
@@ -2807,7 +2856,10 @@
       "Actuary / Actuarial Analyst",
       "Financial Analyst / Manager"
     ],
-    "courseInterests": ["Mathematics", "Economics & Finance"]
+    "courseInterests": [
+      "Mathematics",
+      "Economics & Finance"
+    ]
   },
   {
     "name": "Bachelor of Science in Business Analytics",
@@ -2868,8 +2920,14 @@
         "subject": "Mathematics"
       }
     ],
-    "courseCareers": ["Data Scientist / Analyst", "Management Consultant"],
-    "courseInterests": ["Data & Analytics", "Business & Entrepreneurship"]
+    "courseCareers": [
+      "Data Scientist / Analyst",
+      "Management Consultant"
+    ],
+    "courseInterests": [
+      "Data & Analytics",
+      "Business & Entrepreneurship"
+    ]
   },
   {
     "name": "Bachelor of Science in Quantitative Risk Management",
@@ -2930,8 +2988,14 @@
         "subject": "Mathematics"
       }
     ],
-    "courseCareers": ["Risk Manager", "Actuary / Actuarial Analyst"],
-    "courseInterests": ["Mathematics", "Economics & Finance"]
+    "courseCareers": [
+      "Risk Manager",
+      "Actuary / Actuarial Analyst"
+    ],
+    "courseInterests": [
+      "Mathematics",
+      "Economics & Finance"
+    ]
   },
   {
     "name": "Bachelor of Science in Actuarial Sciences",
@@ -3506,7 +3570,10 @@
       "Auditor",
       "Financial Analyst / Manager"
     ],
-    "courseInterests": ["Economics & Finance", "Business & Entrepreneurship"]
+    "courseInterests": [
+      "Economics & Finance",
+      "Business & Entrepreneurship"
+    ]
   },
   {
     "name": "Bachelor of Commerce in Financial Accountancy Extended Programme",
@@ -3542,7 +3609,10 @@
       "Accountant / Chartered Accountant",
       "Financial Analyst / Manager"
     ],
-    "courseInterests": ["Economics & Finance", "Business & Entrepreneurship"]
+    "courseInterests": [
+      "Economics & Finance",
+      "Business & Entrepreneurship"
+    ]
   },
   {
     "name": "Bachelor of Commerce in Operations Research",
@@ -3608,7 +3678,11 @@
       "Researcher / Research Mathematician",
       "Financial Analyst / Manager"
     ],
-    "courseInterests": ["Data & Analytics", "Mathematics", "Research & Science"]
+    "courseInterests": [
+      "Data & Analytics",
+      "Mathematics",
+      "Research & Science"
+    ]
   },
   {
     "name": "Bachelor of Commerce in Statistics Extended Programme",
@@ -3644,7 +3718,10 @@
       "Data Scientist / Analyst",
       "Financial Analyst / Manager"
     ],
-    "courseInterests": ["Data & Analytics", "Mathematics"]
+    "courseInterests": [
+      "Data & Analytics",
+      "Mathematics"
+    ]
   },
   {
     "name": "Bachelor of Commerce in Business Operations with Logistics Management",
@@ -3748,7 +3825,10 @@
       "Procurement & Supply Chain Manager",
       "Operations Manager"
     ],
-    "courseInterests": ["Business & Entrepreneurship", "Economics & Finance"]
+    "courseInterests": [
+      "Business & Entrepreneurship",
+      "Economics & Finance"
+    ]
   },
   {
     "name": "Bachelor of Commerce in Business Operations with Transport Economics Extended Programme",
@@ -3780,8 +3860,14 @@
         "subject": "Mathematical Literacy"
       }
     ],
-    "courseCareers": ["Transport / Roads Engineer", "Operations Manager"],
-    "courseInterests": ["Business & Entrepreneurship", "Economics & Finance"]
+    "courseCareers": [
+      "Transport / Roads Engineer",
+      "Operations Manager"
+    ],
+    "courseInterests": [
+      "Business & Entrepreneurship",
+      "Economics & Finance"
+    ]
   },
   {
     "name": "Bachelor of Commerce in Economic Sciences with Agricultural Economics and Risk Management",
@@ -3887,7 +3973,10 @@
       "Data Scientist / Analyst",
       "Financial Analyst / Manager"
     ],
-    "courseInterests": ["Economics & Finance", "Mathematics"]
+    "courseInterests": [
+      "Economics & Finance",
+      "Mathematics"
+    ]
   },
   {
     "name": "Bachelor of Commerce in Economic Sciences with International Trade",
@@ -3918,7 +4007,10 @@
       "Foreign Service Officer",
       "Management Consultant"
     ],
-    "courseInterests": ["Economics & Finance", "Business & Entrepreneurship"]
+    "courseInterests": [
+      "Economics & Finance",
+      "Business & Entrepreneurship"
+    ]
   },
   {
     "name": "Bachelor of Commerce in Economic Sciences with International Trade Extended Programme",
@@ -3950,8 +4042,14 @@
         "subject": "Mathematical Literacy"
       }
     ],
-    "courseCareers": ["Business Manager / Executive", "Management Consultant"],
-    "courseInterests": ["Economics & Finance", "Business & Entrepreneurship"]
+    "courseCareers": [
+      "Business Manager / Executive",
+      "Management Consultant"
+    ],
+    "courseInterests": [
+      "Economics & Finance",
+      "Business & Entrepreneurship"
+    ]
   },
   {
     "name": "Bachelor of Commerce in Economic Sciences with Informatics",
@@ -4057,7 +4155,10 @@
       "IT Manager / Support Specialist",
       "Software Developer / Engineer"
     ],
-    "courseInterests": ["Computer Programming", "Business & Entrepreneurship"]
+    "courseInterests": [
+      "Computer Programming",
+      "Business & Entrepreneurship"
+    ]
   },
   {
     "name": "Bachelor of Commerce in Economic Sciences with Risk Management",
@@ -4088,7 +4189,10 @@
       "Financial Analyst / Manager",
       "Business Manager / Executive"
     ],
-    "courseInterests": ["Economics & Finance", "Business & Entrepreneurship"]
+    "courseInterests": [
+      "Economics & Finance",
+      "Business & Entrepreneurship"
+    ]
   },
   {
     "name": "Bachelor of Commerce in Economic Sciences with Risk Management Extended Programme",
@@ -4120,8 +4224,14 @@
         "subject": "Mathematical Literacy"
       }
     ],
-    "courseCareers": ["Risk Manager", "Financial Analyst / Manager"],
-    "courseInterests": ["Economics & Finance", "Business & Entrepreneurship"]
+    "courseCareers": [
+      "Risk Manager",
+      "Financial Analyst / Manager"
+    ],
+    "courseInterests": [
+      "Economics & Finance",
+      "Business & Entrepreneurship"
+    ]
   },
   {
     "name": "Bachelor of Administration in Human Resource Management",
@@ -4194,7 +4304,10 @@
         "subject": "Mathematical Literacy"
       }
     ],
-    "courseCareers": ["HR Manager / Consultant", "Recruitment Specialist"],
+    "courseCareers": [
+      "HR Manager / Consultant",
+      "Recruitment Specialist"
+    ],
     "courseInterests": [
       "Leadership & Management",
       "Business & Entrepreneurship"
@@ -4275,7 +4388,10 @@
       "Psychologist (Clinical / Educational / Industrial)",
       "HR Manager / Consultant"
     ],
-    "courseInterests": ["Psychology & Mental Health", "Leadership & Management"]
+    "courseInterests": [
+      "Psychology & Mental Health",
+      "Leadership & Management"
+    ]
   },
   {
     "name": "Bachelor of Arts in Industrial and Organisational Psychology and Labour Relations Management",
@@ -4496,7 +4612,11 @@
       "Public Relations Officer / Spokesperson",
       "Media Planner / Liaison"
     ],
-    "courseInterests": ["Communication", "Business & Entrepreneurship", "Media"]
+    "courseInterests": [
+      "Communication",
+      "Business & Entrepreneurship",
+      "Media"
+    ]
   },
   {
     "name": "Bachelor of Commerce in Management Sciences with Marketing Management",
@@ -4527,7 +4647,11 @@
       "Social Media Strategist",
       "Public Relations Officer / Spokesperson"
     ],
-    "courseInterests": ["Communication", "Business & Entrepreneurship", "Media"]
+    "courseInterests": [
+      "Communication",
+      "Business & Entrepreneurship",
+      "Media"
+    ]
   },
   {
     "name": "Bachelor of Commerce in Management Sciences with Marketing Management Extended Programme",
@@ -4563,7 +4687,10 @@
       "Marketing Manager / Strategist",
       "Social Media Strategist"
     ],
-    "courseInterests": ["Communication", "Business & Entrepreneurship"]
+    "courseInterests": [
+      "Communication",
+      "Business & Entrepreneurship"
+    ]
   },
   {
     "name": "Bachelor of Commerce in Management Sciences with Safety Management",
@@ -4745,7 +4872,10 @@
       "Hospitality / Hotel Manager",
       "Travel Agent / Tour Operator"
     ],
-    "courseInterests": ["Hospitality & Tourism", "Business & Entrepreneurship"]
+    "courseInterests": [
+      "Hospitality & Tourism",
+      "Business & Entrepreneurship"
+    ]
   },
   {
     "name": "Bachelor of Commerce in Management Sciences with Tourism and Recreation Skills",
@@ -4811,7 +4941,11 @@
       "Public Relations Officer / Spokesperson",
       "Social Media Strategist"
     ],
-    "courseInterests": ["Communication", "Media", "Creative Writing"]
+    "courseInterests": [
+      "Communication",
+      "Media",
+      "Creative Writing"
+    ]
   },
   {
     "name": "Bachelor of Arts in Graphic Design with Communication",
@@ -4836,7 +4970,11 @@
       "UX / UI Designer",
       "Motion Graphics / Multimedia Artist"
     ],
-    "courseInterests": ["Graphic Design", "Arts & Crafts", "Digital Media"]
+    "courseInterests": [
+      "Graphic Design",
+      "Arts & Crafts",
+      "Digital Media"
+    ]
   },
   {
     "name": "Bachelor of Arts in Public Governance with Public Administration (HL)",
@@ -5261,7 +5399,10 @@
       "Government / Public Administrator",
       "Policy Analyst / Researcher"
     ],
-    "courseInterests": ["Politics & Governance", "Community Service"]
+    "courseInterests": [
+      "Politics & Governance",
+      "Community Service"
+    ]
   },
   {
     "name": "Bachelor of Arts in Language and Literary Studies (Mahikeng)",
@@ -5407,7 +5548,11 @@
       "Researcher / Research Mathematician",
       "Trainer / Coach / Tutor"
     ],
-    "courseInterests": ["Music", "Arts & Crafts", "Drama & Theatre"]
+    "courseInterests": [
+      "Music",
+      "Arts & Crafts",
+      "Drama & Theatre"
+    ]
   },
   {
     "name": "Bachelor of Arts in Music and Society",
@@ -5432,7 +5577,11 @@
       "Researcher / Research Mathematician",
       "Trainer / Coach / Tutor"
     ],
-    "courseInterests": ["Music", "Social Sciences", "Arts & Crafts"]
+    "courseInterests": [
+      "Music",
+      "Social Sciences",
+      "Arts & Crafts"
+    ]
   },
   {
     "name": "Baccalaureus Musicae",
@@ -5456,7 +5605,11 @@
       "Researcher / Research Mathematician",
       "Trainer / Coach / Tutor"
     ],
-    "courseInterests": ["Music", "Arts & Crafts", "Drama & Theatre"]
+    "courseInterests": [
+      "Music",
+      "Arts & Crafts",
+      "Drama & Theatre"
+    ]
   },
   {
     "name": "Bachelor of Philosophy with Philosophy, Politics and Economics (HL)",
@@ -5539,7 +5692,10 @@
       "Journalist / Editor / Content Creator",
       "Copywriter / Technical Writer"
     ],
-    "courseInterests": ["Languages & Linguistics", "Creative Writing"]
+    "courseInterests": [
+      "Languages & Linguistics",
+      "Creative Writing"
+    ]
   },
   {
     "name": "Bachelor of Arts Humanities with English",
@@ -5564,7 +5720,10 @@
       "Journalist / Editor / Content Creator",
       "Copywriter / Technical Writer"
     ],
-    "courseInterests": ["Languages & Linguistics", "Creative Writing"]
+    "courseInterests": [
+      "Languages & Linguistics",
+      "Creative Writing"
+    ]
   },
   {
     "name": "Bachelor of Arts Humanities with Setswana",
@@ -5589,7 +5748,10 @@
       "Journalist / Editor / Content Creator",
       "Copywriter / Technical Writer"
     ],
-    "courseInterests": ["Languages & Linguistics", "Creative Writing"]
+    "courseInterests": [
+      "Languages & Linguistics",
+      "Creative Writing"
+    ]
   },
   {
     "name": "Bachelor of Arts Humanities with Sesotho",
@@ -5614,7 +5776,10 @@
       "Journalist / Editor / Content Creator",
       "Copywriter / Technical Writer"
     ],
-    "courseInterests": ["Languages & Linguistics", "Creative Writing"]
+    "courseInterests": [
+      "Languages & Linguistics",
+      "Creative Writing"
+    ]
   },
   {
     "name": "Bachelor of Arts Humanities with Social Sciences (HL)",
@@ -5696,7 +5861,10 @@
       "Psychologist (Clinical / Educational / Industrial)",
       "Counsellor / Therapist"
     ],
-    "courseInterests": ["Psychology & Mental Health", "Social Sciences"]
+    "courseInterests": [
+      "Psychology & Mental Health",
+      "Social Sciences"
+    ]
   },
   {
     "name": "Bachelor of Arts Humanities with Psychology (FAL)",
@@ -5720,7 +5888,10 @@
       "Psychologist (Clinical / Educational / Industrial)",
       "Counsellor / Therapist"
     ],
-    "courseInterests": ["Psychology & Mental Health", "Social Sciences"]
+    "courseInterests": [
+      "Psychology & Mental Health",
+      "Social Sciences"
+    ]
   },
   {
     "name": "Bachelor of Arts Humanities with History (HL)",
@@ -5745,7 +5916,10 @@
       "Teacher (Primary / Secondary / Subject-Specific)",
       "Journalist / Editor / Content Creator"
     ],
-    "courseInterests": ["History & Heritage", "Research & Science"]
+    "courseInterests": [
+      "History & Heritage",
+      "Research & Science"
+    ]
   },
   {
     "name": "Bachelor of Arts Humanities with History (FAL)",
@@ -5770,7 +5944,10 @@
       "Teacher (Primary / Secondary / Subject-Specific)",
       "Journalist / Editor / Content Creator"
     ],
-    "courseInterests": ["History & Heritage", "Research & Science"]
+    "courseInterests": [
+      "History & Heritage",
+      "Research & Science"
+    ]
   },
   {
     "name": "Bachelor of Arts Humanities with Geography (HL)",
@@ -5795,7 +5972,10 @@
       "Environmental Manager / Analyst",
       "GIS Specialist / Geomatics Engineer"
     ],
-    "courseInterests": ["Environment & Sustainability", "Nature & Outdoors"]
+    "courseInterests": [
+      "Environment & Sustainability",
+      "Nature & Outdoors"
+    ]
   },
   {
     "name": "Bachelor of Arts Humanities with Geography (FAL)",
@@ -5820,7 +6000,10 @@
       "Environmental Manager / Analyst",
       "GIS Specialist / Geomatics Engineer"
     ],
-    "courseInterests": ["Environment & Sustainability", "Nature & Outdoors"]
+    "courseInterests": [
+      "Environment & Sustainability",
+      "Nature & Outdoors"
+    ]
   },
   {
     "name": "Bachelor of Arts Humanities with French (HL)",
@@ -5844,7 +6027,9 @@
       "Translator / Interpreter / Linguist",
       "Foreign Service Officer"
     ],
-    "courseInterests": ["Languages & Linguistics"]
+    "courseInterests": [
+      "Languages & Linguistics"
+    ]
   },
   {
     "name": "Bachelor of Arts Humanities with French (FAL)",
@@ -5868,7 +6053,9 @@
       "Translator / Interpreter / Linguist",
       "Foreign Service Officer"
     ],
-    "courseInterests": ["Languages & Linguistics"]
+    "courseInterests": [
+      "Languages & Linguistics"
+    ]
   },
   {
     "name": "Bachelor of Arts Humanities with German (HL)",
@@ -5892,7 +6079,9 @@
       "Translator / Interpreter / Linguist",
       "Foreign Service Officer"
     ],
-    "courseInterests": ["Languages & Linguistics"]
+    "courseInterests": [
+      "Languages & Linguistics"
+    ]
   },
   {
     "name": "Bachelor of Arts Humanities with German (FAL)",
@@ -5916,7 +6105,9 @@
       "Translator / Interpreter / Linguist",
       "Foreign Service Officer"
     ],
-    "courseInterests": ["Languages & Linguistics"]
+    "courseInterests": [
+      "Languages & Linguistics"
+    ]
   },
   {
     "name": "Bachelor of Arts Humanities with History of Art (HL)",
@@ -5940,7 +6131,11 @@
       "Researcher / Research Mathematician",
       "Set / Exhibition Designer"
     ],
-    "courseInterests": ["Arts & Crafts", "History & Heritage", "Visual Arts"]
+    "courseInterests": [
+      "Arts & Crafts",
+      "History & Heritage",
+      "Visual Arts"
+    ]
   },
   {
     "name": "Bachelor of Arts Humanities with History of Art (FAL)",
@@ -5964,7 +6159,11 @@
       "Researcher / Research Mathematician",
       "Set / Exhibition Designer"
     ],
-    "courseInterests": ["Arts & Crafts", "History & Heritage", "Visual Arts"]
+    "courseInterests": [
+      "Arts & Crafts",
+      "History & Heritage",
+      "Visual Arts"
+    ]
   },
   {
     "name": "Bachelor of Arts Humanities with Politics (HL)",
@@ -5989,7 +6188,10 @@
       "Government / Public Administrator",
       "Foreign Service Officer"
     ],
-    "courseInterests": ["Politics & Governance", "Social Sciences"]
+    "courseInterests": [
+      "Politics & Governance",
+      "Social Sciences"
+    ]
   },
   {
     "name": "Bachelor of Arts Humanities with Politics (FAL)",
@@ -6014,7 +6216,10 @@
       "Government / Public Administrator",
       "Foreign Service Officer"
     ],
-    "courseInterests": ["Politics & Governance", "Social Sciences"]
+    "courseInterests": [
+      "Politics & Governance",
+      "Social Sciences"
+    ]
   },
   {
     "name": "Bachelor of Arts Humanities with Social Anthropology (HL)",
@@ -6038,7 +6243,10 @@
       "Researcher / Research Mathematician",
       "Social Worker / Development Practitioner"
     ],
-    "courseInterests": ["Social Sciences", "History & Heritage"]
+    "courseInterests": [
+      "Social Sciences",
+      "History & Heritage"
+    ]
   },
   {
     "name": "Bachelor of Arts Humanities with Social Anthropology (FAL)",
@@ -6062,7 +6270,10 @@
       "Researcher / Research Mathematician",
       "Social Worker / Development Practitioner"
     ],
-    "courseInterests": ["Social Sciences", "History & Heritage"]
+    "courseInterests": [
+      "Social Sciences",
+      "History & Heritage"
+    ]
   },
   {
     "name": "Bachelor of Arts Humanities with Sociology (HL)",
@@ -6087,7 +6298,10 @@
       "Social Worker / Development Practitioner",
       "Policy Analyst / Researcher"
     ],
-    "courseInterests": ["Social Sciences", "Community Service"]
+    "courseInterests": [
+      "Social Sciences",
+      "Community Service"
+    ]
   },
   {
     "name": "Bachelor of Arts Humanities with Sociology (FAL)",
@@ -6112,7 +6326,10 @@
       "Social Worker / Development Practitioner",
       "Policy Analyst / Researcher"
     ],
-    "courseInterests": ["Social Sciences", "Community Service"]
+    "courseInterests": [
+      "Social Sciences",
+      "Community Service"
+    ]
   },
   {
     "name": "Bachelor of Arts Humanities with Philosophy (HL)",
@@ -6136,7 +6353,10 @@
       "Researcher / Research Mathematician",
       "Policy Analyst / Researcher"
     ],
-    "courseInterests": ["Philosophy & Ethics", "Social Sciences"]
+    "courseInterests": [
+      "Philosophy & Ethics",
+      "Social Sciences"
+    ]
   },
   {
     "name": "Bachelor of Arts Humanities with Philosophy (FAL)",
@@ -6160,7 +6380,10 @@
       "Researcher / Research Mathematician",
       "Policy Analyst / Researcher"
     ],
-    "courseInterests": ["Philosophy & Ethics", "Social Sciences"]
+    "courseInterests": [
+      "Philosophy & Ethics",
+      "Social Sciences"
+    ]
   },
   {
     "name": "Bachelor of Arts Humanities with History and Society (HL)",
@@ -6184,7 +6407,10 @@
       "Researcher / Research Mathematician",
       "Teacher (Primary / Secondary / Subject-Specific)"
     ],
-    "courseInterests": ["History & Heritage", "Social Sciences"]
+    "courseInterests": [
+      "History & Heritage",
+      "Social Sciences"
+    ]
   },
   {
     "name": "Bachelor of Arts Humanities with History and Society (FAL)",
@@ -6208,7 +6434,10 @@
       "Researcher / Research Mathematician",
       "Teacher (Primary / Secondary / Subject-Specific)"
     ],
-    "courseInterests": ["History & Heritage", "Social Sciences"]
+    "courseInterests": [
+      "History & Heritage",
+      "Social Sciences"
+    ]
   },
   {
     "name": "Bachelor of Arts Humanities with Psychology and Society (HL)",
@@ -6232,7 +6461,10 @@
       "Psychologist (Clinical / Educational / Industrial)",
       "Social Worker / Development Practitioner"
     ],
-    "courseInterests": ["Psychology & Mental Health", "Social Sciences"]
+    "courseInterests": [
+      "Psychology & Mental Health",
+      "Social Sciences"
+    ]
   },
   {
     "name": "Bachelor of Arts Humanities with Psychology and Society (FAL)",
@@ -6256,7 +6488,10 @@
       "Psychologist (Clinical / Educational / Industrial)",
       "Social Worker / Development Practitioner"
     ],
-    "courseInterests": ["Psychology & Mental Health", "Social Sciences"]
+    "courseInterests": [
+      "Psychology & Mental Health",
+      "Social Sciences"
+    ]
   },
   {
     "name": "Bachelor of Arts Humanities with Geography and Society (HL)",
@@ -6280,7 +6515,10 @@
       "Geologist / Geographer",
       "Environmental Manager / Analyst"
     ],
-    "courseInterests": ["Environment & Sustainability", "Social Sciences"]
+    "courseInterests": [
+      "Environment & Sustainability",
+      "Social Sciences"
+    ]
   },
   {
     "name": "Bachelor of Arts Humanities with Geography and Society (FAL)",
@@ -6304,7 +6542,10 @@
       "Geologist / Geographer",
       "Environmental Manager / Analyst"
     ],
-    "courseInterests": ["Environment & Sustainability", "Social Sciences"]
+    "courseInterests": [
+      "Environment & Sustainability",
+      "Social Sciences"
+    ]
   },
   {
     "name": "Bachelor of Arts Humanities with Politics and Society (HL)",
@@ -6328,7 +6569,10 @@
       "Policy Analyst / Researcher",
       "Government / Public Administrator"
     ],
-    "courseInterests": ["Politics & Governance", "Social Sciences"]
+    "courseInterests": [
+      "Politics & Governance",
+      "Social Sciences"
+    ]
   },
   {
     "name": "Bachelor of Arts Humanities with Politics and Society (FAL)",
@@ -6352,7 +6596,10 @@
       "Policy Analyst / Researcher",
       "Government / Public Administrator"
     ],
-    "courseInterests": ["Politics & Governance", "Social Sciences"]
+    "courseInterests": [
+      "Politics & Governance",
+      "Social Sciences"
+    ]
   },
   {
     "name": "Bachelor of Social Sciences with Development Studies (HL)",
@@ -6853,7 +7100,10 @@
       "Geologist / Geographer",
       "Environmental Manager / Analyst"
     ],
-    "courseInterests": ["Social Sciences", "Environment & Sustainability"]
+    "courseInterests": [
+      "Social Sciences",
+      "Environment & Sustainability"
+    ]
   },
   {
     "name": "Bachelor of Arts with Sociology and Geography (FAL)",
@@ -6878,7 +7128,10 @@
       "Geologist / Geographer",
       "Environmental Manager / Analyst"
     ],
-    "courseInterests": ["Social Sciences", "Environment & Sustainability"]
+    "courseInterests": [
+      "Social Sciences",
+      "Environment & Sustainability"
+    ]
   },
   {
     "name": "Bachelor of Arts with Sociology and Labour Relations Management (HL)",
@@ -6903,7 +7156,10 @@
       "HR Manager / Consultant",
       "Researcher / Research Mathematician"
     ],
-    "courseInterests": ["Social Sciences", "Leadership & Management"]
+    "courseInterests": [
+      "Social Sciences",
+      "Leadership & Management"
+    ]
   },
   {
     "name": "Bachelor of Arts with Sociology and Labour Relations Management (FAL)",
@@ -6928,7 +7184,10 @@
       "HR Manager / Consultant",
       "Researcher / Research Mathematician"
     ],
-    "courseInterests": ["Social Sciences", "Leadership & Management"]
+    "courseInterests": [
+      "Social Sciences",
+      "Leadership & Management"
+    ]
   },
   {
     "name": "Bachelor of Arts in Behavioural Sciences with Sociology and Psychology (HL)",
@@ -6953,7 +7212,10 @@
       "Social Worker / Development Practitioner",
       "Counsellor / Therapist"
     ],
-    "courseInterests": ["Psychology & Mental Health", "Social Sciences"]
+    "courseInterests": [
+      "Psychology & Mental Health",
+      "Social Sciences"
+    ]
   },
   {
     "name": "Bachelor of Arts in Behavioural Sciences with Sociology and Psychology (FAL)",
@@ -6978,7 +7240,10 @@
       "Social Worker / Development Practitioner",
       "Counsellor / Therapist"
     ],
-    "courseInterests": ["Psychology & Mental Health", "Social Sciences"]
+    "courseInterests": [
+      "Psychology & Mental Health",
+      "Social Sciences"
+    ]
   },
   {
     "name": "Bachelor of Education in Early Childhood Care and Education",
@@ -7032,7 +7297,10 @@
       "Early Childhood Educator",
       "Curriculum Developer"
     ],
-    "courseInterests": ["Education & Teaching", "Community Service"]
+    "courseInterests": [
+      "Education & Teaching",
+      "Community Service"
+    ]
   },
   {
     "name": "Bachelor of Education in Intermediate Phase with Mathematics, Science and Technology",
@@ -7091,7 +7359,10 @@
       "Teacher (Primary / Secondary / Subject-Specific)",
       "Curriculum Developer"
     ],
-    "courseInterests": ["Education & Teaching", "Social Sciences"]
+    "courseInterests": [
+      "Education & Teaching",
+      "Social Sciences"
+    ]
   },
   {
     "name": "Bachelor of Education in Senior and Further Education and Training with Economics",
@@ -7122,7 +7393,10 @@
       "Curriculum Developer",
       "Education Specialist / School Principal"
     ],
-    "courseInterests": ["Education & Teaching", "Business & Entrepreneurship"]
+    "courseInterests": [
+      "Education & Teaching",
+      "Business & Entrepreneurship"
+    ]
   },
   {
     "name": "Bachelor of Education in Senior and Further Education and Training with History",
@@ -7153,7 +7427,10 @@
       "Curriculum Developer",
       "Education Specialist / School Principal"
     ],
-    "courseInterests": ["Education & Teaching", "History & Heritage"]
+    "courseInterests": [
+      "Education & Teaching",
+      "History & Heritage"
+    ]
   },
   {
     "name": "Bachelor of Education in Senior and Further Education and Training with Business Studies",
@@ -7184,7 +7461,10 @@
       "Curriculum Developer",
       "Education Specialist / School Principal"
     ],
-    "courseInterests": ["Education & Teaching", "Business & Entrepreneurship"]
+    "courseInterests": [
+      "Education & Teaching",
+      "Business & Entrepreneurship"
+    ]
   },
   {
     "name": "Bachelor of Education in Senior and Further Education and Training with Geography",
@@ -7215,7 +7495,10 @@
       "Curriculum Developer",
       "Education Specialist / School Principal"
     ],
-    "courseInterests": ["Education & Teaching", "Business & Entrepreneurship"]
+    "courseInterests": [
+      "Education & Teaching",
+      "Business & Entrepreneurship"
+    ]
   },
   {
     "name": "Bachelor of Education in Senior and Further Education and Training with English",
@@ -7280,7 +7563,11 @@
       "Teacher (Primary / Secondary / Subject-Specific)",
       "Curriculum Developer"
     ],
-    "courseInterests": ["Education & Teaching", "Physics", "Chemistry"]
+    "courseInterests": [
+      "Education & Teaching",
+      "Physics",
+      "Chemistry"
+    ]
   },
   {
     "name": "Bachelor of Education in Senior and Further Education and Training with Accounting",
@@ -7310,7 +7597,10 @@
       "Teacher (Primary / Secondary / Subject-Specific)",
       "Curriculum Developer"
     ],
-    "courseInterests": ["Education & Teaching", "Economics & Finance"]
+    "courseInterests": [
+      "Education & Teaching",
+      "Economics & Finance"
+    ]
   },
   {
     "name": "Bachelor of Education in Senior and Further Education and Training with Mathematics",
@@ -7340,7 +7630,10 @@
       "Teacher (Primary / Secondary / Subject-Specific)",
       "Curriculum Developer"
     ],
-    "courseInterests": ["Education & Teaching", "Mathematics"]
+    "courseInterests": [
+      "Education & Teaching",
+      "Mathematics"
+    ]
   },
   {
     "name": "Bachelor of Education in Senior and Further Education and Training with Afrikaans",
@@ -7365,7 +7658,10 @@
       "Curriculum Developer",
       "Translator / Interpreter / Linguist"
     ],
-    "courseInterests": ["Education & Teaching", "Languages & Linguistics"]
+    "courseInterests": [
+      "Education & Teaching",
+      "Languages & Linguistics"
+    ]
   },
   {
     "name": "Bachelor of Education in Senior and Further Education and Training with Life Sciences",
@@ -7395,7 +7691,10 @@
       "Teacher (Primary / Secondary / Subject-Specific)",
       "Curriculum Developer"
     ],
-    "courseInterests": ["Education & Teaching", "Biology & Life Sciences"]
+    "courseInterests": [
+      "Education & Teaching",
+      "Biology & Life Sciences"
+    ]
   },
   {
     "name": "Bachelor of Education in Senior and Further Education and Training with Life Orientation",
@@ -7425,7 +7724,10 @@
       "Teacher (Primary / Secondary / Subject-Specific)",
       "Curriculum Developer"
     ],
-    "courseInterests": ["Education & Teaching", "Health & Wellness"]
+    "courseInterests": [
+      "Education & Teaching",
+      "Health & Wellness"
+    ]
   },
   {
     "name": "Bachelor of Education in Senior and Further Education and Training with Engineering, Graphics and Design",
@@ -7477,7 +7779,10 @@
       "Teacher (Primary / Secondary / Subject-Specific)",
       "IT Manager / Support Specialist"
     ],
-    "courseInterests": ["Education & Teaching", "Computer Programming"]
+    "courseInterests": [
+      "Education & Teaching",
+      "Computer Programming"
+    ]
   },
   {
     "name": "Bachelor of Education in Senior and Further Education and Training with Sesotho",
@@ -7501,7 +7806,10 @@
       "Teacher (Primary / Secondary / Subject-Specific)",
       "Translator / Interpreter / Linguist"
     ],
-    "courseInterests": ["Education & Teaching", "Languages & Linguistics"]
+    "courseInterests": [
+      "Education & Teaching",
+      "Languages & Linguistics"
+    ]
   },
   {
     "name": "Bachelor of Education in Senior and Further Education and Training with Mechanical Technology",
@@ -7627,7 +7935,10 @@
       "Teacher (Primary / Secondary / Subject-Specific)",
       "Translator / Interpreter / Linguist"
     ],
-    "courseInterests": ["Education & Teaching", "Languages & Linguistics"]
+    "courseInterests": [
+      "Education & Teaching",
+      "Languages & Linguistics"
+    ]
   },
   {
     "name": "Bachelor of Education in Senior and Further Education and Training with Information Technology",
@@ -7652,7 +7963,10 @@
       "IT Manager / Support Specialist",
       "Software Developer / Engineer"
     ],
-    "courseInterests": ["Education & Teaching", "Computer Programming"]
+    "courseInterests": [
+      "Education & Teaching",
+      "Computer Programming"
+    ]
   },
   {
     "name": "Bachelor of Education in Senior and Further Education and Training with Art",
@@ -7676,7 +7990,11 @@
       "Teacher (Primary / Secondary / Subject-Specific)",
       "Graphic / Visual Designer"
     ],
-    "courseInterests": ["Education & Teaching", "Visual Arts", "Arts & Crafts"]
+    "courseInterests": [
+      "Education & Teaching",
+      "Visual Arts",
+      "Arts & Crafts"
+    ]
   },
   {
     "name": "Bachelor of Education in Senior and Further Education and Training with Mathematical Literacy",
@@ -7712,7 +8030,10 @@
       "Teacher (Primary / Secondary / Subject-Specific)",
       "Curriculum Developer"
     ],
-    "courseInterests": ["Education & Teaching", "Mathematics"]
+    "courseInterests": [
+      "Education & Teaching",
+      "Mathematics"
+    ]
   },
   {
     "name": "Bachelor of Engineering in Chemical Engineering (HL)",
@@ -7995,7 +8316,11 @@
       "Industrial / Manufacturing Engineer",
       "Energy Engineer"
     ],
-    "courseInterests": ["Engineering & Technology", "Mathematics", "Physics"]
+    "courseInterests": [
+      "Engineering & Technology",
+      "Mathematics",
+      "Physics"
+    ]
   },
   {
     "name": "Bachelor of Engineering in Mechanical Engineering (FAL)",
@@ -8032,7 +8357,11 @@
       "Industrial / Manufacturing Engineer",
       "Energy Engineer"
     ],
-    "courseInterests": ["Engineering & Technology", "Mathematics", "Physics"]
+    "courseInterests": [
+      "Engineering & Technology",
+      "Mathematics",
+      "Physics"
+    ]
   },
   {
     "name": "Bachelor of Engineering in Industrial Engineering (HL)",

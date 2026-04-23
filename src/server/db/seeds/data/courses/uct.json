@@ -1004,7 +1004,7 @@
     "name": "Higher Certificate in Disability Practice",
     "description": "NBT Upper Intermediate to Proficient for AL & QL; NSC or approved HEQSF Level 4 qualification required",
     "yearOfStudy": "1",
-    "minimumAPS": "",
+    "minimumAPS": "15",
     "programType": "Undergraduate",
     "NQFLevel": "5",
     "qualificationType": "Higher Certificate",
@@ -1344,7 +1344,7 @@
     "name": "Diploma in Theatre & Performance",
     "description": "NSC endorsed for diploma study; NBT AL Intermediate; English HL 50% / FAL 60%; Audition required",
     "yearOfStudy": "3",
-    "minimumAPS": "",
+    "minimumAPS": "19",
     "programType": "Undergraduate",
     "NQFLevel": "6",
     "qualificationType": "Diploma",
@@ -1385,7 +1385,7 @@
     "name": "Diploma in Music Performance",
     "description": "NSC endorsed for diploma study; NBT AL Intermediate; English HL 50% / FAL 60%; Audition and music theory test required",
     "yearOfStudy": "3",
-    "minimumAPS": "",
+    "minimumAPS": "19",
     "programType": "Undergraduate",
     "NQFLevel": "6",
     "qualificationType": "Diploma",
@@ -1426,7 +1426,7 @@
     "name": "Higher Certificate in Adult and Community Education and Training (ACET)",
     "description": "NSC or Level 4 National Certificate (Vocational); at least 2 years practitioner experience preferred; NBT AL Upper Intermediate to Proficient",
     "yearOfStudy": "1",
-    "minimumAPS": "",
+    "minimumAPS": "15",
     "programType": "Undergraduate",
     "NQFLevel": "5",
     "qualificationType": "Higher Certificate",
@@ -1464,7 +1464,7 @@
     ]
   },
   {
-    "name": "Bachelor of Laws (LLB) \u2013 Undergraduate (4-year)",
+    "name": "Bachelor of Laws (LLB) – Undergraduate (4-year)",
     "description": "Guaranteed FPS 500+; NBT Proficient AL; NBT Intermediate QL; English HL 50% / FAL 60%; Maximum 10 international applicants",
     "yearOfStudy": "4",
     "minimumAPS": "470",
@@ -1477,14 +1477,14 @@
       {
         "minimumRequiredMark": "50",
         "isRequired": true,
-        "courseName": "Bachelor of Laws (LLB) \u2013 Undergraduate (4-year)",
+        "courseName": "Bachelor of Laws (LLB) – Undergraduate (4-year)",
         "subject": "English HL",
         "notes": "Home Language"
       },
       {
         "minimumRequiredMark": "60",
         "isRequired": true,
-        "courseName": "Bachelor of Laws (LLB) \u2013 Undergraduate (4-year)",
+        "courseName": "Bachelor of Laws (LLB) – Undergraduate (4-year)",
         "subject": "English FAL",
         "notes": "First Additional Language"
       }

@@ -23,7 +23,9 @@
         "subject": "Mathematics"
       }
     ],
-    "courseCareers": ["Architect / Landscape Architect"],
+    "courseCareers": [
+      "Architect / Landscape Architect"
+    ],
     "courseInterests": [
       "Construction & Building",
       "Engineering & Technology",
@@ -144,7 +146,9 @@
         "subject": "Mathematical Literacy"
       }
     ],
-    "courseCareers": ["Industrial / Product Designer"],
+    "courseCareers": [
+      "Industrial / Product Designer"
+    ],
     "courseInterests": [
       "Engineering & Technology",
       "Manufacturing & Production",
@@ -181,7 +185,9 @@
         "subject": "Mathematical Literacy"
       }
     ],
-    "courseCareers": ["Interior / Spatial Designer"],
+    "courseCareers": [
+      "Interior / Spatial Designer"
+    ],
     "courseInterests": [
       "Construction & Building",
       "Visual Arts",
@@ -222,7 +228,11 @@
       "Fashion Designer / Stylist",
       "Textile / Clothing Technologist"
     ],
-    "courseInterests": ["Fashion & Textiles", "Visual Arts", "Arts & Crafts"]
+    "courseInterests": [
+      "Fashion & Textiles",
+      "Visual Arts",
+      "Arts & Crafts"
+    ]
   },
   {
     "name": "BA Visual Art",
@@ -254,8 +264,15 @@
         "subject": "Mathematical Literacy"
       }
     ],
-    "courseCareers": ["Graphic / Visual Designer", "Set / Exhibition Designer"],
-    "courseInterests": ["Visual Arts", "Arts & Crafts", "Photography"]
+    "courseCareers": [
+      "Graphic / Visual Designer",
+      "Set / Exhibition Designer"
+    ],
+    "courseInterests": [
+      "Visual Arts",
+      "Arts & Crafts",
+      "Photography"
+    ]
   },
   {
     "name": "Diploma Architecture",
@@ -281,8 +298,13 @@
         "subject": "Mathematics"
       }
     ],
-    "courseCareers": ["Architect / Landscape Architect"],
-    "courseInterests": ["Construction & Building", "Engineering & Technology"]
+    "courseCareers": [
+      "Architect / Landscape Architect"
+    ],
+    "courseInterests": [
+      "Construction & Building",
+      "Engineering & Technology"
+    ]
   },
   {
     "name": "Diploma Fashion Production",
@@ -318,7 +340,10 @@
       "Fashion Designer / Stylist",
       "Textile / Clothing Technologist"
     ],
-    "courseInterests": ["Fashion & Textiles", "Manufacturing & Production"]
+    "courseInterests": [
+      "Fashion & Textiles",
+      "Manufacturing & Production"
+    ]
   },
   {
     "name": "Diploma Jewellery Design and Manufacture",
@@ -350,7 +375,9 @@
         "subject": "Mathematical Literacy"
       }
     ],
-    "courseCareers": ["Jewellery Designer / Manufacturer"],
+    "courseCareers": [
+      "Jewellery Designer / Manufacturer"
+    ],
     "courseInterests": [
       "Arts & Crafts",
       "Manufacturing & Production",
@@ -381,7 +408,9 @@
         "subject": "Mathematics"
       }
     ],
-    "courseCareers": ["Accountant / Chartered Accountant"],
+    "courseCareers": [
+      "Accountant / Chartered Accountant"
+    ],
     "courseInterests": [
       "Economics & Finance",
       "Business & Entrepreneurship",
@@ -418,7 +447,9 @@
         "subject": "Mathematical Literacy"
       }
     ],
-    "courseCareers": ["Hospitality / Hotel Manager"],
+    "courseCareers": [
+      "Hospitality / Hotel Manager"
+    ],
     "courseInterests": [
       "Hospitality & Tourism",
       "Business & Entrepreneurship",
@@ -861,7 +892,11 @@
       "Social Media Strategist",
       "Media Planner / Liaison"
     ],
-    "courseInterests": ["Business & Entrepreneurship", "Communication", "Media"]
+    "courseInterests": [
+      "Business & Entrepreneurship",
+      "Communication",
+      "Media"
+    ]
   },
   {
     "name": "BCom Transport and Logistics Management",
@@ -1090,8 +1125,14 @@
         "subject": "Mathematical Literacy"
       }
     ],
-    "courseCareers": ["Accountant / Chartered Accountant", "Tax Consultant"],
-    "courseInterests": ["Economics & Finance", "Mathematics"]
+    "courseCareers": [
+      "Accountant / Chartered Accountant",
+      "Tax Consultant"
+    ],
+    "courseInterests": [
+      "Economics & Finance",
+      "Mathematics"
+    ]
   },
   {
     "name": "Diploma Business Information Technology",
@@ -1127,7 +1168,10 @@
       "IT Manager / Support Specialist",
       "Software Developer / Engineer"
     ],
-    "courseInterests": ["Computer Programming", "Business & Entrepreneurship"]
+    "courseInterests": [
+      "Computer Programming",
+      "Business & Entrepreneurship"
+    ]
   },
   {
     "name": "Diploma Financial Services Operations",
@@ -1159,8 +1203,14 @@
         "subject": "Mathematical Literacy"
       }
     ],
-    "courseCareers": ["Financial Analyst / Manager", "Risk Manager"],
-    "courseInterests": ["Economics & Finance", "Business & Entrepreneurship"]
+    "courseCareers": [
+      "Financial Analyst / Manager",
+      "Risk Manager"
+    ],
+    "courseInterests": [
+      "Economics & Finance",
+      "Business & Entrepreneurship"
+    ]
   },
   {
     "name": "Diploma Food and Beverage Operations",
@@ -1192,8 +1242,14 @@
         "subject": "Mathematical Literacy"
       }
     ],
-    "courseCareers": ["Hospitality / Hotel Manager", "Event Manager"],
-    "courseInterests": ["Hospitality & Tourism", "Culinary Arts"]
+    "courseCareers": [
+      "Hospitality / Hotel Manager",
+      "Event Manager"
+    ],
+    "courseInterests": [
+      "Hospitality & Tourism",
+      "Culinary Arts"
+    ]
   },
   {
     "name": "Diploma Logistics",
@@ -1268,7 +1324,11 @@
       "Marketing Manager / Strategist",
       "Social Media Strategist"
     ],
-    "courseInterests": ["Business & Entrepreneurship", "Communication", "Media"]
+    "courseInterests": [
+      "Business & Entrepreneurship",
+      "Communication",
+      "Media"
+    ]
   },
   {
     "name": "Diploma People Management",
@@ -1341,7 +1401,10 @@
         "subject": "Mathematical Literacy"
       }
     ],
-    "courseCareers": ["Retail Manager", "Marketing Manager / Strategist"],
+    "courseCareers": [
+      "Retail Manager",
+      "Marketing Manager / Strategist"
+    ],
     "courseInterests": [
       "Business & Entrepreneurship",
       "Leadership & Management"
@@ -1420,7 +1483,10 @@
       "Tourism Manager / Consultant",
       "Travel Agent / Tour Operator"
     ],
-    "courseInterests": ["Hospitality & Tourism", "Business & Entrepreneurship"]
+    "courseInterests": [
+      "Hospitality & Tourism",
+      "Business & Entrepreneurship"
+    ]
   },
   {
     "name": "Diploma Transportation Management",
@@ -1525,8 +1591,14 @@
         "subject": "Mathematical Literacy"
       }
     ],
-    "courseCareers": ["HR Manager / Consultant", "Recruitment Specialist"],
-    "courseInterests": ["Leadership & Management", "Psychology & Mental Health"]
+    "courseCareers": [
+      "HR Manager / Consultant",
+      "Recruitment Specialist"
+    ],
+    "courseInterests": [
+      "Leadership & Management",
+      "Psychology & Mental Health"
+    ]
   },
   {
     "name": "BEd Foundation Phase Teaching (Grade R-3)",
@@ -1562,7 +1634,10 @@
       "Teacher (Primary / Secondary / Subject-Specific)",
       "Early Childhood Educator"
     ],
-    "courseInterests": ["Education & Teaching", "Community Service"]
+    "courseInterests": [
+      "Education & Teaching",
+      "Community Service"
+    ]
   },
   {
     "name": "BEd Intermediate Phase Teaching (Grade 4-7)",
@@ -1594,8 +1669,13 @@
         "subject": "Mathematical Literacy"
       }
     ],
-    "courseCareers": ["Teacher (Primary / Secondary / Subject-Specific)"],
-    "courseInterests": ["Education & Teaching", "Community Service"]
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Community Service"
+    ]
   },
   {
     "name": "BEd Senior Phase & FET Teaching - Accounting",
@@ -1621,8 +1701,13 @@
         "subject": "Mathematics"
       }
     ],
-    "courseCareers": ["Teacher (Primary / Secondary / Subject-Specific)"],
-    "courseInterests": ["Education & Teaching", "Economics & Finance"]
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Economics & Finance"
+    ]
   },
   {
     "name": "BEd Senior Phase & FET Teaching - Mathematics",
@@ -1648,8 +1733,13 @@
         "subject": "Mathematics"
       }
     ],
-    "courseCareers": ["Teacher (Primary / Secondary / Subject-Specific)"],
-    "courseInterests": ["Education & Teaching", "Mathematics"]
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Mathematics"
+    ]
   },
   {
     "name": "BEd Senior Phase & FET Teaching - Physical Science",
@@ -1681,8 +1771,14 @@
         "subject": "Physical Sciences"
       }
     ],
-    "courseCareers": ["Teacher (Primary / Secondary / Subject-Specific)"],
-    "courseInterests": ["Education & Teaching", "Physics", "Chemistry"]
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Physics",
+      "Chemistry"
+    ]
   },
   {
     "name": "BEd Senior Phase & FET Teaching - Life Sciences",
@@ -1714,8 +1810,13 @@
         "subject": "Life Sciences"
       }
     ],
-    "courseCareers": ["Teacher (Primary / Secondary / Subject-Specific)"],
-    "courseInterests": ["Education & Teaching", "Biology & Life Sciences"]
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Biology & Life Sciences"
+    ]
   },
   {
     "name": "BEd Senior Phase & FET Teaching - Geography",
@@ -1747,8 +1848,13 @@
         "subject": "Geography"
       }
     ],
-    "courseCareers": ["Teacher (Primary / Secondary / Subject-Specific)"],
-    "courseInterests": ["Education & Teaching", "Environment & Sustainability"]
+    "courseCareers": [
+      "Teacher (Primary / Secondary / Subject-Specific)"
+    ],
+    "courseInterests": [
+      "Education & Teaching",
+      "Environment & Sustainability"
+    ]
   },
   {
     "name": "BEng Civil Engineering",
@@ -1780,7 +1886,9 @@
         "subject": "Physical Sciences"
       }
     ],
-    "courseCareers": ["Civil / Structural Engineer"],
+    "courseCareers": [
+      "Civil / Structural Engineer"
+    ],
     "courseInterests": [
       "Engineering & Technology",
       "Construction & Building",
@@ -1821,7 +1929,11 @@
       "Electrical / Electronics Engineer",
       "Robotics / Control Systems Engineer"
     ],
-    "courseInterests": ["Engineering & Technology", "Electronics", "Physics"]
+    "courseInterests": [
+      "Engineering & Technology",
+      "Electronics",
+      "Physics"
+    ]
   },
   {
     "name": "BEng Mechanical Engineering",
@@ -1853,7 +1965,9 @@
         "subject": "Physical Sciences"
       }
     ],
-    "courseCareers": ["Mechanical Engineer"],
+    "courseCareers": [
+      "Mechanical Engineer"
+    ],
     "courseInterests": [
       "Engineering & Technology",
       "Manufacturing & Production",
@@ -1890,7 +2004,9 @@
         "subject": "Physical Sciences"
       }
     ],
-    "courseCareers": ["Chemical Engineer"],
+    "courseCareers": [
+      "Chemical Engineer"
+    ],
     "courseInterests": [
       "Chemistry",
       "Engineering & Technology",
@@ -1927,8 +2043,13 @@
         "subject": "Physical Sciences"
       }
     ],
-    "courseCareers": ["Civil / Structural Engineer"],
-    "courseInterests": ["Engineering & Technology", "Construction & Building"]
+    "courseCareers": [
+      "Civil / Structural Engineer"
+    ],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Construction & Building"
+    ]
   },
   {
     "name": "BEngTech Electrical Engineering",
@@ -1960,8 +2081,13 @@
         "subject": "Physical Sciences"
       }
     ],
-    "courseCareers": ["Electrical / Electronics Engineer"],
-    "courseInterests": ["Engineering & Technology", "Electronics"]
+    "courseCareers": [
+      "Electrical / Electronics Engineer"
+    ],
+    "courseInterests": [
+      "Engineering & Technology",
+      "Electronics"
+    ]
   },
   {
     "name": "BEngTech Industrial Engineering",
@@ -1993,7 +2119,9 @@
         "subject": "Physical Sciences"
       }
     ],
-    "courseCareers": ["Industrial / Manufacturing Engineer"],
+    "courseCareers": [
+      "Industrial / Manufacturing Engineer"
+    ],
     "courseInterests": [
       "Engineering & Technology",
       "Manufacturing & Production"
@@ -2029,7 +2157,9 @@
         "subject": "Physical Sciences"
       }
     ],
-    "courseCareers": ["Mechanical Engineer"],
+    "courseCareers": [
+      "Mechanical Engineer"
+    ],
     "courseInterests": [
       "Engineering & Technology",
       "Manufacturing & Production"
@@ -2065,7 +2195,9 @@
         "subject": "Physical Sciences"
       }
     ],
-    "courseCareers": ["Mining / Geotechnical Engineer"],
+    "courseCareers": [
+      "Mining / Geotechnical Engineer"
+    ],
     "courseInterests": [
       "Engineering & Technology",
       "Environment & Sustainability"
@@ -2101,7 +2233,10 @@
         "subject": "Physical Sciences"
       }
     ],
-    "courseCareers": ["Materials Scientist", "Mining / Geotechnical Engineer"],
+    "courseCareers": [
+      "Materials Scientist",
+      "Mining / Geotechnical Engineer"
+    ],
     "courseInterests": [
       "Chemistry",
       "Engineering & Technology",
@@ -2138,8 +2273,13 @@
         "subject": "Physical Sciences"
       }
     ],
-    "courseCareers": ["Materials Scientist"],
-    "courseInterests": ["Chemistry", "Engineering & Technology"]
+    "courseCareers": [
+      "Materials Scientist"
+    ],
+    "courseInterests": [
+      "Chemistry",
+      "Engineering & Technology"
+    ]
   },
   {
     "name": "Bachelor of Mine Surveying",
@@ -2175,7 +2315,10 @@
       "Mine Surveyor / Survey Technologist",
       "GIS Specialist / Geomatics Engineer"
     ],
-    "courseInterests": ["Engineering & Technology", "Mathematics"]
+    "courseInterests": [
+      "Engineering & Technology",
+      "Mathematics"
+    ]
   },
   {
     "name": "BSc Construction",
@@ -2207,8 +2350,13 @@
         "subject": "Physical Sciences"
       }
     ],
-    "courseCareers": ["Quantity Surveyor / Cost Estimator"],
-    "courseInterests": ["Construction & Building", "Engineering & Technology"]
+    "courseCareers": [
+      "Quantity Surveyor / Cost Estimator"
+    ],
+    "courseInterests": [
+      "Construction & Building",
+      "Engineering & Technology"
+    ]
   },
   {
     "name": "Bachelor of Urban and Regional Planning",
@@ -2240,7 +2388,9 @@
         "subject": "Geography"
       }
     ],
-    "courseCareers": ["Urban / Town / Regional Planner"],
+    "courseCareers": [
+      "Urban / Town / Regional Planner"
+    ],
     "courseInterests": [
       "Urban Planning",
       "Environment & Sustainability",
@@ -2277,8 +2427,14 @@
         "subject": "Mathematical Literacy"
       }
     ],
-    "courseCareers": ["Operations Manager", "Management Consultant"],
-    "courseInterests": ["Leadership & Management", "Engineering & Technology"]
+    "courseCareers": [
+      "Operations Manager",
+      "Management Consultant"
+    ],
+    "courseInterests": [
+      "Leadership & Management",
+      "Engineering & Technology"
+    ]
   },
   {
     "name": "Diploma Operations Management",
@@ -2310,8 +2466,13 @@
         "subject": "Mathematical Literacy"
       }
     ],
-    "courseCareers": ["Operations Manager"],
-    "courseInterests": ["Leadership & Management", "Engineering & Technology"]
+    "courseCareers": [
+      "Operations Manager"
+    ],
+    "courseInterests": [
+      "Leadership & Management",
+      "Engineering & Technology"
+    ]
   },
   {
     "name": "Bachelor of Biokinetics",
@@ -2389,7 +2550,9 @@
         "subject": "Life Sciences"
       }
     ],
-    "courseCareers": ["Radiographer / Medical Imaging Specialist"],
+    "courseCareers": [
+      "Radiographer / Medical Imaging Specialist"
+    ],
     "courseInterests": [
       "Medicine & Healthcare",
       "Physics",
@@ -2432,7 +2595,9 @@
         "subject": "Life Sciences"
       }
     ],
-    "courseCareers": ["Radiographer / Medical Imaging Specialist"],
+    "courseCareers": [
+      "Radiographer / Medical Imaging Specialist"
+    ],
     "courseInterests": [
       "Medicine & Healthcare",
       "Physics",
@@ -2475,8 +2640,13 @@
         "subject": "Life Sciences"
       }
     ],
-    "courseCareers": ["Radiographer / Medical Imaging Specialist"],
-    "courseInterests": ["Medicine & Healthcare", "Physics"]
+    "courseCareers": [
+      "Radiographer / Medical Imaging Specialist"
+    ],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Physics"
+    ]
   },
   {
     "name": "Bachelor Radiation Therapy",
@@ -2514,8 +2684,13 @@
         "subject": "Life Sciences"
       }
     ],
-    "courseCareers": ["Radiographer / Medical Imaging Specialist"],
-    "courseInterests": ["Medicine & Healthcare", "Physics"]
+    "courseCareers": [
+      "Radiographer / Medical Imaging Specialist"
+    ],
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Physics"
+    ]
   },
   {
     "name": "BHSc Chiropractic",
@@ -2601,7 +2776,10 @@
     "courseCareers": [
       "Allied Health Practitioner (Chiropractor, Podiatrist, Homeopath, etc.)"
     ],
-    "courseInterests": ["Medicine & Healthcare", "Health & Wellness"]
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Health & Wellness"
+    ]
   },
   {
     "name": "BHSc Emergency Medical Care",
@@ -2639,7 +2817,9 @@
         "subject": "Life Sciences"
       }
     ],
-    "courseCareers": ["Paramedic / Emergency Care Practitioner"],
+    "courseCareers": [
+      "Paramedic / Emergency Care Practitioner"
+    ],
     "courseInterests": [
       "Medicine & Healthcare",
       "Health & Wellness",
@@ -2682,7 +2862,9 @@
         "subject": "Life Sciences"
       }
     ],
-    "courseCareers": ["Laboratory Scientist"],
+    "courseCareers": [
+      "Laboratory Scientist"
+    ],
     "courseInterests": [
       "Biology & Life Sciences",
       "Chemistry",
@@ -2728,7 +2910,10 @@
     "courseCareers": [
       "Allied Health Practitioner (Chiropractor, Podiatrist, Homeopath, etc.)"
     ],
-    "courseInterests": ["Medicine & Healthcare", "Health & Wellness"]
+    "courseInterests": [
+      "Medicine & Healthcare",
+      "Health & Wellness"
+    ]
   },
   {
     "name": "Bachelor of Nursing",
@@ -2766,7 +2951,9 @@
         "subject": "Life Sciences"
       }
     ],
-    "courseCareers": ["Nurse / Midwife"],
+    "courseCareers": [
+      "Nurse / Midwife"
+    ],
     "courseInterests": [
       "Nursing & Caregiving",
       "Medicine & Healthcare",
@@ -2809,7 +2996,9 @@
         "subject": "Life Sciences"
       }
     ],
-    "courseCareers": ["Optometrist"],
+    "courseCareers": [
+      "Optometrist"
+    ],
     "courseInterests": [
       "Medicine & Healthcare",
       "Biology & Life Sciences",
@@ -2938,7 +3127,9 @@
         "subject": "Mathematics"
       }
     ],
-    "courseCareers": ["Sports Scientist / Coach / Manager"],
+    "courseCareers": [
+      "Sports Scientist / Coach / Manager"
+    ],
     "courseInterests": [
       "Sports & Recreation",
       "Business & Entrepreneurship",
@@ -2975,8 +3166,14 @@
         "subject": "Mathematical Literacy"
       }
     ],
-    "courseCareers": ["Sports Scientist / Coach / Manager", "Event Manager"],
-    "courseInterests": ["Sports & Recreation", "Business & Entrepreneurship"]
+    "courseCareers": [
+      "Sports Scientist / Coach / Manager",
+      "Event Manager"
+    ],
+    "courseInterests": [
+      "Sports & Recreation",
+      "Business & Entrepreneurship"
+    ]
   },
   {
     "name": "Bachelor of Social Work",
@@ -3179,7 +3376,11 @@
       "Public Relations Officer / Spokesperson",
       "Social Media Strategist"
     ],
-    "courseInterests": ["Communication", "Media", "Business & Entrepreneurship"]
+    "courseInterests": [
+      "Communication",
+      "Media",
+      "Business & Entrepreneurship"
+    ]
   },
   {
     "name": "Diploma Public Relations and Communication",
@@ -3203,7 +3404,11 @@
       "Public Relations Officer / Spokesperson",
       "Marketing Manager / Strategist"
     ],
-    "courseInterests": ["Communication", "Media", "Business & Entrepreneurship"]
+    "courseInterests": [
+      "Communication",
+      "Media",
+      "Business & Entrepreneurship"
+    ]
   },
   {
     "name": "BA (Law)",
@@ -3531,7 +3736,11 @@
       "Computer Scientist / Programmer",
       "Researcher / Research Mathematician"
     ],
-    "courseInterests": ["Mathematics", "Computer Programming", "Physics"]
+    "courseInterests": [
+      "Mathematics",
+      "Computer Programming",
+      "Physics"
+    ]
   },
   {
     "name": "BSc Chemistry and Physics",
@@ -3568,7 +3777,11 @@
       "Physicist / Astronomer",
       "Laboratory Scientist"
     ],
-    "courseInterests": ["Chemistry", "Physics", "Research & Science"]
+    "courseInterests": [
+      "Chemistry",
+      "Physics",
+      "Research & Science"
+    ]
   },
   {
     "name": "BSc Botany and Zoology",
@@ -3733,8 +3946,14 @@
         "subject": "Physical Sciences"
       }
     ],
-    "courseCareers": ["Chemist / Analytical Chemist", "Laboratory Scientist"],
-    "courseInterests": ["Chemistry", "Research & Science"]
+    "courseCareers": [
+      "Chemist / Analytical Chemist",
+      "Laboratory Scientist"
+    ],
+    "courseInterests": [
+      "Chemistry",
+      "Research & Science"
+    ]
   },
   {
     "name": "Diploma Biotechnology (Extended)",
@@ -3818,7 +4037,9 @@
         "subject": "Life Sciences"
       }
     ],
-    "courseCareers": ["Food Scientist / Technologist"],
+    "courseCareers": [
+      "Food Scientist / Technologist"
+    ],
     "courseInterests": [
       "Culinary Arts",
       "Biology & Life Sciences",

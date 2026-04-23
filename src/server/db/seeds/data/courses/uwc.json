@@ -2497,7 +2497,11 @@
       "Actuary / Actuarial Analyst",
       "Financial Analyst / Manager"
     ],
-    "courseInterests": ["Mathematics", "Data & Analytics", "Research & Science"]
+    "courseInterests": [
+      "Mathematics",
+      "Data & Analytics",
+      "Research & Science"
+    ]
   },
   {
     "name": "BSc Mathematical & Statistical Sciences (FAL)",
@@ -2553,7 +2557,11 @@
       "Actuary / Actuarial Analyst",
       "Financial Analyst / Manager"
     ],
-    "courseInterests": ["Mathematics", "Data & Analytics", "Research & Science"]
+    "courseInterests": [
+      "Mathematics",
+      "Data & Analytics",
+      "Research & Science"
+    ]
   },
   {
     "name": "BSc Computer Science (HL)",

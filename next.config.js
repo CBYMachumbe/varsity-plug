@@ -9,6 +9,7 @@ const config = {
   compiler: {
     styledComponents: true,
   },
+  serverExternalPackages: ["geoip-lite"],
 };
 
 export default config;

@@ -62,22 +62,29 @@ export const authOptions: NextAuthOptions = {
       }
       if (user) {
         token.plan = (user as { plan?: string }).plan ?? "free";
+        token.role = (user as { role?: string }).role ?? "learner";
       }
       return token;
     },
     redirect({ url, baseUrl }) {
       // After sign-out, url will be baseUrl or "/" — let it through
       if (url === baseUrl || url === `${baseUrl}/`) return url;
-      // For all sign-in flows, always land on dashboard
+      // For admin users, redirect to admin page
+      // if (token?.role === "admin") {
+      //   return `${baseUrl}/admin`;
+      // }
+      // For all other sign-in flows, land on dashboard
       return `${baseUrl}/dashboard` || url;
     },
     async session({ session, token, user }) {
       if (user) {
         session.user.id = user.id;
         session.user.plan = (user as { plan?: string }).plan ?? "free";
+        session.user.role = (user as { role?: string }).role ?? "learner";
       } else if (token) {
         session.user.id = token.sub ?? (token.id as string | undefined) ?? "";
         session.user.plan = token.plan ?? "free";
+        session.user.role = token.role ?? "learner";
       }
       return session;
     },

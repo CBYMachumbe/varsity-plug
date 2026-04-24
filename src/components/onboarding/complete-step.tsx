@@ -4,7 +4,6 @@ import { useEffect, useState } from "react";
 import { PartyPopper, Loader2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Progress } from "@/components/ui/progress";
-import { api } from "@/trpc/react";
 import confetti from "canvas-confetti";
 
 interface CompleteStepProps {

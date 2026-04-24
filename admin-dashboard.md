@@ -45,5 +45,3 @@ subscription.renewed_from — to distinguish new vs renewal payments
 The first two are high-priority gaps. Without created_at on users and an event log, the funnel and engagement metrics can only be inferred from indirect signals like computation timestamps.
 
 The highest-ROI dashboard would show: new signups trend + funnel drop-off + active subscriptions + churn + expiring soon. Those five panels cover user growth, product health, and revenue in one view.
-
-Want me to build out the dashboard queries and/or the missing schema fields?

@@ -298,7 +298,7 @@ export default async function AdminDashboard() {
           <StatCard
             title="Revenue at Risk"
             value={formatRands(subHealth.revenueAtRisk)}
-            description="Expiring subs × R79"
+            description={`Expiring subs × R${process.env.NEXT_PUBLIC_PREMIUM_PRICE_ZAR}`}
             icon={AlertTriangle}
             trend={subHealth.revenueAtRisk > 0 ? "down" : "neutral"}
           />

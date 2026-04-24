@@ -438,7 +438,7 @@ const PremiumBanner = ({ hiddenCount }: { hiddenCount: number }) => (
           className="bg-amber-600 text-white hover:bg-amber-700 dark:bg-amber-500 dark:hover:bg-amber-400"
         >
           <Sparkles className="mr-2 size-4" />
-          Unlock all results — R79/year
+          Unlock all results — R{process.env.NEXT_PUBLIC_PREMIUM_PRICE_ZAR}/year
         </Button>
       }
     />
@@ -461,7 +461,7 @@ const LockedTab = () => (
       trigger={
         <Button size="sm" variant="outline">
           <Sparkles className="mr-2 size-4" />
-          Upgrade for R79/year
+          Upgrade for R{process.env.NEXT_PUBLIC_PREMIUM_PRICE_ZAR}/year
         </Button>
       }
     />

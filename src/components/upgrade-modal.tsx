@@ -49,7 +49,7 @@ export const UpgradeModal = ({ trigger }: { trigger: React.ReactNode }) => {
             Unlock Premium
           </DialogTitle>
           <DialogDescription>
-            Get the full picture for R79/year — less than R7/month.
+            Get the full picture for R{process.env.NEXT_PUBLIC_PREMIUM_PRICE_ZAR}/year — less than R{Math.ceil(Number(process.env.NEXT_PUBLIC_PREMIUM_PRICE_ZAR) / 12)}/month.
           </DialogDescription>
         </DialogHeader>
 
@@ -68,7 +68,7 @@ export const UpgradeModal = ({ trigger }: { trigger: React.ReactNode }) => {
           disabled={initiateMutation.isPending}
         >
           <Sparkles className="mr-2 size-4" />
-          {initiateMutation.isPending ? "Redirecting to PayFast…" : "Upgrade — R79/year"}
+          {initiateMutation.isPending ? "Redirecting to PayFast…" : `Upgrade — R${process.env.NEXT_PUBLIC_PREMIUM_PRICE_ZAR}/year`}
         </Button>
       </DialogContent>
     </Dialog>

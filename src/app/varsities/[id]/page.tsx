@@ -295,7 +295,7 @@ const LockedCoursesState = ({ totalCourses, varsityName, reason }: LockedProps) 
               className="bg-amber-600 text-white hover:bg-amber-700 dark:bg-amber-500 dark:hover:bg-amber-400"
             >
               <Sparkles className="mr-2 size-4" />
-              Unlock courses — R79/year
+              Unlock courses — R{process.env.NEXT_PUBLIC_PREMIUM_PRICE_ZAR}/year
             </Button>
           }
         />

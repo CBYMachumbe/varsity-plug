@@ -49,7 +49,7 @@ export const env = createEnv({
    * `NEXT_PUBLIC_`.
    */
   client: {
-    // NEXT_PUBLIC_CLIENTVAR: z.string(),
+    NEXT_PUBLIC_PREMIUM_PRICE_ZAR: z.coerce.number().default(79),
   },
 
   /**
@@ -72,6 +72,7 @@ export const env = createEnv({
     PAYFAST_PASSPHRASE: process.env.PAYFAST_PASSPHRASE,
     PAYFAST_SANDBOX: process.env.PAYFAST_SANDBOX,
     CRON_SECRET: process.env.CRON_SECRET,
+    NEXT_PUBLIC_PREMIUM_PRICE_ZAR: process.env.NEXT_PUBLIC_PREMIUM_PRICE_ZAR,
   },
   /**
    * Run `build` or `dev` with `SKIP_ENV_VALIDATION` to skip env validation. This is especially

@@ -121,7 +121,7 @@ const LockedState = () => (
       trigger={
         <Button size="sm" variant="outline">
           <Sparkles className="mr-2 size-3.5" />
-          Unlock — R79/year
+          Unlock — R{process.env.NEXT_PUBLIC_PREMIUM_PRICE_ZAR}/year
         </Button>
       }
     />

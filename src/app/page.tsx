@@ -143,7 +143,7 @@ export default async function Home() {
               <div className="flex flex-col rounded-2xl border-2 border-primary bg-card p-8">
                 <p className="mb-1 text-sm font-medium uppercase tracking-widest text-primary">Premium</p>
                 <div className="mb-6 flex items-end gap-1">
-                  <p className="text-4xl font-bold">R79</p>
+                  <p className="text-4xl font-bold">R{process.env.NEXT_PUBLIC_PREMIUM_PRICE_ZAR}</p>
                   <span className="mb-1 text-sm text-muted-foreground">/ year</span>
                 </div>
                 <ul className="mb-8 flex-1 space-y-3">
@@ -163,7 +163,7 @@ export default async function Home() {
                   ))}
                 </ul>
                 <Link href="/authentication/register">
-                  <Button className="w-full">Get Premium — R79/year</Button>
+                  <Button className="w-full">Get Premium — R{process.env.NEXT_PUBLIC_PREMIUM_PRICE_ZAR}/year</Button>
                 </Link>
               </div>
             </div>

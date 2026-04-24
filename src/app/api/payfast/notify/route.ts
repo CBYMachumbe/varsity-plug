@@ -33,7 +33,7 @@ export async function POST(req: NextRequest) {
   }
 
   // 2. Verify payment amount
-  if (params.amount_gross !== "79.00") {
+  if (params.amount_gross !== env.NEXT_PUBLIC_PREMIUM_PRICE_ZAR.toFixed(2)) {
     return NextResponse.json({ error: "Amount mismatch" }, { status: 400 });
   }
 
@@ -76,7 +76,7 @@ export async function POST(req: NextRequest) {
       paymentProvider: "payfast",
       status: "active",
       paymentReference: params.pf_payment_id ?? null,
-      amount: 7900,
+      amount: env.NEXT_PUBLIC_PREMIUM_PRICE_ZAR * 100,
       startDate: now,
       expiresAt,
       createdAt: now,
@@ -85,7 +85,7 @@ export async function POST(req: NextRequest) {
     logEvent({
       userId,
       eventType: "subscription_created",
-      metadata: { paymentReference: params.pf_payment_id ?? null, amount: 7900 },
+      metadata: { paymentReference: params.pf_payment_id ?? null, amount: env.NEXT_PUBLIC_PREMIUM_PRICE_ZAR * 100 },
       // no ip — this request comes from PayFast's servers, not the user's browser
     }),
   ]);

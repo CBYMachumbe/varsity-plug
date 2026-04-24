@@ -72,7 +72,7 @@ export const RenewalBanner = () => {
         }
       >
         <Sparkles className="mr-2 size-3.5" />
-        {initiateMutation.isPending ? "Redirecting…" : "Renew — R79/year"}
+        {initiateMutation.isPending ? "Redirecting…" : `Renew — R${process.env.NEXT_PUBLIC_PREMIUM_PRICE_ZAR}/year`}
       </Button>
     </div>
   );

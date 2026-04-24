@@ -70,7 +70,7 @@ export const subscriptionRouter = createTRPCRouter({
       name_last: user.name?.split(" ").slice(1).join(" ") ?? "",
       email_address: user.email ?? "",
       m_payment_id: user.id,
-      amount: "79.00",
+      amount: env.NEXT_PUBLIC_PREMIUM_PRICE_ZAR.toFixed(2),
       item_name: "Varsity Plug Premium (Annual)",
       custom_str1: user.id,
     };

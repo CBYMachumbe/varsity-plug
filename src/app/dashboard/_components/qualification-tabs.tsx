@@ -11,6 +11,7 @@ import {
 } from "@/components/ui/card";
 import { Skeleton } from "@/components/ui/skeleton";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
+import { UpgradeModal } from "@/components/upgrade-modal";
 import { type RouterOutputs } from "@/trpc/react";
 import { api } from "@/trpc/react";
 import {
@@ -25,28 +26,11 @@ import {
 
 type ComputeOutput = RouterOutputs["compute"]["compute"];
 type Course = ComputeOutput["eligible"][number];
+type IneligibleCourse = ComputeOutput["ineligible"][number];
 type Varsity = Course["varsity"];
-
-function submitToPayFast(url: string, payload: Record<string, string>) {
-  const form = document.createElement("form");
-  form.method = "POST";
-  form.action = url;
-  Object.entries(payload).forEach(([key, value]) => {
-    const input = document.createElement("input");
-    input.type = "hidden";
-    input.name = key;
-    input.value = value;
-    form.appendChild(input);
-  });
-  document.body.appendChild(form);
-  form.submit();
-}
 
 export const QualificationTabs = () => {
   const { data, isLoading } = api.compute.compute.useQuery();
-  const initiateMutation = api.subscription.initiate.useMutation({
-    onSuccess: ({ url, payload }) => submitToPayFast(url, payload),
-  });
 
   const eligible = data?.eligible ?? [];
   const ineligible = data?.ineligible ?? [];
@@ -57,9 +41,6 @@ export const QualificationTabs = () => {
   const eligibleVarsities = Array.from(
     new Map(eligible.map((c) => [c.varsity.varsityId, c.varsity])).values(),
   );
-
-  const handleUpgrade = () => initiateMutation.mutate();
-  const upgrading = initiateMutation.isPending;
 
   return (
     <Tabs defaultValue="courses" className="mt-6">
@@ -87,15 +68,18 @@ export const QualificationTabs = () => {
                 <Download className="mr-2 size-4" /> Download report
               </Button>
             ) : (
-              <Button
-                variant="outline"
-                size="sm"
-                className="ml-auto"
-                disabled
-                title="Premium feature"
-              >
-                <Lock className="mr-2 size-4" /> Download report
-              </Button>
+              <UpgradeModal
+                trigger={
+                  <Button
+                    variant="outline"
+                    size="sm"
+                    className="ml-auto"
+                    title="Premium feature"
+                  >
+                    <Lock className="mr-2 size-4" /> Download report
+                  </Button>
+                }
+              />
             )}
           </CardHeader>
           <CardContent>
@@ -144,11 +128,17 @@ export const QualificationTabs = () => {
                     </div>
 
                     {!isPremium && hiddenCount > 0 && (
-                      <PremiumBanner
-                        hiddenCount={hiddenCount}
-                        onUpgrade={handleUpgrade}
-                        upgrading={upgrading}
-                      />
+                      <>
+                        <div className="relative mt-3">
+                          <div className="pointer-events-none grid select-none gap-3 blur-sm md:grid-cols-2">
+                            {Array.from({ length: Math.min(hiddenCount, 2) }).map((_, i) => (
+                              <GhostCourseCard key={i} />
+                            ))}
+                          </div>
+                          <div className="absolute inset-0 bg-gradient-to-b from-transparent via-background/50 to-background" />
+                        </div>
+                        <PremiumBanner hiddenCount={hiddenCount} />
+                      </>
                     )}
                   </>
                 )}
@@ -158,7 +148,7 @@ export const QualificationTabs = () => {
                 {isLoading ? (
                   <CoursesSkeleton />
                 ) : !isPremium ? (
-                  <LockedTab onUpgrade={handleUpgrade} upgrading={upgrading} />
+                  <LockedTab />
                 ) : ineligible.length === 0 ? (
                   <p className="text-sm text-muted-foreground">
                     No ineligible courses found. Keep working on your grades!
@@ -224,11 +214,7 @@ export const QualificationTabs = () => {
                 </div>
 
                 {!isPremium && hiddenCount > 0 && (
-                  <PremiumBanner
-                    hiddenCount={hiddenCount}
-                    onUpgrade={handleUpgrade}
-                    upgrading={upgrading}
-                  />
+                  <PremiumBanner hiddenCount={hiddenCount} />
                 )}
               </>
             )}
@@ -239,13 +225,7 @@ export const QualificationTabs = () => {
   );
 };
 
-type PremiumBannerProps = {
-  hiddenCount: number;
-  onUpgrade: () => void;
-  upgrading: boolean;
-};
-
-const PremiumBanner = ({ hiddenCount, onUpgrade, upgrading }: PremiumBannerProps) => (
+const PremiumBanner = ({ hiddenCount }: { hiddenCount: number }) => (
   <div className="mt-4 flex flex-col items-center gap-3 rounded-lg border border-amber-200 bg-amber-50 px-6 py-5 text-center dark:border-amber-900/50 dark:bg-amber-950/20">
     <div className="flex size-10 items-center justify-center rounded-full bg-amber-100 dark:bg-amber-900/40">
       <Lock className="size-5 text-amber-600 dark:text-amber-400" />
@@ -259,21 +239,21 @@ const PremiumBanner = ({ hiddenCount, onUpgrade, upgrading }: PremiumBannerProps
         courses you&apos;re closest to qualifying for.
       </p>
     </div>
-    <Button
-      onClick={onUpgrade}
-      disabled={upgrading}
-      size="sm"
-      className="bg-amber-600 text-white hover:bg-amber-700 dark:bg-amber-500 dark:hover:bg-amber-400"
-    >
-      <Sparkles className="mr-2 size-4" />
-      {upgrading ? "Redirecting…" : "Unlock all results — R79/year"}
-    </Button>
+    <UpgradeModal
+      trigger={
+        <Button
+          size="sm"
+          className="bg-amber-600 text-white hover:bg-amber-700 dark:bg-amber-500 dark:hover:bg-amber-400"
+        >
+          <Sparkles className="mr-2 size-4" />
+          Unlock all results — R79/year
+        </Button>
+      }
+    />
   </div>
 );
 
-type LockedTabProps = { onUpgrade: () => void; upgrading: boolean };
-
-const LockedTab = ({ onUpgrade, upgrading }: LockedTabProps) => (
+const LockedTab = () => (
   <div className="flex flex-col items-center gap-3 rounded-lg border border-dashed py-10 text-center">
     <div className="flex size-12 items-center justify-center rounded-full bg-muted">
       <Lock className="size-5 text-muted-foreground" />
@@ -285,14 +265,18 @@ const LockedTab = ({ onUpgrade, upgrading }: LockedTabProps) => (
         you need to improve.
       </p>
     </div>
-    <Button onClick={onUpgrade} disabled={upgrading} size="sm" variant="outline">
-      <Sparkles className="mr-2 size-4" />
-      {upgrading ? "Redirecting…" : "Upgrade for R79/year"}
-    </Button>
+    <UpgradeModal
+      trigger={
+        <Button size="sm" variant="outline">
+          <Sparkles className="mr-2 size-4" />
+          Upgrade for R79/year
+        </Button>
+      }
+    />
   </div>
 );
 
-type CourseCardProps = { course: Course; eligible: boolean; isPremium: boolean };
+type CourseCardProps = { course: Course | IneligibleCourse; eligible: boolean; isPremium: boolean };
 
 const CourseCard = ({ course, eligible, isPremium }: CourseCardProps) => {
   const fitScore = "fitScore" in course ? (course.fitScore as number) : null;
@@ -336,6 +320,21 @@ const CourseCard = ({ course, eligible, isPremium }: CourseCardProps) => {
     </div>
   );
 };
+
+const GhostCourseCard = () => (
+  <div className="rounded-lg border border-border p-4">
+    <div className="mb-2 flex items-start justify-between gap-2">
+      <div className="h-4 w-48 rounded bg-muted" />
+      <div className="h-5 w-16 rounded-full bg-muted" />
+    </div>
+    <div className="mb-3 h-3 w-36 rounded bg-muted" />
+    <div className="flex gap-2">
+      <div className="h-5 w-20 rounded-full bg-muted" />
+      <div className="h-5 w-12 rounded-full bg-muted" />
+      <div className="h-5 w-16 rounded-full bg-muted" />
+    </div>
+  </div>
+);
 
 type VarsityCardProps = { varsity: Varsity; courseCount: number };
 

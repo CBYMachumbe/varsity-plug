@@ -18,6 +18,7 @@ import { api } from "@/trpc/react";
 import { OnboardingDialog } from "@/components/onboarding";
 import { SubjectsMapperDialog } from "./_components/subjects-mapper-dialog";
 import { DeadlineRemindersCard } from "./_components/deadline-reminders-card";
+import { RenewalBanner } from "./_components/renewal-banner";
 
 export default function DashboardPage() {
   const session = useSession();
@@ -25,6 +26,7 @@ export default function DashboardPage() {
 
   return (
     <div className="container mx-auto px-2 py-10">
+      <RenewalBanner />
       <div className="flex justify-between">
         <h1 className="mb-6 text-3xl font-bold">
           Welcome, {session.data?.user?.name}
@@ -70,32 +72,11 @@ export default function DashboardPage() {
         hasSubjects={!!learnerGrades && learnerGrades.length > 0}
       />
 
+      <QualificationTabs />
       <div className="mt-6">
         <DeadlineRemindersCard />
       </div>
 
-      <QualificationTabs />
-
-      <Card className="mt-6">
-        <CardHeader>
-          <CardTitle>Next Steps</CardTitle>
-          <CardDescription>
-            Take action to further your education
-          </CardDescription>
-        </CardHeader>
-        <CardContent>
-          <div className="flex flex-col gap-4 md:flex-row">
-            <Button className="flex-1">
-              <GraduationCap className="mr-2" />
-              Apply to varsities
-            </Button>
-            <Button variant="outline" className="flex-1">
-              <BookOpen className="mr-2" />
-              Explore More Courses
-            </Button>
-          </div>
-        </CardContent>
-      </Card>
       <OnboardingDialog />
     </div>
   );

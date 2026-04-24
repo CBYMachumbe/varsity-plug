@@ -40,6 +40,7 @@ export const env = createEnv({
     PAYFAST_MERCHANT_KEY: z.string().optional(),
     PAYFAST_PASSPHRASE: z.string().optional(),
     PAYFAST_SANDBOX: z.enum(["true", "false"]).default("true"),
+    CRON_SECRET: z.string().optional(),
   },
 
   /**
@@ -70,6 +71,7 @@ export const env = createEnv({
     PAYFAST_MERCHANT_KEY: process.env.PAYFAST_MERCHANT_KEY,
     PAYFAST_PASSPHRASE: process.env.PAYFAST_PASSPHRASE,
     PAYFAST_SANDBOX: process.env.PAYFAST_SANDBOX,
+    CRON_SECRET: process.env.CRON_SECRET,
   },
   /**
    * Run `build` or `dev` with `SKIP_ENV_VALIDATION` to skip env validation. This is especially

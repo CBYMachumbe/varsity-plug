@@ -1,20 +1,9 @@
 import { NextRequest, NextResponse } from "next/server";
-import crypto from "crypto";
-import { eq } from "drizzle-orm";
+import { and, desc, eq, gte } from "drizzle-orm";
 import db from "@/server/db";
 import { subscriptions, user } from "@/server/db/schema";
 import { env } from "@/env";
-
-function buildSignature(params: Record<string, string>, passphrase: string) {
-  const queryString = Object.entries(params)
-    .filter(([k]) => k !== "signature")
-    .map(([k, v]) => `${k}=${encodeURIComponent(v.trim()).replace(/%20/g, "+")}`)
-    .join("&");
-  const withPassphrase = passphrase
-    ? `${queryString}&passphrase=${encodeURIComponent(passphrase.trim()).replace(/%20/g, "+")}`
-    : queryString;
-  return crypto.createHash("md5").update(withPassphrase).digest("hex");
-}
+import { buildSignature } from "@/lib/payfast/signature";
 
 async function verifyWithPayFast(body: string, isSandbox: boolean) {
   const host = isSandbox
@@ -37,7 +26,7 @@ export async function POST(req: NextRequest) {
   const isSandbox = env.PAYFAST_SANDBOX === "true";
 
   // 1. Verify signature
-  const expectedSignature = buildSignature(params, passphrase);
+  const expectedSignature = buildSignature(params, passphrase, { excludeKey: "signature" });
   if (params.signature !== expectedSignature) {
     return NextResponse.json({ error: "Invalid signature" }, { status: 400 });
   }
@@ -64,31 +53,33 @@ export async function POST(req: NextRequest) {
   }
 
   const now = new Date();
-  const expiresAt = new Date(now);
+
+  // 5. Check for an existing active subscription to extend from (renewal support)
+  const existing = await db.query.subscriptions.findFirst({
+    where: and(
+      eq(subscriptions.userId, userId),
+      eq(subscriptions.status, "active"),
+      gte(subscriptions.expiresAt, now),
+    ),
+    orderBy: desc(subscriptions.expiresAt),
+  });
+
+  const baseDate = existing?.expiresAt ?? now;
+  const expiresAt = new Date(baseDate);
   expiresAt.setFullYear(expiresAt.getFullYear() + 1);
 
-  // 5. Upsert subscription and upgrade user plan in parallel
+  // 6. Insert new subscription row and upgrade user plan in parallel
   await Promise.all([
-    db
-      .insert(subscriptions)
-      .values({
-        userId,
-        paymentProvider: "payfast",
-        status: "active",
-        paymentReference: params.pf_payment_id ?? null,
-        amount: 7900,
-        startDate: now,
-        expiresAt,
-        createdAt: now,
-      })
-      .onDuplicateKeyUpdate({
-        set: {
-          status: "active",
-          paymentReference: params.pf_payment_id ?? null,
-          startDate: now,
-          expiresAt,
-        },
-      }),
+    db.insert(subscriptions).values({
+      userId,
+      paymentProvider: "payfast",
+      status: "active",
+      paymentReference: params.pf_payment_id ?? null,
+      amount: 7900,
+      startDate: now,
+      expiresAt,
+      createdAt: now,
+    }),
     db.update(user).set({ plan: "premium" }).where(eq(user.id, userId)),
   ]);
 

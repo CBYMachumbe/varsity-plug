@@ -10,32 +10,12 @@ import {
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Skeleton } from "@/components/ui/skeleton";
+import { UpgradeModal } from "@/components/upgrade-modal";
 import { api } from "@/trpc/react";
 import { CalendarClock, ExternalLink, Lock, Sparkles } from "lucide-react";
 
-function submitToPayFast(url: string, payload: Record<string, string>) {
-  const form = document.createElement("form");
-  form.method = "POST";
-  form.action = url;
-  Object.entries(payload).forEach(([key, value]) => {
-    const input = document.createElement("input");
-    input.type = "hidden";
-    input.name = key;
-    input.value = value;
-    form.appendChild(input);
-  });
-  document.body.appendChild(form);
-  form.submit();
-}
-
 export const DeadlineRemindersCard = () => {
   const { data, isLoading } = api.compute.deadlineReminders.useQuery();
-  const initiateMutation = api.subscription.initiate.useMutation({
-    onSuccess: ({ url, payload }) => submitToPayFast(url, payload),
-  });
-
-  const handleUpgrade = () => initiateMutation.mutate();
-  const upgrading = initiateMutation.isPending;
 
   return (
     <Card>
@@ -60,7 +40,7 @@ export const DeadlineRemindersCard = () => {
         {isLoading ? (
           <DeadlinesSkeleton />
         ) : !data?.isPremium ? (
-          <LockedState onUpgrade={handleUpgrade} upgrading={upgrading} />
+          <LockedState />
         ) : data.deadlines.length === 0 ? (
           <p className="text-sm text-muted-foreground">
             No upcoming deadlines found. Run your course match first.
@@ -88,9 +68,7 @@ export const DeadlineRemindersCard = () => {
                         ? "secondary"
                         : d.daysRemaining <= 14
                           ? "destructive"
-                          : d.daysRemaining <= 30
-                            ? "outline"
-                            : "outline"
+                          : "outline"
                     }
                     className={
                       d.isOpen && d.daysRemaining > 30
@@ -127,13 +105,7 @@ export const DeadlineRemindersCard = () => {
   );
 };
 
-const LockedState = ({
-  onUpgrade,
-  upgrading,
-}: {
-  onUpgrade: () => void;
-  upgrading: boolean;
-}) => (
+const LockedState = () => (
   <div className="flex flex-col items-center gap-3 py-6 text-center">
     <div className="flex size-10 items-center justify-center rounded-full bg-muted">
       <Lock className="size-4 text-muted-foreground" />
@@ -145,15 +117,14 @@ const LockedState = ({
         direct links to apply.
       </p>
     </div>
-    <Button
-      size="sm"
-      variant="outline"
-      onClick={onUpgrade}
-      disabled={upgrading}
-    >
-      <Sparkles className="mr-2 size-3.5" />
-      {upgrading ? "Redirecting…" : "Unlock — R79/year"}
-    </Button>
+    <UpgradeModal
+      trigger={
+        <Button size="sm" variant="outline">
+          <Sparkles className="mr-2 size-3.5" />
+          Unlock — R79/year
+        </Button>
+      }
+    />
   </div>
 );
 

@@ -11,8 +11,9 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
-import { LogOut, HelpCircle, SlidersHorizontal } from "lucide-react";
+import { LogOut, HelpCircle, SlidersHorizontal, Sparkles } from "lucide-react";
 import { ModeToggle } from "./mode-toggle";
+import { Badge } from "@/components/ui/badge";
 
 export default function UserMenu() {
   const router = useRouter();
@@ -48,10 +49,22 @@ export default function UserMenu() {
       </DropdownMenuTrigger>
       <DropdownMenuContent align="center" className="mt-2 w-56">
         <DropdownMenuLabel>
-          <div className="flex flex-col space-y-1">
-            <p className="text-sm font-medium leading-none">
-              {user.name ?? "User"}
-            </p>
+          <div className="flex flex-col space-y-1.5">
+            <div className="flex items-center justify-between gap-2">
+              <p className="text-sm font-medium leading-none">
+                {user.name ?? "User"}
+              </p>
+              {user.plan === "premium" ? (
+                <Badge className="bg-amber-100 text-amber-700 hover:bg-amber-100 dark:bg-amber-900/40 dark:text-amber-400">
+                  <Sparkles className="mr-1 size-2.5" />
+                  Premium
+                </Badge>
+              ) : (
+                <Badge variant="secondary" className="text-xs">
+                  Free
+                </Badge>
+              )}
+            </div>
             <p className="text-xs leading-none text-muted-foreground">
               {user.email}
             </p>

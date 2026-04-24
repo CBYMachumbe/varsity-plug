@@ -1,22 +1,40 @@
-import crypto from "crypto";
 import { TRPCError } from "@trpc/server";
+import { desc, eq, and } from "drizzle-orm";
 import { createTRPCRouter, protectedProcedure } from "@/server/api/trpc";
 import { env } from "@/env";
+import db from "@/server/db";
+import { subscriptions } from "@/server/db/schema";
+import { buildSignature } from "@/lib/payfast/signature";
 
 const PAYFAST_SANDBOX_URL = "https://sandbox.payfast.co.za/eng/process";
 const PAYFAST_LIVE_URL = "https://www.payfast.co.za/eng/process";
 
-function buildSignature(params: Record<string, string>, passphrase: string) {
-  const queryString = Object.entries(params)
-    .map(([k, v]) => `${k}=${encodeURIComponent(v.trim()).replace(/%20/g, "+")}`)
-    .join("&");
-  const withPassphrase = passphrase
-    ? `${queryString}&passphrase=${encodeURIComponent(passphrase.trim()).replace(/%20/g, "+")}`
-    : queryString;
-  return crypto.createHash("md5").update(withPassphrase).digest("hex");
-}
-
 export const subscriptionRouter = createTRPCRouter({
+  status: protectedProcedure.query(async ({ ctx }) => {
+    const userId = ctx.session.user.id;
+    const isPremium = ctx.session.user.plan === "premium";
+
+    if (!isPremium)
+      return { isPremium: false, expiresAt: null, daysUntilExpiry: null };
+
+    const sub = await db.query.subscriptions.findFirst({
+      where: and(
+        eq(subscriptions.userId, userId),
+        eq(subscriptions.status, "active"),
+      ),
+      orderBy: desc(subscriptions.expiresAt),
+    });
+
+    if (!sub)
+      return { isPremium: true, expiresAt: null, daysUntilExpiry: null };
+
+    const daysUntilExpiry = Math.ceil(
+      (sub.expiresAt.getTime() - Date.now()) / (1000 * 60 * 60 * 24),
+    );
+
+    return { isPremium: true, expiresAt: sub.expiresAt, daysUntilExpiry };
+  }),
+
   initiate: protectedProcedure.mutation(async ({ ctx }) => {
     const merchantId = env.PAYFAST_MERCHANT_ID;
     const merchantKey = env.PAYFAST_MERCHANT_KEY;
@@ -33,7 +51,7 @@ export const subscriptionRouter = createTRPCRouter({
     const baseUrl = env.NEXTAUTH_URL ?? "http://localhost:3000";
     const isSandbox = env.PAYFAST_SANDBOX === "true";
 
-    const params: Record<string, string> = {
+    const rawParams: Record<string, string> = {
       merchant_id: merchantId,
       merchant_key: merchantKey,
       return_url: `${baseUrl}/dashboard?payment=success`,
@@ -47,6 +65,11 @@ export const subscriptionRouter = createTRPCRouter({
       item_name: "Varsity Plug Premium (Annual)",
       custom_str1: user.id,
     };
+
+    // Drop empty strings so what we sign exactly matches what we send
+    const params = Object.fromEntries(
+      Object.entries(rawParams).filter(([, v]) => v !== ""),
+    ) as Record<string, string>;
 
     const signature = buildSignature(params, passphrase);
 

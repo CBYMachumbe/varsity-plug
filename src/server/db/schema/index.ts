@@ -38,3 +38,8 @@ export {
   default as subscriptions,
   subscriptionRelations,
 } from "./subscription";
+export {
+  default as userEvents,
+  userEventRelations,
+} from "./user-event";
+export type { UserEventType } from "./user-event";

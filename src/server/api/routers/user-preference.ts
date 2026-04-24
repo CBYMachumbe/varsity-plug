@@ -7,6 +7,7 @@ import {
 } from "@/server/db/schema";
 import { z } from "zod";
 import { eq } from "drizzle-orm";
+import { extractIp, logEvent } from "@/lib/analytics/log-event";
 
 const preferencesSchema = z.object({
   interests: z.array(z.string()),
@@ -80,6 +81,12 @@ export const userPreferenceRouter = createTRPCRouter({
           .set({ stale: true })
           .where(eq(learnerComputedCourses.learnerId, dbLearner.leanerId));
       }
+
+      await logEvent({
+        userId: ctx.session.user.id,
+        eventType: "preferences_updated",
+        ip: extractIp(ctx.headers),
+      });
 
       return { success: true };
     }),

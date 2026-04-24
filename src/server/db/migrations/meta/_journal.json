@@ -134,6 +134,13 @@
       "when": 1776981878195,
       "tag": "0018_slimy_whizzer",
       "breakpoints": true
+    },
+    {
+      "idx": 19,
+      "version": "5",
+      "when": 1777033278993,
+      "tag": "0019_chief_vermin",
+      "breakpoints": true
     }
   ]
 }

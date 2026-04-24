@@ -5,6 +5,7 @@ import { env } from "@/env";
 import db from "@/server/db";
 import { subscriptions } from "@/server/db/schema";
 import { buildSignature } from "@/lib/payfast/signature";
+import { extractIp, logEvent } from "@/lib/analytics/log-event";
 
 const PAYFAST_SANDBOX_URL = "https://sandbox.payfast.co.za/eng/process";
 const PAYFAST_LIVE_URL = "https://www.payfast.co.za/eng/process";
@@ -80,6 +81,12 @@ export const subscriptionRouter = createTRPCRouter({
     ) as Record<string, string>;
 
     const signature = buildSignature(params, passphrase);
+
+    await logEvent({
+      userId: user.id,
+      eventType: "upgrade_initiated",
+      ip: extractIp(ctx.headers),
+    });
 
     return {
       url: isSandbox ? PAYFAST_SANDBOX_URL : PAYFAST_LIVE_URL,

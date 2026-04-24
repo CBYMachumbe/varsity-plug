@@ -4,6 +4,7 @@ import db from "@/server/db";
 import { subscriptions, user } from "@/server/db/schema";
 import { env } from "@/env";
 import { buildSignature } from "@/lib/payfast/signature";
+import { logEvent } from "@/lib/analytics/log-event";
 
 async function verifyWithPayFast(body: string, isSandbox: boolean) {
   const host = isSandbox
@@ -81,6 +82,12 @@ export async function POST(req: NextRequest) {
       createdAt: now,
     }),
     db.update(user).set({ plan: "premium" }).where(eq(user.id, userId)),
+    logEvent({
+      userId,
+      eventType: "subscription_created",
+      metadata: { paymentReference: params.pf_payment_id ?? null, amount: 7900 },
+      // no ip — this request comes from PayFast's servers, not the user's browser
+    }),
   ]);
 
   return NextResponse.json({ ok: true });

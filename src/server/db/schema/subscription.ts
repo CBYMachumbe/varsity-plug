@@ -1,5 +1,5 @@
 import { relations, sql } from "drizzle-orm";
-import { int, timestamp, varchar } from "drizzle-orm/mysql-core";
+import { AnyMySqlColumn, int, timestamp, varchar } from "drizzle-orm/mysql-core";
 import { createTable } from "@/lib/drizzle-helpers";
 import users from "./user";
 
@@ -21,6 +21,9 @@ const subscriptions = createTable("subscription", {
     .default(sql`CURRENT_TIMESTAMP`)
     .notNull(),
   expiresAt: timestamp("expires_at", { mode: "date" }).notNull(),
+  renewedFrom: varchar("renewed_from", { length: 255 }).references(
+    (): AnyMySqlColumn => subscriptions.subscriptionId,
+  ),
   createdAt: timestamp("created_at", { mode: "date" })
     .default(sql`CURRENT_TIMESTAMP`)
     .notNull(),

@@ -4,6 +4,7 @@ import { hash } from "bcrypt";
 import { z } from "zod";
 import { createTRPCRouter, publicProcedure } from "@/server/api/trpc";
 import { learner, user } from "@/server/db/schema";
+import { extractIp, logEvent } from "@/lib/analytics/log-event";
 
 export const authRouter = createTRPCRouter({
   register: publicProcedure
@@ -53,6 +54,12 @@ export const authRouter = createTRPCRouter({
       await ctx.db.insert(learner).values({
         userId,
         gradeId: grade!.gradeId,
+      });
+
+      await logEvent({
+        userId,
+        eventType: "user_registered",
+        ip: extractIp(ctx.headers),
       });
     }),
 });

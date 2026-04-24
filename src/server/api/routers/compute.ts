@@ -1,5 +1,6 @@
 import { createTRPCRouter, protectedProcedure } from "@/server/api/trpc";
 import { isPremium } from "@/lib/helpers/subscription/is-premium";
+import { extractIp, logEvent } from "@/lib/analytics/log-event";
 import {
   courses,
   courseCareers,
@@ -183,6 +184,13 @@ export const computeRouter = createTRPCRouter({
           computedAt: new Date(),
         },
       });
+
+    await logEvent({
+      userId: ctx.session.user.id,
+      eventType: "courses_computed",
+      metadata: { eligibleCount: eligible.length, ineligibleCount: ineligible.length },
+      ip: extractIp(ctx.headers),
+    });
 
     return applyPlanGating(eligible, ineligible, learnerMarkBySubject, premium);
   }),

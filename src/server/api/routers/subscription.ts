@@ -35,6 +35,14 @@ export const subscriptionRouter = createTRPCRouter({
     return { isPremium: true, expiresAt: sub.expiresAt, daysUntilExpiry };
   }),
 
+  history: protectedProcedure.query(async ({ ctx }) => {
+    const userId = ctx.session.user.id;
+    return db.query.subscriptions.findMany({
+      where: eq(subscriptions.userId, userId),
+      orderBy: desc(subscriptions.createdAt),
+    });
+  }),
+
   initiate: protectedProcedure.mutation(async ({ ctx }) => {
     const merchantId = env.PAYFAST_MERCHANT_ID;
     const merchantKey = env.PAYFAST_MERCHANT_KEY;

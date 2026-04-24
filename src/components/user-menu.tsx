@@ -11,7 +11,7 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
-import { LogOut, HelpCircle, SlidersHorizontal, Sparkles } from "lucide-react";
+import { LogOut, HelpCircle, SlidersHorizontal, Sparkles, Receipt } from "lucide-react";
 import { ModeToggle } from "./mode-toggle";
 import { Badge } from "@/components/ui/badge";
 
@@ -83,6 +83,13 @@ export default function UserMenu() {
         </DropdownMenuItem>
         <DropdownMenuItem
           className="flex cursor-pointer items-center gap-2"
+          onClick={() => router.push("/billing")}
+        >
+          <Receipt className="h-4 w-4" />
+          <span>Billing</span>
+        </DropdownMenuItem>
+        <DropdownMenuItem
+          className="flex cursor-pointer items-center gap-2"
           onClick={() => router.push("/help")}
         >
           <HelpCircle className="h-4 w-4" />
@@ -91,7 +98,7 @@ export default function UserMenu() {
         <DropdownMenuSeparator />
         <DropdownMenuItem
           className="flex cursor-pointer items-center gap-2 text-red-600 focus:text-red-600"
-          onClick={() => signOut({ callbackUrl: "/" })}
+          onClick={async () => await signOut({ callbackUrl: "/" })}
         >
           <LogOut className="h-4 w-4" />
           <span>Sign out</span>

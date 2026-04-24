@@ -65,8 +65,11 @@ export const authOptions: NextAuthOptions = {
       }
       return token;
     },
-    redirect({ baseUrl }) {
-      return `${baseUrl}/dashboard`;
+    redirect({ url, baseUrl }) {
+      // After sign-out, url will be baseUrl or "/" — let it through
+      if (url === baseUrl || url === `${baseUrl}/`) return url;
+      // For all sign-in flows, always land on dashboard
+      return `${baseUrl}/dashboard` || url;
     },
     async session({ session, token, user }) {
       if (user) {

@@ -9,7 +9,7 @@ import {
 } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { BookOpen, GraduationCap } from "lucide-react";
+import { CalendarClock } from "lucide-react";
 import { SubjectsPlaceholder } from "./_components/subjects-mapper-alert";
 import { useSession } from "next-auth/react";
 import { QualificationTabs } from "./_components/qualification-tabs";
@@ -19,6 +19,7 @@ import { OnboardingDialog } from "@/components/onboarding";
 import { SubjectsMapperDialog } from "./_components/subjects-mapper-dialog";
 import { DeadlineRemindersCard } from "./_components/deadline-reminders-card";
 import { RenewalBanner } from "./_components/renewal-banner";
+import Link from "next/link";
 
 export default function DashboardPage() {
   const session = useSession();
@@ -31,6 +32,12 @@ export default function DashboardPage() {
         <h1 className="mb-6 text-3xl font-bold">
           Welcome, {session.data?.user?.name}
         </h1>
+        <Link href="#deadlines" className="hidden md:inline-flex">
+          <Button variant="outline" size="sm">
+            <CalendarClock className="mr-2 size-5" />
+            Application Deadlines
+          </Button>
+        </Link>
       </div>
 
       <div className="grid gap-6 md:grid-cols-2">
@@ -73,7 +80,7 @@ export default function DashboardPage() {
       />
 
       <QualificationTabs />
-      <div className="mt-6">
+      <div className="mt-6" id="deadlines">
         <DeadlineRemindersCard />
       </div>
 

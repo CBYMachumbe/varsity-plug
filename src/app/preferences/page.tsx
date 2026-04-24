@@ -128,7 +128,7 @@ const PreferencesPage = () => {
   };
 
   return (
-    <div className="max-w-3xl px-4 py-10">
+    <div className="container mx-auto max-w-3xl px-4 py-10">
       <header className="mb-8 flex flex-col gap-4">
         <h1 className="text-2xl font-bold">Preferences</h1>
         <p className="text-sm text-muted-foreground">

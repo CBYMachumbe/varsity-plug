@@ -1,5 +1,5 @@
 import { HydrateClient } from "@/trpc/server";
-import { School, Calculator, Search, GraduationCap, Mail } from "lucide-react";
+import { School, Calculator, Search, GraduationCap, Mail, Check, X } from "lucide-react";
 import Link from "next/link";
 import APSCalculatorButton from "../components/calculate-aps-button";
 import { Card, CardContent } from "@/components/ui/card";
@@ -99,6 +99,77 @@ export default async function Home() {
             </div>
           </div>
         </section>
+        <section className="bg-secondary p-8 dark:bg-[#18161c]">
+          <div className="container mx-auto">
+            <span className="mb-2 block text-center text-xs font-medium uppercase tracking-widest text-primary">
+              Pricing
+            </span>
+            <h2 className="mb-4 text-center text-4xl font-bold">
+              Simple, honest pricing.
+            </h2>
+            <p className="mx-auto mb-12 max-w-xl text-center text-muted-foreground">
+              Start for free. Upgrade when you&apos;re ready to unlock your full picture.
+            </p>
+            <div className="mx-auto grid max-w-4xl gap-6 md:grid-cols-2">
+              {/* Free plan */}
+              <div className="flex flex-col rounded-2xl border bg-card p-8">
+                <p className="mb-1 text-sm font-medium uppercase tracking-widest text-muted-foreground">Free</p>
+                <p className="mb-6 text-4xl font-bold">R0</p>
+                <ul className="mb-8 flex-1 space-y-3">
+                  {[
+                    { text: "APS score calculator", included: true },
+                    { text: "Up to 3 eligible course matches", included: true },
+                    { text: "Varsity overview", included: true },
+                    { text: "All eligible course matches", included: false },
+                    { text: "Not-yet-eligible courses & gap analysis", included: false },
+                    { text: "Fit scores for every course", included: false },
+                    { text: "Application deadline reminders", included: false },
+                    { text: "Downloadable PDF report", included: false },
+                  ].map((item) => (
+                    <li key={item.text} className="flex items-center gap-3 text-sm">
+                      {item.included
+                        ? <Check className="size-4 shrink-0 text-green-500" />
+                        : <X className="size-4 shrink-0 text-muted-foreground/50" />}
+                      <span className={item.included ? "" : "text-muted-foreground"}>{item.text}</span>
+                    </li>
+                  ))}
+                </ul>
+                <Link href="/authentication/register">
+                  <Button variant="outline" className="w-full">Get started free</Button>
+                </Link>
+              </div>
+
+              {/* Premium plan */}
+              <div className="flex flex-col rounded-2xl border-2 border-primary bg-card p-8">
+                <p className="mb-1 text-sm font-medium uppercase tracking-widest text-primary">Premium</p>
+                <div className="mb-6 flex items-end gap-1">
+                  <p className="text-4xl font-bold">R79</p>
+                  <span className="mb-1 text-sm text-muted-foreground">/ year</span>
+                </div>
+                <ul className="mb-8 flex-1 space-y-3">
+                  {[
+                    "APS score calculator",
+                    "All eligible course matches",
+                    "Not-yet-eligible courses & gap analysis",
+                    "Fit scores for every course",
+                    "Varsity overview",
+                    "Application deadline reminders",
+                    "Downloadable PDF report",
+                  ].map((text) => (
+                    <li key={text} className="flex items-center gap-3 text-sm">
+                      <Check className="size-4 shrink-0 text-green-500" />
+                      <span>{text}</span>
+                    </li>
+                  ))}
+                </ul>
+                <Link href="/authentication/register">
+                  <Button className="w-full">Get Premium — R79/year</Button>
+                </Link>
+              </div>
+            </div>
+          </div>
+        </section>
+
         <section className="p-8">
           <div className="container mx-auto">
             <h2 className="mb-12 text-center text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl">

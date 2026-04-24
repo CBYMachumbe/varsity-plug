@@ -9,7 +9,7 @@ import {
 } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
-import { BookOpen, GraduationCap, Sparkles } from "lucide-react";
+import { BookOpen, GraduationCap } from "lucide-react";
 import { SubjectsPlaceholder } from "./_components/subjects-mapper-alert";
 import { useSession } from "next-auth/react";
 import { QualificationTabs } from "./_components/qualification-tabs";
@@ -17,6 +17,7 @@ import { APSScoreCard } from "./_components/aps-score-card";
 import { api } from "@/trpc/react";
 import { OnboardingDialog } from "@/components/onboarding";
 import { SubjectsMapperDialog } from "./_components/subjects-mapper-dialog";
+import { DeadlineRemindersCard } from "./_components/deadline-reminders-card";
 
 export default function DashboardPage() {
   const session = useSession();
@@ -68,6 +69,11 @@ export default function DashboardPage() {
       <SubjectsPlaceholder
         hasSubjects={!!learnerGrades && learnerGrades.length > 0}
       />
+
+      <div className="mt-6">
+        <DeadlineRemindersCard />
+      </div>
+
       <QualificationTabs />
 
       <Card className="mt-6">

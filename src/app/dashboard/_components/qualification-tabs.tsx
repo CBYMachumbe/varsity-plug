@@ -22,19 +22,12 @@ import {
   Lock,
   Sparkles,
 } from "lucide-react";
-import { useState } from "react";
 
 type ComputeOutput = RouterOutputs["compute"]["compute"];
 type Course = ComputeOutput["eligible"][number];
 type Varsity = Course["varsity"];
 
-async function initiateUpgrade() {
-  const res = await fetch("/api/payfast/initiate", { method: "POST" });
-  if (!res.ok) return;
-  const { url, payload } = (await res.json()) as {
-    url: string;
-    payload: Record<string, string>;
-  };
+function submitToPayFast(url: string, payload: Record<string, string>) {
   const form = document.createElement("form");
   form.method = "POST";
   form.action = url;
@@ -51,7 +44,9 @@ async function initiateUpgrade() {
 
 export const QualificationTabs = () => {
   const { data, isLoading } = api.compute.compute.useQuery();
-  const [upgrading, setUpgrading] = useState(false);
+  const initiateMutation = api.subscription.initiate.useMutation({
+    onSuccess: ({ url, payload }) => submitToPayFast(url, payload),
+  });
 
   const eligible = data?.eligible ?? [];
   const ineligible = data?.ineligible ?? [];
@@ -63,11 +58,8 @@ export const QualificationTabs = () => {
     new Map(eligible.map((c) => [c.varsity.varsityId, c.varsity])).values(),
   );
 
-  const handleUpgrade = async () => {
-    setUpgrading(true);
-    await initiateUpgrade();
-    setUpgrading(false);
-  };
+  const handleUpgrade = () => initiateMutation.mutate();
+  const upgrading = initiateMutation.isPending;
 
   return (
     <Tabs defaultValue="courses" className="mt-6">
@@ -86,7 +78,12 @@ export const QualificationTabs = () => {
               </CardDescription>
             </div>
             {isPremium ? (
-              <Button variant="outline" size="sm" className="ml-auto">
+              <Button
+                variant="outline"
+                size="sm"
+                className="ml-auto"
+                onClick={() => window.open("/api/export/report", "_blank")}
+              >
                 <Download className="mr-2 size-4" /> Download report
               </Button>
             ) : (

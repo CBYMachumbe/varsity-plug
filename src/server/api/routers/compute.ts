@@ -9,6 +9,7 @@ import {
   learnerGrade,
   userPreference,
   varsityCities,
+  varsities,
   user,
 } from "@/server/db/schema";
 import { and, eq, inArray, or, type SQL } from "drizzle-orm";
@@ -208,4 +209,77 @@ export const computeRouter = createTRPCRouter({
     });
     return result;
   }),
+
+  deadlineReminders: protectedProcedure.query(async ({ ctx }) => {
+    const premium = isPremium(ctx.session.user);
+
+    if (!premium) {
+      return { isPremium: false, deadlines: [] as Deadline[] };
+    }
+
+    const dbLearner = await ctx.db.query.learner.findFirst({
+      where: eq(learner.userId, ctx.session.user.id),
+    });
+
+    if (!dbLearner) return { isPremium: true, deadlines: [] as Deadline[] };
+
+    const cached = await ctx.db.query.learnerComputedCourses.findFirst({
+      where: eq(learnerComputedCourses.learnerId, dbLearner.leanerId),
+    });
+
+    if (!cached || cached.eligibleCourseIds.length === 0) {
+      return { isPremium: true, deadlines: [] as Deadline[] };
+    }
+
+    const eligibleCourses = await ctx.db.query.courses.findMany({
+      where: inArray(courses.courseId, cached.eligibleCourseIds),
+      columns: { varsityId: true },
+    });
+
+    const varsityIds = [...new Set(eligibleCourses.map((c) => c.varsityId))];
+
+    const unis = await ctx.db.query.varsities.findMany({
+      where: inArray(varsities.varsityId, varsityIds),
+      columns: {
+        varsityId: true,
+        name: true,
+        alias: true,
+        applicationStartDate: true,
+        applicationEndDate: true,
+        applicationUrl: true,
+      },
+    });
+
+    const now = new Date();
+
+    const deadlines: Deadline[] = unis
+      .map((uni) => {
+        const end = new Date(uni.applicationEndDate);
+        const daysRemaining = Math.ceil(
+          (end.getTime() - now.getTime()) / (1000 * 60 * 60 * 24),
+        );
+        return {
+          varsityId: uni.varsityId,
+          name: uni.name,
+          alias: uni.alias,
+          applicationUrl: uni.applicationUrl,
+          applicationEndDate: uni.applicationEndDate,
+          daysRemaining,
+          isOpen: daysRemaining > 0,
+        };
+      })
+      .sort((a, b) => a.daysRemaining - b.daysRemaining);
+
+    return { isPremium: true, deadlines };
+  }),
 });
+
+type Deadline = {
+  varsityId: string;
+  name: string;
+  alias: string;
+  applicationUrl: string;
+  applicationEndDate: Date;
+  daysRemaining: number;
+  isOpen: boolean;
+};

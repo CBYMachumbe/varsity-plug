@@ -11,6 +11,7 @@ import { cityRouter } from "./routers/city.api";
 import { interestRouter } from "./routers/interest";
 import { careerRouter } from "./routers/career";
 import { userPreferenceRouter } from "./routers/user-preference";
+import { subscriptionRouter } from "./routers/subscription";
 
 /**
  * This is the primary router for your server.
@@ -30,6 +31,7 @@ export const appRouter = createTRPCRouter({
   interests: interestRouter,
   careers: careerRouter,
   userPreferences: userPreferenceRouter,
+  subscription: subscriptionRouter,
 });
 
 // export type definition of API

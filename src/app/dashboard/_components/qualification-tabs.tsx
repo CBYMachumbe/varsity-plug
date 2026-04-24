@@ -28,6 +28,7 @@ import {
   ChevronLeft,
   ChevronRight,
 } from "lucide-react";
+import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 
 type ComputeOutput = RouterOutputs["compute"]["compute"];
 type Course = ComputeOutput["eligible"][number];
@@ -85,13 +86,34 @@ export const QualificationTabs = () => {
   const filteredIneligible = filterCourses(ineligible, coursesSearch);
   const filteredVarsities = filterVarsities(eligibleVarsities, varsitiesSearch);
 
-  const pagedEligible = paginate(filteredEligible, eligiblePage, COURSES_PAGE_SIZE);
-  const pagedIneligible = paginate(filteredIneligible, ineligiblePage, COURSES_PAGE_SIZE);
-  const pagedVarsities = paginate(filteredVarsities, varsitiesPage, VARSITIES_PAGE_SIZE);
+  const pagedEligible = paginate(
+    filteredEligible,
+    eligiblePage,
+    COURSES_PAGE_SIZE,
+  );
+  const pagedIneligible = paginate(
+    filteredIneligible,
+    ineligiblePage,
+    COURSES_PAGE_SIZE,
+  );
+  const pagedVarsities = paginate(
+    filteredVarsities,
+    varsitiesPage,
+    VARSITIES_PAGE_SIZE,
+  );
 
-  const eligibleTotalPages = Math.max(1, Math.ceil(filteredEligible.length / COURSES_PAGE_SIZE));
-  const ineligibleTotalPages = Math.max(1, Math.ceil(filteredIneligible.length / COURSES_PAGE_SIZE));
-  const varsitiesTotalPages = Math.max(1, Math.ceil(filteredVarsities.length / VARSITIES_PAGE_SIZE));
+  const eligibleTotalPages = Math.max(
+    1,
+    Math.ceil(filteredEligible.length / COURSES_PAGE_SIZE),
+  );
+  const ineligibleTotalPages = Math.max(
+    1,
+    Math.ceil(filteredIneligible.length / COURSES_PAGE_SIZE),
+  );
+  const varsitiesTotalPages = Math.max(
+    1,
+    Math.ceil(filteredVarsities.length / VARSITIES_PAGE_SIZE),
+  );
 
   const handleCoursesSearch = (q: string) => {
     setCoursesSearch(q);
@@ -151,7 +173,9 @@ export const QualificationTabs = () => {
                   <CheckCircle className="mr-2 size-4 text-green-500" />
                   Eligible (
                   {coursesSearch ? filteredEligible.length : eligible.length}
-                  {!isPremium && !coursesSearch && totalEligible > eligible.length
+                  {!isPremium &&
+                  !coursesSearch &&
+                  totalEligible > eligible.length
                     ? `/${totalEligible}`
                     : ""}
                   )
@@ -187,7 +211,8 @@ export const QualificationTabs = () => {
                   <CoursesSkeleton />
                 ) : eligible.length === 0 ? (
                   <p className="text-sm text-muted-foreground">
-                    No eligible courses found. Update your preferences to see results.
+                    No eligible courses found. Update your preferences to see
+                    results.
                   </p>
                 ) : filteredEligible.length === 0 ? (
                   <p className="text-sm text-muted-foreground">
@@ -218,7 +243,9 @@ export const QualificationTabs = () => {
                       <>
                         <div className="relative mt-3">
                           <div className="pointer-events-none grid select-none gap-3 blur-sm md:grid-cols-2">
-                            {Array.from({ length: Math.min(hiddenCount, 2) }).map((_, i) => (
+                            {Array.from({
+                              length: Math.min(hiddenCount, 2),
+                            }).map((_, i) => (
                               <GhostCourseCard key={i} />
                             ))}
                           </div>
@@ -269,7 +296,8 @@ export const QualificationTabs = () => {
 
               <TabsContent value="bookmarked" className="mt-4">
                 <p className="text-sm text-muted-foreground">
-                  No bookmarked courses yet. Bookmark courses to save them for later.
+                  No bookmarked courses yet. Bookmark courses to save them for
+                  later.
                 </p>
               </TabsContent>
             </Tabs>
@@ -321,7 +349,9 @@ export const QualificationTabs = () => {
                           key={varsity.varsityId}
                           varsity={varsity}
                           courseCount={
-                            eligible.filter((c) => c.varsityId === varsity.varsityId).length
+                            eligible.filter(
+                              (c) => c.varsityId === varsity.varsityId,
+                            ).length
                           }
                         />
                       ))}
@@ -355,7 +385,11 @@ type PaginationControlsProps = {
   onPageChange: (page: number) => void;
 };
 
-const PaginationControls = ({ page, totalPages, onPageChange }: PaginationControlsProps) => (
+const PaginationControls = ({
+  page,
+  totalPages,
+  onPageChange,
+}: PaginationControlsProps) => (
   <div className="mt-4 flex items-center justify-between">
     <p className="text-sm text-muted-foreground">
       Page {page + 1} of {totalPages}
@@ -434,7 +468,11 @@ const LockedTab = () => (
   </div>
 );
 
-type CourseCardProps = { course: Course | IneligibleCourse; eligible: boolean; isPremium: boolean };
+type CourseCardProps = {
+  course: Course | IneligibleCourse;
+  eligible: boolean;
+  isPremium: boolean;
+};
 
 const CourseCard = ({ course, eligible, isPremium }: CourseCardProps) => {
   const fitScore = "fitScore" in course ? (course.fitScore as number) : null;
@@ -501,21 +539,12 @@ const VarsityCard = ({ varsity, courseCount }: VarsityCardProps) => (
     className="flex items-center gap-3 rounded-lg border p-4"
     style={{ borderLeftColor: varsity.hue, borderLeftWidth: 4 }}
   >
-    {varsity.avatar ? (
-      // eslint-disable-next-line @next/next/no-img-element
-      <img
-        src={varsity.avatar}
-        alt={varsity.name}
-        className="size-10 rounded-full object-cover"
-      />
-    ) : (
-      <div
-        className="flex size-10 shrink-0 items-center justify-center rounded-full text-white"
-        style={{ backgroundColor: varsity.hue }}
-      >
-        <GraduationCap className="size-5" />
-      </div>
-    )}
+    <Avatar
+      className={`size-10 rounded-full border-4 border-[${varsity?.hue}] mr-2 text-[8px]`}
+    >
+      <AvatarImage src={varsity?.avatar} />
+      <AvatarFallback>{varsity?.alias.toUpperCase()}</AvatarFallback>
+    </Avatar>
     <div className="min-w-0">
       <p className="truncate font-medium">{varsity.name}</p>
       <p className="text-xs uppercase text-muted-foreground">{varsity.alias}</p>

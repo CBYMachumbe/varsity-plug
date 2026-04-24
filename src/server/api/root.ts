@@ -1,3 +1,4 @@
+import { authRouter } from "./routers/auth";
 import { gradeRouter } from "./routers/grade";
 import { subjectRouter } from "@/server/api/routers/subject";
 import { createCallerFactory, createTRPCRouter } from "@/server/api/trpc";
@@ -19,6 +20,7 @@ import { subscriptionRouter } from "./routers/subscription";
  * All routers added in /api/routers should be manually added here.
  */
 export const appRouter = createTRPCRouter({
+  auth: authRouter,
   subjects: subjectRouter,
   learner: learnerRouter,
   grade: gradeRouter,

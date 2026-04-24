@@ -65,8 +65,8 @@ export const authOptions: NextAuthOptions = {
       }
       return token;
     },
-    redirect() {
-      return "/dashboard";
+    redirect({ baseUrl }) {
+      return `${baseUrl}/dashboard`;
     },
     async session({ session, token, user }) {
       if (user) {
@@ -85,9 +85,11 @@ export const authOptions: NextAuthOptions = {
     },
   },
 
-  // pages: {
-  //   signIn: "/authentication/login",
-  // },
+  pages: {
+    signIn: "/authentication/login",
+    newUser: "/authentication/register",
+    signOut: "/",
+  },
 };
 
 export const getServerAuthSession = () => getServerSession(authOptions);

@@ -1,5 +1,6 @@
 "use client";
 
+import { useState } from "react";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import {
@@ -9,6 +10,7 @@ import {
   CardHeader,
   CardTitle,
 } from "@/components/ui/card";
+import { Input } from "@/components/ui/input";
 import { Skeleton } from "@/components/ui/skeleton";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { UpgradeModal } from "@/components/upgrade-modal";
@@ -22,6 +24,9 @@ import {
   Download,
   Lock,
   Sparkles,
+  Search,
+  ChevronLeft,
+  ChevronRight,
 } from "lucide-react";
 
 type ComputeOutput = RouterOutputs["compute"]["compute"];
@@ -29,8 +34,42 @@ type Course = ComputeOutput["eligible"][number];
 type IneligibleCourse = ComputeOutput["ineligible"][number];
 type Varsity = Course["varsity"];
 
+const COURSES_PAGE_SIZE = 12;
+const VARSITIES_PAGE_SIZE = 9;
+
+function paginate<T>(items: T[], page: number, size: number): T[] {
+  return items.slice(page * size, (page + 1) * size);
+}
+
+function filterCourses(courses: (Course | IneligibleCourse)[], query: string) {
+  if (!query.trim()) return courses;
+  const q = query.toLowerCase();
+  return courses.filter(
+    (c) =>
+      c.name.toLowerCase().includes(q) ||
+      c.varsity.name.toLowerCase().includes(q) ||
+      c.faculty.name.toLowerCase().includes(q),
+  );
+}
+
+function filterVarsities(varsities: Varsity[], query: string) {
+  if (!query.trim()) return varsities;
+  const q = query.toLowerCase();
+  return varsities.filter(
+    (v) =>
+      v.name.toLowerCase().includes(q) ||
+      (v.alias?.toLowerCase().includes(q) ?? false),
+  );
+}
+
 export const QualificationTabs = () => {
   const { data, isLoading } = api.compute.compute.useQuery();
+
+  const [coursesSearch, setCoursesSearch] = useState("");
+  const [varsitiesSearch, setVarsitiesSearch] = useState("");
+  const [eligiblePage, setEligiblePage] = useState(0);
+  const [ineligiblePage, setIneligiblePage] = useState(0);
+  const [varsitiesPage, setVarsitiesPage] = useState(0);
 
   const eligible = data?.eligible ?? [];
   const ineligible = data?.ineligible ?? [];
@@ -41,6 +80,29 @@ export const QualificationTabs = () => {
   const eligibleVarsities = Array.from(
     new Map(eligible.map((c) => [c.varsity.varsityId, c.varsity])).values(),
   );
+
+  const filteredEligible = filterCourses(eligible, coursesSearch);
+  const filteredIneligible = filterCourses(ineligible, coursesSearch);
+  const filteredVarsities = filterVarsities(eligibleVarsities, varsitiesSearch);
+
+  const pagedEligible = paginate(filteredEligible, eligiblePage, COURSES_PAGE_SIZE);
+  const pagedIneligible = paginate(filteredIneligible, ineligiblePage, COURSES_PAGE_SIZE);
+  const pagedVarsities = paginate(filteredVarsities, varsitiesPage, VARSITIES_PAGE_SIZE);
+
+  const eligibleTotalPages = Math.max(1, Math.ceil(filteredEligible.length / COURSES_PAGE_SIZE));
+  const ineligibleTotalPages = Math.max(1, Math.ceil(filteredIneligible.length / COURSES_PAGE_SIZE));
+  const varsitiesTotalPages = Math.max(1, Math.ceil(filteredVarsities.length / VARSITIES_PAGE_SIZE));
+
+  const handleCoursesSearch = (q: string) => {
+    setCoursesSearch(q);
+    setEligiblePage(0);
+    setIneligiblePage(0);
+  };
+
+  const handleVarsitiesSearch = (q: string) => {
+    setVarsitiesSearch(q);
+    setVarsitiesPage(0);
+  };
 
   return (
     <Tabs defaultValue="courses" className="mt-6">
@@ -87,8 +149,9 @@ export const QualificationTabs = () => {
               <TabsList className="grid w-full grid-cols-3">
                 <TabsTrigger value="eligible">
                   <CheckCircle className="mr-2 size-4 text-green-500" />
-                  Eligible ({eligible.length}
-                  {!isPremium && totalEligible > eligible.length
+                  Eligible (
+                  {coursesSearch ? filteredEligible.length : eligible.length}
+                  {!isPremium && !coursesSearch && totalEligible > eligible.length
                     ? `/${totalEligible}`
                     : ""}
                   )
@@ -99,25 +162,41 @@ export const QualificationTabs = () => {
                   ) : (
                     <Lock className="mr-2 size-4 text-muted-foreground" />
                   )}
-                  Not Yet Eligible{isPremium ? ` (${ineligible.length})` : ""}
+                  Not Yet Eligible
+                  {isPremium
+                    ? ` (${coursesSearch ? filteredIneligible.length : ineligible.length})`
+                    : ""}
                 </TabsTrigger>
                 <TabsTrigger value="bookmarked">
                   <Bookmark className="mr-2 size-4" /> Bookmarked
                 </TabsTrigger>
               </TabsList>
 
-              <TabsContent value="eligible" className="mt-6">
+              <div className="relative mt-4">
+                <Search className="absolute left-3 top-1/2 size-4 -translate-y-1/2 text-muted-foreground" />
+                <Input
+                  placeholder="Search by course, varsity, or faculty..."
+                  value={coursesSearch}
+                  onChange={(e) => handleCoursesSearch(e.target.value)}
+                  className="pl-9"
+                />
+              </div>
+
+              <TabsContent value="eligible" className="mt-4">
                 {isLoading ? (
                   <CoursesSkeleton />
                 ) : eligible.length === 0 ? (
                   <p className="text-sm text-muted-foreground">
-                    No eligible courses found. Update your preferences to see
-                    results.
+                    No eligible courses found. Update your preferences to see results.
+                  </p>
+                ) : filteredEligible.length === 0 ? (
+                  <p className="text-sm text-muted-foreground">
+                    No courses match &quot;{coursesSearch}&quot;.
                   </p>
                 ) : (
                   <>
                     <div className="grid gap-3 md:grid-cols-2">
-                      {eligible.map((course) => (
+                      {pagedEligible.map((course) => (
                         <CourseCard
                           key={course.courseId}
                           course={course}
@@ -126,6 +205,14 @@ export const QualificationTabs = () => {
                         />
                       ))}
                     </div>
+
+                    {eligibleTotalPages > 1 && (
+                      <PaginationControls
+                        page={eligiblePage}
+                        totalPages={eligibleTotalPages}
+                        onPageChange={setEligiblePage}
+                      />
+                    )}
 
                     {!isPremium && hiddenCount > 0 && (
                       <>
@@ -144,7 +231,7 @@ export const QualificationTabs = () => {
                 )}
               </TabsContent>
 
-              <TabsContent value="ineligible" className="mt-6">
+              <TabsContent value="ineligible" className="mt-4">
                 {isLoading ? (
                   <CoursesSkeleton />
                 ) : !isPremium ? (
@@ -153,24 +240,36 @@ export const QualificationTabs = () => {
                   <p className="text-sm text-muted-foreground">
                     No ineligible courses found. Keep working on your grades!
                   </p>
+                ) : filteredIneligible.length === 0 ? (
+                  <p className="text-sm text-muted-foreground">
+                    No courses match &quot;{coursesSearch}&quot;.
+                  </p>
                 ) : (
-                  <div className="grid gap-3 md:grid-cols-2">
-                    {ineligible.map((course) => (
-                      <CourseCard
-                        key={course.courseId}
-                        course={course}
-                        eligible={false}
-                        isPremium={isPremium}
+                  <>
+                    <div className="grid gap-3 md:grid-cols-2">
+                      {pagedIneligible.map((course) => (
+                        <CourseCard
+                          key={course.courseId}
+                          course={course}
+                          eligible={false}
+                          isPremium={isPremium}
+                        />
+                      ))}
+                    </div>
+                    {ineligibleTotalPages > 1 && (
+                      <PaginationControls
+                        page={ineligiblePage}
+                        totalPages={ineligibleTotalPages}
+                        onPageChange={setIneligiblePage}
                       />
-                    ))}
-                  </div>
+                    )}
+                  </>
                 )}
               </TabsContent>
 
-              <TabsContent value="bookmarked" className="mt-6">
+              <TabsContent value="bookmarked" className="mt-4">
                 <p className="text-sm text-muted-foreground">
-                  No bookmarked courses yet. Bookmark courses to save them for
-                  later.
+                  No bookmarked courses yet. Bookmark courses to save them for later.
                 </p>
               </TabsContent>
             </Tabs>
@@ -200,18 +299,43 @@ export const QualificationTabs = () => {
               </p>
             ) : (
               <>
-                <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-                  {eligibleVarsities.map((varsity) => (
-                    <VarsityCard
-                      key={varsity.varsityId}
-                      varsity={varsity}
-                      courseCount={
-                        eligible.filter((c) => c.varsityId === varsity.varsityId)
-                          .length
-                      }
-                    />
-                  ))}
+                <div className="relative mb-4">
+                  <Search className="absolute left-3 top-1/2 size-4 -translate-y-1/2 text-muted-foreground" />
+                  <Input
+                    placeholder="Search varsities..."
+                    value={varsitiesSearch}
+                    onChange={(e) => handleVarsitiesSearch(e.target.value)}
+                    className="pl-9"
+                  />
                 </div>
+
+                {filteredVarsities.length === 0 ? (
+                  <p className="text-sm text-muted-foreground">
+                    No varsities match &quot;{varsitiesSearch}&quot;.
+                  </p>
+                ) : (
+                  <>
+                    <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+                      {pagedVarsities.map((varsity) => (
+                        <VarsityCard
+                          key={varsity.varsityId}
+                          varsity={varsity}
+                          courseCount={
+                            eligible.filter((c) => c.varsityId === varsity.varsityId).length
+                          }
+                        />
+                      ))}
+                    </div>
+
+                    {varsitiesTotalPages > 1 && (
+                      <PaginationControls
+                        page={varsitiesPage}
+                        totalPages={varsitiesTotalPages}
+                        onPageChange={setVarsitiesPage}
+                      />
+                    )}
+                  </>
+                )}
 
                 {!isPremium && hiddenCount > 0 && (
                   <PremiumBanner hiddenCount={hiddenCount} />
@@ -224,6 +348,40 @@ export const QualificationTabs = () => {
     </Tabs>
   );
 };
+
+type PaginationControlsProps = {
+  page: number;
+  totalPages: number;
+  onPageChange: (page: number) => void;
+};
+
+const PaginationControls = ({ page, totalPages, onPageChange }: PaginationControlsProps) => (
+  <div className="mt-4 flex items-center justify-between">
+    <p className="text-sm text-muted-foreground">
+      Page {page + 1} of {totalPages}
+    </p>
+    <div className="flex gap-2">
+      <Button
+        variant="outline"
+        size="sm"
+        disabled={page === 0}
+        onClick={() => onPageChange(page - 1)}
+      >
+        <ChevronLeft className="mr-1 size-4" />
+        Previous
+      </Button>
+      <Button
+        variant="outline"
+        size="sm"
+        disabled={page >= totalPages - 1}
+        onClick={() => onPageChange(page + 1)}
+      >
+        Next
+        <ChevronRight className="ml-1 size-4" />
+      </Button>
+    </div>
+  </div>
+);
 
 const PremiumBanner = ({ hiddenCount }: { hiddenCount: number }) => (
   <div className="mt-4 flex flex-col items-center gap-3 rounded-lg border border-amber-200 bg-amber-50 px-6 py-5 text-center dark:border-amber-900/50 dark:bg-amber-950/20">

@@ -1,37 +1,9 @@
-import { getProviders } from "next-auth/react";
+"use client";
+
+import { signIn } from "next-auth/react";
 import { Button } from "@/components/ui/button";
 import { DiscordLogoIcon } from "@radix-ui/react-icons";
 import type { SVGProps } from "react";
-
-import Link from "next/link";
-const AuthProviders = async () => {
-  const providers = await getProviders();
-  const renderProviderIcon = (providerName: string) => {
-    switch (providerName.toLowerCase()) {
-      case "discord":
-        return <DiscordLogoIcon className="size-4" />;
-      case "google":
-        return <Google className="size-4" />;
-      default:
-        return null;
-    }
-  };
-  return (
-    <div className="flex w-full items-center justify-center gap-2">
-      {Object.values(providers!).map((provider) => {
-        return (
-          <Link key={provider.name} href={provider.signinUrl}>
-            <Button variant="outline" size="icon">
-              {renderProviderIcon(provider.name)}
-            </Button>
-          </Link>
-        );
-      })}
-    </div>
-  );
-};
-
-export default AuthProviders;
 
 const Google = (props: SVGProps<SVGSVGElement>) => (
   <svg
@@ -60,3 +32,27 @@ const Google = (props: SVGProps<SVGSVGElement>) => (
     />
   </svg>
 );
+
+const providers = [
+  { id: "google", name: "Google", icon: <Google className="size-4" /> },
+  { id: "discord", name: "Discord", icon: <DiscordLogoIcon className="size-4" /> },
+];
+
+const AuthProviders = () => (
+  <div className="flex w-full items-center justify-center gap-2">
+    {providers.map((p) => (
+      <Button
+        key={p.id}
+        type="button"
+        variant="outline"
+        size="icon"
+        onClick={() => signIn(p.id, { callbackUrl: "/dashboard" })}
+        title={`Continue with ${p.name}`}
+      >
+        {p.icon}
+      </Button>
+    ))}
+  </div>
+);
+
+export default AuthProviders;

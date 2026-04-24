@@ -46,7 +46,7 @@ const AuthProviders = () => (
         type="button"
         variant="outline"
         size="icon"
-        onClick={() => signIn(p.id, { callbackUrl: "/dashboard" })}
+        onClick={() => signIn(p.id, { callbackUrl: "/auth/callback" })}
         title={`Continue with ${p.name}`}
       >
         {p.icon}

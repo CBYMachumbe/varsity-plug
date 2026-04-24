@@ -41,7 +41,7 @@ const LoginForm = () => {
     const result = await signIn("credentials", {
       email: values.email,
       password: values.password,
-      callbackUrl: "/dashboard",
+      callbackUrl: "/auth/callback",
       redirect: false,
     });
 

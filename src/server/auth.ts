@@ -67,14 +67,8 @@ export const authOptions: NextAuthOptions = {
       return token;
     },
     redirect({ url, baseUrl }) {
-      // After sign-out, url will be baseUrl or "/" — let it through
-      if (url === baseUrl || url === `${baseUrl}/`) return url;
-      // For admin users, redirect to admin page
-      // if (token?.role === "admin") {
-      //   return `${baseUrl}/admin`;
-      // }
-      // For all other sign-in flows, land on dashboard
-      return `${baseUrl}/dashboard` || url;
+      if (url.startsWith(baseUrl)) return url;
+      return `${baseUrl}/auth/callback`;
     },
     async session({ session, token, user }) {
       if (user) {

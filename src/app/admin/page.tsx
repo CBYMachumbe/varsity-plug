@@ -17,6 +17,7 @@ import {
   AlertTriangle,
   XCircle,
   UserPlus,
+  UserX,
   Cpu,
   Star,
   MapPin,
@@ -318,11 +319,11 @@ export default async function AdminDashboard() {
           title="User Growth"
           description="Signup trend and onboarding progress"
         />
-        <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
+        <div className="grid grid-cols-2 gap-4 sm:grid-cols-4">
           <StatCard
-            title="Total Users"
+            title="Active Users"
             value={metrics.totalUsers.toLocaleString()}
-            description="All registered accounts"
+            description="Registered, not deleted"
             icon={Users}
             trend="neutral"
           />
@@ -339,6 +340,13 @@ export default async function AdminDashboard() {
             description="Grades + preferences set"
             icon={Activity}
             trend="neutral"
+          />
+          <StatCard
+            title="Deleted Accounts"
+            value={userGrowth.deletedAccountsTotal.toLocaleString()}
+            description={`${userGrowth.deletedAccountsLast30Days} in the last 30 days`}
+            icon={UserX}
+            trend={userGrowth.deletedAccountsLast30Days > 0 ? "down" : "neutral"}
           />
         </div>
 

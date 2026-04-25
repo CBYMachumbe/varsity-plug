@@ -61,7 +61,8 @@ export const analyticsRouter = createTRPCRouter({
             total: count(),
             premium: sql<number>`SUM(CASE WHEN ${user.plan} = 'premium' THEN 1 ELSE 0 END)`,
           })
-          .from(user),
+          .from(user)
+          .where(isNull(user.deletedAt)),
 
         ctx.db
           .select({ count: count() })
@@ -148,29 +149,39 @@ export const analyticsRouter = createTRPCRouter({
 
   userGrowthMetrics: adminProcedure.query(async ({ ctx }) => {
     const eightWeeksAgo = new Date(Date.now() - 8 * 7 * 24 * 60 * 60 * 1000);
+    const thirtyDaysAgo = new Date(Date.now() - 30 * 24 * 60 * 60 * 1000);
 
-    const [weeklySignups, profileCompletionResult] = await Promise.all([
-      ctx.db
-        .select({
-          week: sql<string>`DATE_FORMAT(${user.createdAt}, '%Y-%u')`,
-          weekNum: sql<number>`WEEK(${user.createdAt})`,
-          count: count(),
-        })
-        .from(user)
-        .where(gte(user.createdAt, eightWeeksAgo))
-        .groupBy(
-          sql`DATE_FORMAT(${user.createdAt}, '%Y-%u')`,
-          sql`WEEK(${user.createdAt})`,
-        )
-        .orderBy(sql`DATE_FORMAT(${user.createdAt}, '%Y-%u')`),
+    const [weeklySignups, profileCompletionResult, deletedResult] =
+      await Promise.all([
+        ctx.db
+          .select({
+            week: sql<string>`DATE_FORMAT(${user.createdAt}, '%Y-%u')`,
+            weekNum: sql<number>`WEEK(${user.createdAt})`,
+            count: count(),
+          })
+          .from(user)
+          .where(gte(user.createdAt, eightWeeksAgo))
+          .groupBy(
+            sql`DATE_FORMAT(${user.createdAt}, '%Y-%u')`,
+            sql`WEEK(${user.createdAt})`,
+          )
+          .orderBy(sql`DATE_FORMAT(${user.createdAt}, '%Y-%u')`),
 
-      // Users who completed both grades AND preferences
-      ctx.db
-        .select({ count: sql<number>`COUNT(DISTINCT ${learner.userId})` })
-        .from(learner)
-        .innerJoin(learnerGrade, eq(learner.leanerId, learnerGrade.leanerId))
-        .innerJoin(userPreference, eq(learner.userId, userPreference.userId)),
-    ]);
+        // Users who completed both grades AND preferences (userPreference is hard-deleted on account deletion)
+        ctx.db
+          .select({ count: sql<number>`COUNT(DISTINCT ${learner.userId})` })
+          .from(learner)
+          .innerJoin(learnerGrade, eq(learner.leanerId, learnerGrade.leanerId))
+          .innerJoin(userPreference, eq(learner.userId, userPreference.userId)),
+
+        ctx.db
+          .select({
+            total: count(),
+            recent: sql<number>`SUM(CASE WHEN ${user.deletedAt} >= ${thirtyDaysAgo} THEN 1 ELSE 0 END)`,
+          })
+          .from(user)
+          .where(isNotNull(user.deletedAt)),
+      ]);
 
     return {
       weeklySignups: weeklySignups.map((w) => ({
@@ -178,6 +189,8 @@ export const analyticsRouter = createTRPCRouter({
         label: `Wk ${w.weekNum}`,
       })),
       profileCompletionCount: Number(profileCompletionResult[0]?.count ?? 0),
+      deletedAccountsTotal: deletedResult[0]?.total ?? 0,
+      deletedAccountsLast30Days: Number(deletedResult[0]?.recent ?? 0),
     };
   }),
 
@@ -189,15 +202,22 @@ export const analyticsRouter = createTRPCRouter({
       withComputationsResult,
       premiumResult,
     ] = await Promise.all([
-      ctx.db.select({ count: count() }).from(user),
+      ctx.db
+        .select({ count: count() })
+        .from(user)
+        .where(isNull(user.deletedAt)),
 
       ctx.db
         .select({ count: sql<number>`COUNT(DISTINCT ${learner.userId})` })
         .from(learner)
-        .innerJoin(learnerGrade, eq(learner.leanerId, learnerGrade.leanerId)),
+        .innerJoin(learnerGrade, eq(learner.leanerId, learnerGrade.leanerId))
+        .innerJoin(user, eq(learner.userId, user.id))
+        .where(isNull(user.deletedAt)),
 
+      // userPreference is hard-deleted on account deletion — no filter needed
       ctx.db.select({ count: count() }).from(userPreference),
 
+      // learnerComputedCourses is hard-deleted on account deletion — no filter needed
       ctx.db
         .select({ count: sql<number>`COUNT(DISTINCT ${learner.userId})` })
         .from(learnerComputedCourses)
@@ -209,7 +229,7 @@ export const analyticsRouter = createTRPCRouter({
       ctx.db
         .select({ count: count() })
         .from(user)
-        .where(eq(user.plan, "premium")),
+        .where(and(eq(user.plan, "premium"), isNull(user.deletedAt))),
     ]);
 
     return {

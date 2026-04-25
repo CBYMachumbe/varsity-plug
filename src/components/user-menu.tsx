@@ -146,7 +146,7 @@ export default function UserMenu() {
             <span>Delete account</span>
           </DropdownMenuItem>
           <DropdownMenuItem
-            className="flex cursor-pointer items-center gap-2 text-red-600 focus:text-red-600"
+            className="flex cursor-pointer items-center gap-2"
             onClick={async () => await signOut({ callbackUrl: "/" })}
           >
             <LogOut className="h-4 w-4" />
@@ -196,9 +196,7 @@ export default function UserMenu() {
             </Button>
             <Button
               variant="destructive"
-              disabled={
-                confirmEmail !== user.email || deleteAccount.isPending
-              }
+              disabled={confirmEmail !== user.email || deleteAccount.isPending}
               onClick={handleDeleteConfirm}
             >
               {deleteAccount.isPending ? "Deleting…" : "Delete account"}

@@ -1,4 +1,4 @@
-import { boolean, date, varchar } from "drizzle-orm/mysql-core";
+import { boolean, date, timestamp, varchar } from "drizzle-orm/mysql-core";
 import { createTable } from "@/lib/drizzle-helpers";
 import cities from "./city";
 import { relations } from "drizzle-orm";
@@ -20,6 +20,7 @@ const varsities = createTable("varsities", {
   applicationStartDate: date("application_start_date").notNull(),
   applicationEndDate: date("application_end_date").notNull(),
   applicationUrl: varchar("application_url", { length: 255 }).notNull(),
+  deletedAt: timestamp("deleted_at", { mode: "date" }),
 });
 
 export const varsityCities = createTable("varsity_city", {

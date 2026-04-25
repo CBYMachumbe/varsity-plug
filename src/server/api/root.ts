@@ -1,4 +1,7 @@
 import { authRouter } from "./routers/auth";
+import { adminVarsityRouter } from "./routers/admin-varsity";
+import { adminFacultyRouter } from "./routers/admin-faculty";
+import { adminCourseRouter } from "./routers/admin-course";
 import { gradeRouter } from "./routers/grade";
 import { subjectRouter } from "@/server/api/routers/subject";
 import { createCallerFactory, createTRPCRouter } from "@/server/api/trpc";
@@ -36,6 +39,9 @@ export const appRouter = createTRPCRouter({
   userPreferences: userPreferenceRouter,
   subscription: subscriptionRouter,
   analytics: analyticsRouter,
+  adminVarsities: adminVarsityRouter,
+  adminFaculties: adminFacultyRouter,
+  adminCourses: adminCourseRouter,
 });
 
 // export type definition of API

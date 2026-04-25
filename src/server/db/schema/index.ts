@@ -14,7 +14,7 @@ export {
   varsityCityRelations,
   varsityRelations,
 } from "./varsities";
-export { default as faculty } from "./faculty";
+export { default as faculty, facultyRelations } from "./faculty";
 export {
   default as courses,
   courseSubjects,

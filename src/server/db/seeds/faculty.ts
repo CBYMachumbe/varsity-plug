@@ -1,7 +1,5 @@
 import { type db } from "@/server/db";
-import faculties from "./data/faculties.json";
-import { faculty } from "../schema";
 
-export default async function seed(db: db) {
-  await db.insert(faculty).values(faculties);
-}
+// Faculties are now per-university and managed via the admin UI.
+// eslint-disable-next-line @typescript-eslint/no-unused-vars
+export default async function seed(_db: db) {}

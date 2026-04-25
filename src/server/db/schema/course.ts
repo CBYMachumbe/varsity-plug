@@ -1,4 +1,4 @@
-import { decimal, boolean, varchar, int, text } from "drizzle-orm/mysql-core";
+import { decimal, boolean, varchar, int, text, timestamp } from "drizzle-orm/mysql-core";
 import { createTable } from "@/lib/drizzle-helpers";
 import varsities from "./varsities";
 import faculty from "./faculty";
@@ -25,6 +25,7 @@ const courses = createTable("course", {
   facultyId: varchar("faculty_id", { length: 255 })
     .notNull()
     .references(() => faculty.facultyId),
+  deletedAt: timestamp("deleted_at", { mode: "date" }),
 });
 
 export const courseSubjects = createTable("courseSubject", {

@@ -11,7 +11,13 @@ import {
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
-import { LogOut, HelpCircle, SlidersHorizontal, Sparkles, Receipt } from "lucide-react";
+import {
+  LogOut,
+  HelpCircle,
+  SlidersHorizontal,
+  Sparkles,
+  Receipt,
+} from "lucide-react";
 import { ModeToggle } from "./mode-toggle";
 import { Badge } from "@/components/ui/badge";
 

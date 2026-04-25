@@ -141,6 +141,13 @@
       "when": 1777033278993,
       "tag": "0019_chief_vermin",
       "breakpoints": true
+    },
+    {
+      "idx": 20,
+      "version": "5",
+      "when": 1777105046108,
+      "tag": "0020_lonely_starhawk",
+      "breakpoints": true
     }
   ]
 }

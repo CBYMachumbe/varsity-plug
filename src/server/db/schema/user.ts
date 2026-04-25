@@ -22,6 +22,8 @@ const users = createTable("user", {
   createdAt: timestamp("created_at", { mode: "date" })
     .default(sql`CURRENT_TIMESTAMP`)
     .notNull(),
+  deletedAt: timestamp("deleted_at", { mode: "date" }),
+  anonymisedAt: timestamp("anonymised_at", { mode: "date" }),
 });
 
 export const usersRelations = relations(users, ({ many }) => ({

@@ -16,6 +16,10 @@ export const authorize = async (
     return null;
   }
 
+  if (dbUser.deletedAt) {
+    return null;
+  }
+
   const isPasswordValid = await compare(
     credentials?.password || "",
     dbUser?.password ?? "",

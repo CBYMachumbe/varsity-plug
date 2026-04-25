@@ -2,8 +2,15 @@ import { TRPCError } from "@trpc/server";
 import { eq } from "drizzle-orm";
 import { hash } from "bcrypt";
 import { z } from "zod";
-import { createTRPCRouter, publicProcedure } from "@/server/api/trpc";
-import { learner, user } from "@/server/db/schema";
+import { createTRPCRouter, protectedProcedure, publicProcedure } from "@/server/api/trpc";
+import {
+  account,
+  learner,
+  learnerComputedCourses,
+  sessions,
+  user,
+  userPreference,
+} from "@/server/db/schema";
 import { extractIp, logEvent } from "@/lib/analytics/log-event";
 
 export const authRouter = createTRPCRouter({
@@ -62,4 +69,35 @@ export const authRouter = createTRPCRouter({
         ip: extractIp(ctx.headers),
       });
     }),
+
+  deleteAccount: protectedProcedure.mutation(async ({ ctx }) => {
+    const userId = ctx.session.user.id;
+
+    const learnerRecord = await ctx.db.query.learner.findFirst({
+      where: eq(learner.userId, userId),
+    });
+
+    if (learnerRecord) {
+      await ctx.db
+        .delete(learnerComputedCourses)
+        .where(eq(learnerComputedCourses.learnerId, learnerRecord.leanerId));
+    }
+
+    await ctx.db.delete(account).where(eq(account.userId, userId));
+    await ctx.db.delete(sessions).where(eq(sessions.userId, userId));
+    await ctx.db.delete(userPreference).where(eq(userPreference.userId, userId));
+
+    const now = new Date();
+    await ctx.db
+      .update(user)
+      .set({
+        name: "Deleted User",
+        email: `deleted-${userId}@removed.local`,
+        password: null,
+        image: null,
+        deletedAt: now,
+        anonymisedAt: now,
+      })
+      .where(eq(user.id, userId));
+  }),
 });

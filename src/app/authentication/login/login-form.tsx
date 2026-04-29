@@ -1,7 +1,8 @@
 "use client";
 
-import { useState } from "react";
+import { useState, Suspense } from "react";
 import Link from "next/link";
+import { useSearchParams } from "next/navigation";
 import { signIn } from "next-auth/react";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
@@ -25,8 +26,10 @@ const loginSchema = z.object({
 
 type LoginValues = z.infer<typeof loginSchema>;
 
-const LoginForm = () => {
+function LoginFormInner() {
   const [authError, setAuthError] = useState<string | null>(null);
+  const params = useSearchParams();
+  const passwordReset = params.get("reset") === "1";
 
   const {
     register,
@@ -61,6 +64,12 @@ const LoginForm = () => {
         </CardDescription>
       </CardHeader>
       <CardContent>
+        {passwordReset && (
+          <p className="mb-4 rounded-md bg-green-50 px-3 py-2 text-sm text-green-700 dark:bg-green-950/40 dark:text-green-400">
+            Password updated. You can now sign in.
+          </p>
+        )}
+
         <form onSubmit={handleSubmit(onSubmit)} className="grid gap-4">
           <div className="grid gap-2">
             <Label htmlFor="email">Email</Label>
@@ -79,7 +88,7 @@ const LoginForm = () => {
             <div className="flex items-center">
               <Label htmlFor="password">Password</Label>
               <Link
-                href="#"
+                href="/authentication/forgot-password"
                 className="ml-auto inline-block text-sm underline"
               >
                 Forgot your password?
@@ -124,6 +133,12 @@ const LoginForm = () => {
       </CardContent>
     </Card>
   );
-};
+}
+
+const LoginForm = () => (
+  <Suspense fallback={null}>
+    <LoginFormInner />
+  </Suspense>
+);
 
 export default LoginForm;

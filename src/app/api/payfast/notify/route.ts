@@ -5,6 +5,7 @@ import { subscriptions, user } from "@/server/db/schema";
 import { env } from "@/env";
 import { buildSignature } from "@/lib/payfast/signature";
 import { logEvent } from "@/lib/analytics/log-event";
+import { sendPaymentConfirmationEmail } from "@/lib/email";
 
 async function verifyWithPayFast(body: string, isSandbox: boolean) {
   const host = isSandbox
@@ -70,6 +71,8 @@ export async function POST(req: NextRequest) {
   expiresAt.setFullYear(expiresAt.getFullYear() + 1);
 
   // 6. Insert new subscription row and upgrade user plan in parallel
+  const dbUser = await db.query.user.findFirst({ where: eq(user.id, userId) });
+
   await Promise.all([
     db.insert(subscriptions).values({
       userId,
@@ -89,6 +92,18 @@ export async function POST(req: NextRequest) {
       // no ip — this request comes from PayFast's servers, not the user's browser
     }),
   ]);
+
+  // Send confirmation email (fire-and-forget — don't block the PayFast response)
+  if (dbUser?.email) {
+    const baseUrl = env.NEXTAUTH_URL ?? "http://localhost:3000";
+    sendPaymentConfirmationEmail(dbUser.email, {
+      userName: dbUser.name ?? "there",
+      amountZar: env.NEXT_PUBLIC_PREMIUM_PRICE_ZAR,
+      paymentReference: params.pf_payment_id ?? "—",
+      expiresAt,
+      baseUrl,
+    }).catch(() => { /* non-critical — don't fail the webhook */ });
+  }
 
   return NextResponse.json({ ok: true });
 }

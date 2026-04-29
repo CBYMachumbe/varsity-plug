@@ -41,6 +41,11 @@ export const env = createEnv({
     PAYFAST_PASSPHRASE: z.string().optional(),
     PAYFAST_SANDBOX: z.enum(["true", "false"]).default("true"),
     CRON_SECRET: z.string().optional(),
+    SMTP_HOST: z.string().optional(),
+    SMTP_PORT: z.coerce.number().optional(),
+    SMTP_USER: z.string().optional(),
+    SMTP_PASS: z.string().optional(),
+    SMTP_FROM: z.string().optional(),
   },
 
   /**
@@ -72,6 +77,11 @@ export const env = createEnv({
     PAYFAST_PASSPHRASE: process.env.PAYFAST_PASSPHRASE,
     PAYFAST_SANDBOX: process.env.PAYFAST_SANDBOX,
     CRON_SECRET: process.env.CRON_SECRET,
+    SMTP_HOST: process.env.SMTP_HOST,
+    SMTP_PORT: process.env.SMTP_PORT,
+    SMTP_USER: process.env.SMTP_USER,
+    SMTP_PASS: process.env.SMTP_PASS,
+    SMTP_FROM: process.env.SMTP_FROM,
     NEXT_PUBLIC_PREMIUM_PRICE_ZAR: process.env.NEXT_PUBLIC_PREMIUM_PRICE_ZAR,
   },
   /**
